@@ -28,13 +28,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion to aplikacja astronomiczna tworzona przez osobę prywatną. Nie ma kont, reklam ani analityki, nie śledzi użytkowników i nie sprzedaje żadnych danych. Poniżej opisujemy, jakie dane wysyła i komu.</p>
 <h2>Co zostaje w telefonie</h2>
 <ul>
-<li>Ustawienia, wybrane miejsca, dziennik obserwacji ze zdjęciami, plan nocy, przypomnienia i lista rzeczy do zabrania zapisują się tylko w pamięci telefonu.</li>
+<li>Ustawienia, wybrane miejsca, dziennik obserwacji ze zdjęciami, plan nocy, przypomnienia i lista rzeczy do zabrania zapisują się tylko w pamięci telefonu i zostają tam, dopóki ich nie usuniesz.</li>
 <li>Zdjęcia z aparatu i z galerii (także na ekranie „Co jest na zdjęciu?”) są obrabiane w telefonie i nigdzie nie są wysyłane.</li>
 <li>Kopię dziennika tworzysz sam i sam decydujesz, gdzie ją zapisać albo komu wysłać.</li>
 </ul>
 <h2>Lokalizacja</h2>
 <ul>
-<li>Aplikacja potrzebuje miejsca obserwacji, żeby liczyć położenie ciał na niebie, pogodę i godziny zjawisk. Miejsce wybierasz z listy, na mapie albo w wyszukiwarce. Z GPS aplikacja korzysta tylko wtedy, gdy dotkniesz „Użyj mojej lokalizacji”.</li>
+<li>Aplikacja potrzebuje miejsca obserwacji, żeby liczyć położenie ciał na niebie, pogodę i godziny zjawisk. Miejsce wybierasz z listy, na mapie albo w wyszukiwarce. Z GPS aplikacja korzysta dopiero po Twojej zgodzie w Androidzie, np. gdy dotkniesz „Użyj mojej lokalizacji”. Z tą zgodą, gdy aplikacja jest otwarta, aktualizuje to miejsce i pokazuje Twoją pozycję na mapie. Zgodę możesz w każdej chwili cofnąć w ustawieniach Androida.</li>
 <li>Aplikacja nie śledzi położenia w tle. Powiadomienia sprawdzane w tle (zorza, pogodna noc, przeloty ISS) używają zapisanego miejsca.</li>
 </ul>
 <h2>Co i komu wysyła aplikacja</h2>
@@ -44,13 +44,14 @@ article.shown { display: block; }
 <li>Obszar widoczny na mapie chmur trafia do EUMETSAT i Deutscher Wetterdienst (zdjęcia z satelitów), a punkty tego obszaru do Open-Meteo.</li>
 <li>Bez danych o Tobie aplikacja pobiera dane z NASA, JPL, NOAA, CelesTrak, CDS w Strasburgu i VizieR (zdjęcia i katalogi nieba), Wikipedii (opisy obiektów) oraz list supernowych.</li>
 <li>Każda z tych usług widzi adres IP telefonu i może go krótko przechowywać w dziennikach serwera według własnych zasad. Nie przekazujemy im żadnego identyfikatora użytkownika.</li>
+<li>Połączenia z usługami w internecie są szyfrowane (HTTPS). Bez szyfrowania jest tylko połączenie z Twoim sprzętem w sieci lokalnej (teleskop, aparat), które nie wychodzi do internetu.</li>
 <li>Aktualizacje aplikacji przychodzą z serwera Expo (EAS Update). Przy sprawdzaniu aktualizacji wysyłana jest wersja aplikacji, rodzaj systemu i losowy identyfikator instalacji, niepowiązany z Tobą.</li>
 <li>Przyciski „Jedź tam” i „Dodaj do kalendarza” otwierają Mapy Google albo kalendarz z danymi miejsca lub wydarzenia; dalej obowiązują zasady tych aplikacji.</li>
 </ul>
 <h2>Uprawnienia</h2>
 <ul>
 <li>Aparat: widok nieba przez kamerę i zdjęcia nieba; obraz zostaje w telefonie.</li>
-<li>Lokalizacja: tylko do ustalenia miejsca obserwacji, gdy o to poprosisz.</li>
+<li>Lokalizacja: do ustalenia miejsca obserwacji i pokazania Twojej pozycji na mapie, tylko gdy aplikacja jest otwarta.</li>
 <li>Powiadomienia: przypomnienia o zjawiskach, ustawiane w telefonie.</li>
 <li>Zdjęcia i pliki: tylko te, które sam wybierzesz (zdjęcie do dziennika, kopia dziennika, zapis klatek z kamery astronomicznej).</li>
 <li>Sieć lokalna i USB: sterowanie teleskopem i aparatem odbywa się wyłącznie między telefonem a Twoim sprzętem.</li>
@@ -60,17 +61,19 @@ article.shown { display: block; }
 <ul>
 <li>Administratorem danych jest Dominik Kędzior (w Google Play jako deweloper „Reach The Stars”), e-mail: stargazerscompanion@gmail.com.</li>
 <li>Przycisk „Wyślij uwagi” otwiera systemowe okno udostępniania z gotową wiadomością (wersja aplikacji, system, nazwa miejsca bez współrzędnych, ostatni błąd). Sam decydujesz, czy i komu ją wysłać.</li>
-<li>Jeśli napiszesz do autora (e-mailem albo wysyłając uwagi), adres nadawcy i treść wiadomości służą wyłącznie do odpowiedzi i poprawienia aplikacji (art. 6 ust. 1 lit. f RODO / UK GDPR). Przechowujemy je tylko tak długo, jak to potrzebne, a potem usuwamy; możesz też poprosić o wcześniejsze usunięcie.</li>
+<li>Jeśli napiszesz do autora (e-mailem albo wysyłając uwagi), adres nadawcy i treść wiadomości służą wyłącznie do odpowiedzi i poprawienia aplikacji (art. 6 ust. 1 lit. f RODO / UK GDPR). Przechowujemy je najdłużej 12 miesięcy od ostatniej wiadomości w sprawie, a potem usuwamy; możesz poprosić o wcześniejsze usunięcie.</li>
 </ul>
 <h2>Podstawa prawna, przekazywanie danych i Twoje prawa (RODO / UK GDPR)</h2>
 <ul>
 <li>Dane potrzebne do funkcji, z których korzystasz (miejsce obserwacji, zapytania do usług pogody, map i aktualizacji), są wysyłane po to, żeby te funkcje działały (art. 6 ust. 1 lit. b RODO / UK GDPR).</li>
 <li>Część usług wymienionych wyżej (m.in. Expo, NASA, NOAA, CelesTrak i Wikipedia) ma serwery w USA, więc techniczne dane połączenia (np. adres IP) trafiają poza Wielką Brytanię i Europejski Obszar Gospodarczy.</li>
-<li>Masz prawo dostępu do swoich danych, ich sprostowania i usunięcia, ograniczenia przetwarzania i sprzeciwu, a także prawo wniesienia skargi do organu nadzorczego (w Twoim kraju, np. Prezes UODO w Polsce, lub w Wielkiej Brytanii: Information Commissioner’s Office, ICO).</li>
+<li>Expo przetwarza dane aktualizacji w imieniu autora na podstawie swoich warunków, które zawierają standardowe klauzule umowne UE, i stosuje ramy EU-U.S. Data Privacy Framework z rozszerzeniem dla Wielkiej Brytanii. Z pozostałymi usługami Twój telefon łączy się bezpośrednio, gdy korzystasz z danej funkcji; są one osobnymi administratorami i działają według własnych zasad prywatności, a autor nie przekazuje im żadnych danych o Tobie.</li>
+<li>Masz prawo dostępu do swoich danych, ich sprostowania i usunięcia, ograniczenia przetwarzania, sprzeciwu i przenoszenia danych; żeby z nich skorzystać, napisz na adres e-mail podany wyżej. Możesz też wnieść skargę do organu nadzorczego (w Twoim kraju, np. Prezes UODO w Polsce, lub w Wielkiej Brytanii: Information Commissioner’s Office, ICO).</li>
+<li>Aplikacja nie profiluje użytkowników i nie podejmuje wobec nich zautomatyzowanych decyzji.</li>
 </ul>
 <h2>Usuwanie danych i dzieci</h2>
 <ul>
-<li>Nie przechowujemy Twoich danych na żadnym serwerze. Wszystkie dane aplikacji usuniesz, odinstalowując ją albo czyszcząc jej dane w ustawieniach Androida.</li>
+<li>Aplikacja nie zapisuje Twoich danych na żadnym serwerze; wyjątkiem są tylko wiadomości, które sam wyślesz autorowi. Wszystkie dane aplikacji usuniesz, odinstalowując ją albo czyszcząc jej dane w ustawieniach Androida.</li>
 <li>Aplikacja nie jest przeznaczona dla dzieci poniżej 13 lat i nie zbiera danych, które bezpośrednio identyfikują użytkownika (np. imienia, nazwiska czy adresu e-mail).</li>
 </ul>
 <h2>Zmiany</h2>
@@ -84,13 +87,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion is an astronomy app made by a private individual. It has no accounts, ads or analytics, does not track you and does not sell any data. Below we describe what data it sends and to whom.</p>
 <h2>What stays on your phone</h2>
 <ul>
-<li>Settings, chosen places, your observing journal with photos, the night plan, reminders and the packing list are stored only on your phone.</li>
+<li>Settings, chosen places, your observing journal with photos, the night plan, reminders and the packing list are stored only on your phone and stay there until you delete them.</li>
 <li>Photos from the camera and the gallery (including the “What's in my photo?” screen) are processed on the phone and never uploaded.</li>
 <li>You create journal backups yourself and decide where to save them or whom to send them to.</li>
 </ul>
 <h2>Location</h2>
 <ul>
-<li>The app needs an observing location to calculate the sky, the weather and the times of events. You choose it from a list, on the map or with the search. The app uses GPS only when you tap “Use my location”.</li>
+<li>The app needs an observing location to calculate the sky, the weather and the times of events. You choose it from a list, on the map or with the search. The app uses GPS only after you allow it in Android, for example by tapping “Use my location”. With this permission, while the app is open, it keeps that place up to date and shows your position on the map. You can withdraw the permission at any time in Android settings.</li>
 <li>The app does not track your location in the background. Notifications checked in the background (aurora, clear nights, ISS passes) use the saved place.</li>
 </ul>
 <h2>What the app sends and to whom</h2>
@@ -100,13 +103,14 @@ article.shown { display: block; }
 <li>The area shown on the cloud map goes to EUMETSAT and Deutscher Wetterdienst (satellite images), and points in that area go to Open-Meteo.</li>
 <li>Without any data about you, the app downloads data from NASA, JPL, NOAA, CelesTrak, CDS Strasbourg and VizieR (sky images and catalogues), Wikipedia (object descriptions) and supernova lists.</li>
 <li>Each of these services sees your phone’s IP address and may keep it briefly in server logs under its own policy. We do not pass any user identifier to them.</li>
+<li>Connections to internet services are encrypted (HTTPS). Only the connection to your own equipment on the local network (telescope, camera) is unencrypted, and it does not go through the internet.</li>
 <li>App updates come from the Expo server (EAS Update). When checking for updates, the app version, the operating system and a random installation identifier, not linked to you, are sent.</li>
 <li>The “Drive there” and “Add to calendar” buttons open Google Maps or your calendar with the place or event details; from then on, those apps’ policies apply.</li>
 </ul>
 <h2>Permissions</h2>
 <ul>
 <li>Camera: the sky through the camera and sky photos; images stay on the phone.</li>
-<li>Location: only to set your observing location when you ask for it.</li>
+<li>Location: to set your observing location and show your position on the map, only while the app is open.</li>
 <li>Notifications: reminders about events, scheduled on the phone.</li>
 <li>Photos and files: only those you pick yourself (a journal photo, a journal backup, frames saved from an astronomy camera).</li>
 <li>Local network and USB: telescope and camera control happens only between the phone and your equipment.</li>
@@ -116,17 +120,19 @@ article.shown { display: block; }
 <ul>
 <li>The data controller is Dominik Kędzior (developer “Reach The Stars” on Google Play), email: stargazerscompanion@gmail.com.</li>
 <li>The “Send feedback” button opens the system share sheet with a ready message (app version, system, place name without coordinates, last error). You decide whether to send it and to whom.</li>
-<li>If you write to the author (by email or by sending feedback), your address and message are used only to reply and to improve the app (Art. 6(1)(f) GDPR / UK GDPR). We keep them only as long as needed and then delete them; you can also ask for earlier deletion.</li>
+<li>If you write to the author (by email or by sending feedback), your address and message are used only to reply and to improve the app (Art. 6(1)(f) GDPR / UK GDPR). We keep them for at most 12 months after the last message on the matter and then delete them; you can ask for earlier deletion.</li>
 </ul>
 <h2>Legal basis, data transfers and your rights (GDPR / UK GDPR)</h2>
 <ul>
 <li>Data needed for the features you use (your observing location, requests to weather, map and update services) is sent so that these features work (Art. 6(1)(b) GDPR / UK GDPR).</li>
 <li>Some of the services listed above (including Expo, NASA, NOAA, CelesTrak and Wikipedia) have servers in the USA, so technical connection data (such as your IP address) is transferred outside the UK and the European Economic Area.</li>
-<li>You have the right to access, correct and delete your data, to restrict or object to its processing, and to lodge a complaint with a data protection authority (for example in your country, or in the UK the Information Commissioner’s Office, ICO).</li>
+<li>Expo processes update data on the author’s behalf under its terms, which include the EU standard contractual clauses, and complies with the EU-U.S. Data Privacy Framework and its UK Extension. Your phone connects to the other services directly when you use a feature; they are separate controllers with their own privacy policies, and the author passes them no data about you.</li>
+<li>You have the right to access, correct and delete your data, to restrict or object to its processing and to data portability; to use these rights, write to the email address above. You can also lodge a complaint with a data protection authority (for example in your country, or in the UK the Information Commissioner’s Office, ICO).</li>
+<li>The app does not profile users and makes no automated decisions about them.</li>
 </ul>
 <h2>Deleting data and children</h2>
 <ul>
-<li>We do not store your data on any server. You delete all app data by uninstalling the app or clearing its data in Android settings.</li>
+<li>The app does not store your data on any server; the only exception is messages you send to the author yourself. You delete all app data by uninstalling the app or clearing its data in Android settings.</li>
 <li>The app is not directed at children under 13 and does not collect data that directly identifies you (such as your name or email address).</li>
 </ul>
 <h2>Changes</h2>
@@ -140,13 +146,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion ist eine Astronomie-App einer Privatperson. Sie hat keine Konten, keine Werbung und keine Analyse, verfolgt niemanden und verkauft keine Daten. Hier steht, welche Daten sie an wen sendet.</p>
 <h2>Was auf dem Handy bleibt</h2>
 <ul>
-<li>Einstellungen, gewählte Orte, das Beobachtungstagebuch mit Fotos, der Nachtplan, Erinnerungen und die Packliste werden nur auf dem Handy gespeichert.</li>
+<li>Einstellungen, gewählte Orte, das Beobachtungstagebuch mit Fotos, der Nachtplan, Erinnerungen und die Packliste werden nur auf dem Handy gespeichert und bleiben dort, bis du sie löschst.</li>
 <li>Fotos von der Kamera und aus der Galerie (auch auf dem Bildschirm „Was ist auf meinem Foto?“) werden auf dem Handy verarbeitet und nirgendwohin hochgeladen.</li>
 <li>Sicherungen des Tagebuchs erstellst du selbst und entscheidest, wo du sie speicherst oder wem du sie schickst.</li>
 </ul>
 <h2>Standort</h2>
 <ul>
-<li>Die App braucht einen Beobachtungsort, um den Himmel, das Wetter und die Zeiten von Ereignissen zu berechnen. Du wählst ihn aus einer Liste, auf der Karte oder über die Suche. GPS nutzt die App nur, wenn du auf „Meinen Standort verwenden“ tippst.</li>
+<li>Die App braucht einen Beobachtungsort, um den Himmel, das Wetter und die Zeiten von Ereignissen zu berechnen. Du wählst ihn aus einer Liste, auf der Karte oder über die Suche. GPS nutzt die App erst, wenn du es in Android erlaubst, zum Beispiel über „Meinen Standort verwenden“. Mit dieser Erlaubnis hält die App diesen Ort aktuell und zeigt deine Position auf der Karte, solange sie geöffnet ist. Du kannst die Erlaubnis jederzeit in den Android-Einstellungen widerrufen.</li>
 <li>Die App verfolgt deinen Standort nicht im Hintergrund. Hintergrund-Benachrichtigungen (Polarlicht, klare Nacht, ISS-Überflüge) nutzen den gespeicherten Ort.</li>
 </ul>
 <h2>Was die App an wen sendet</h2>
@@ -156,13 +162,14 @@ article.shown { display: block; }
 <li>Der auf der Wolkenkarte sichtbare Bereich geht an EUMETSAT und den Deutschen Wetterdienst (Satellitenbilder), Punkte dieses Bereichs an Open-Meteo.</li>
 <li>Ohne Daten über dich lädt die App Daten von NASA, JPL, NOAA, CelesTrak, CDS Straßburg und VizieR (Himmelsbilder und Kataloge), Wikipedia (Objektbeschreibungen) und Supernova-Listen.</li>
 <li>Jeder dieser Dienste sieht die IP-Adresse des Handys und kann sie nach eigenen Regeln kurz in Server-Logs speichern. Wir geben keine Nutzerkennung weiter.</li>
+<li>Verbindungen zu Internetdiensten sind verschlüsselt (HTTPS). Unverschlüsselt ist nur die Verbindung zu deiner eigenen Ausrüstung im lokalen Netz (Teleskop, Kamera), und sie läuft nicht über das Internet.</li>
 <li>App-Updates kommen vom Expo-Server (EAS Update). Beim Prüfen auf Updates werden die App-Version, das Betriebssystem und eine zufällige, nicht mit dir verknüpfte Installationskennung gesendet.</li>
 <li>Die Schaltflächen „Hinfahren“ und „Zum Kalender hinzufügen“ öffnen Google Maps oder deinen Kalender mit Ort oder Ereignis; danach gelten die Regeln dieser Apps.</li>
 </ul>
 <h2>Berechtigungen</h2>
 <ul>
 <li>Kamera: Himmel durch die Kamera und Himmelsfotos; Bilder bleiben auf dem Handy.</li>
-<li>Standort: nur zum Festlegen des Beobachtungsorts, wenn du es möchtest.</li>
+<li>Standort: zum Festlegen des Beobachtungsorts und zum Anzeigen deiner Position auf der Karte, nur solange die App geöffnet ist.</li>
 <li>Benachrichtigungen: Erinnerungen an Ereignisse, auf dem Handy geplant.</li>
 <li>Fotos und Dateien: nur die, die du selbst auswählst (Tagebuchfoto, Tagebuchsicherung, gespeicherte Aufnahmen einer Astrokamera).</li>
 <li>Lokales Netz und USB: Teleskop- und Kamerasteuerung findet nur zwischen Handy und deiner Ausrüstung statt.</li>
@@ -172,17 +179,19 @@ article.shown { display: block; }
 <ul>
 <li>Verantwortlicher ist Dominik Kędzior (bei Google Play als Entwickler „Reach The Stars“), E-Mail: stargazerscompanion@gmail.com.</li>
 <li>Die Schaltfläche „Feedback senden“ öffnet das Teilen-Menü des Systems mit einer fertigen Nachricht (App-Version, System, Ortsname ohne Koordinaten, letzter Fehler). Du entscheidest, ob und an wen du sie sendest.</li>
-<li>Wenn du dem Autor schreibst (per E-Mail oder über das Feedback), werden deine Adresse und deine Nachricht nur zur Antwort und zur Verbesserung der App verwendet (Art. 6 Abs. 1 lit. f DSGVO / UK GDPR). Wir bewahren sie nur so lange wie nötig auf und löschen sie dann; du kannst auch eine frühere Löschung verlangen.</li>
+<li>Wenn du dem Autor schreibst (per E-Mail oder über das Feedback), werden deine Adresse und deine Nachricht nur zur Antwort und zur Verbesserung der App verwendet (Art. 6 Abs. 1 lit. f DSGVO / UK GDPR). Wir bewahren sie höchstens 12 Monate nach der letzten Nachricht zu dem Anliegen auf und löschen sie dann; du kannst eine frühere Löschung verlangen.</li>
 </ul>
 <h2>Rechtsgrundlage, Datenübermittlung und deine Rechte (DSGVO / UK GDPR)</h2>
 <ul>
 <li>Daten, die für die von dir genutzten Funktionen nötig sind (Beobachtungsort, Anfragen an Wetter-, Karten- und Update-Dienste), werden gesendet, damit diese Funktionen funktionieren (Art. 6 Abs. 1 lit. b DSGVO / UK GDPR).</li>
 <li>Einige der oben genannten Dienste (u. a. Expo, NASA, NOAA, CelesTrak und Wikipedia) haben Server in den USA, daher werden technische Verbindungsdaten (z. B. die IP-Adresse) außerhalb des Vereinigten Königreichs und des Europäischen Wirtschaftsraums übermittelt.</li>
-<li>Du hast das Recht auf Auskunft, Berichtigung und Löschung deiner Daten, auf Einschränkung der Verarbeitung und auf Widerspruch sowie das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren (z. B. in deinem Land oder im Vereinigten Königreich beim Information Commissioner’s Office, ICO).</li>
+<li>Expo verarbeitet die Update-Daten im Auftrag des Autors nach seinen Bedingungen, die die EU-Standardvertragsklauseln enthalten, und hält sich an das EU-U.S. Data Privacy Framework mit der Erweiterung für das Vereinigte Königreich. Mit den übrigen Diensten verbindet sich dein Handy direkt, wenn du eine Funktion nutzt; sie sind eigene Verantwortliche mit eigenen Datenschutzregeln, und der Autor gibt ihnen keine Daten über dich weiter.</li>
+<li>Du hast das Recht auf Auskunft, Berichtigung und Löschung deiner Daten, auf Einschränkung der Verarbeitung, auf Widerspruch und auf Datenübertragbarkeit; schreib dafür an die oben genannte E-Mail-Adresse. Du kannst dich auch bei einer Datenschutzaufsichtsbehörde beschweren (z. B. in deinem Land oder im Vereinigten Königreich beim Information Commissioner’s Office, ICO).</li>
+<li>Die App erstellt keine Profile und trifft keine automatisierten Entscheidungen über dich.</li>
 </ul>
 <h2>Daten löschen und Kinder</h2>
 <ul>
-<li>Wir speichern deine Daten auf keinem Server. Alle App-Daten löschst du, indem du die App deinstallierst oder ihre Daten in den Android-Einstellungen löschst.</li>
+<li>Die App speichert deine Daten auf keinem Server; die einzige Ausnahme sind Nachrichten, die du selbst an den Autor schickst. Alle App-Daten löschst du, indem du die App deinstallierst oder ihre Daten in den Android-Einstellungen löschst.</li>
 <li>Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt keine Daten, die dich direkt identifizieren (wie Name oder E-Mail-Adresse).</li>
 </ul>
 <h2>Änderungen</h2>
@@ -196,13 +205,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion es una aplicación de astronomía creada por un particular. No tiene cuentas, anuncios ni analítica, no te rastrea y no vende ningún dato. A continuación explicamos qué datos envía y a quién.</p>
 <h2>Lo que se queda en el teléfono</h2>
 <ul>
-<li>Los ajustes, los lugares elegidos, el diario de observación con fotos, el plan de la noche, los recordatorios y la lista de equipaje se guardan solo en el teléfono.</li>
+<li>Los ajustes, los lugares elegidos, el diario de observación con fotos, el plan de la noche, los recordatorios y la lista de equipaje se guardan solo en el teléfono y permanecen allí hasta que los borres.</li>
 <li>Las fotos de la cámara y de la galería (también en la pantalla «¿Qué hay en mi foto?») se procesan en el teléfono y no se suben a ninguna parte.</li>
 <li>Las copias del diario las creas tú y decides dónde guardarlas o a quién enviarlas.</li>
 </ul>
 <h2>Ubicación</h2>
 <ul>
-<li>La aplicación necesita un lugar de observación para calcular el cielo, el tiempo y las horas de los fenómenos. Lo eliges de una lista, en el mapa o con el buscador. La aplicación usa el GPS solo cuando tocas «Usar mi ubicación».</li>
+<li>La aplicación necesita un lugar de observación para calcular el cielo, el tiempo y las horas de los fenómenos. Lo eliges de una lista, en el mapa o con el buscador. La aplicación usa el GPS solo después de que lo permitas en Android, por ejemplo al tocar «Usar mi ubicación». Con ese permiso, mientras la aplicación está abierta, mantiene ese lugar al día y muestra tu posición en el mapa. Puedes retirar el permiso cuando quieras en los ajustes de Android.</li>
 <li>La aplicación no rastrea tu ubicación en segundo plano. Las notificaciones comprobadas en segundo plano (aurora, noche despejada, pasos de la ISS) usan el lugar guardado.</li>
 </ul>
 <h2>Qué envía la aplicación y a quién</h2>
@@ -212,13 +221,14 @@ article.shown { display: block; }
 <li>La zona visible en el mapa de nubes va a EUMETSAT y al Deutscher Wetterdienst (imágenes de satélite), y los puntos de esa zona a Open-Meteo.</li>
 <li>Sin ningún dato sobre ti, la aplicación descarga datos de la NASA, JPL, NOAA, CelesTrak, el CDS de Estrasburgo y VizieR (imágenes y catálogos del cielo), Wikipedia (descripciones de objetos) y listas de supernovas.</li>
 <li>Cada uno de estos servicios ve la dirección IP del teléfono y puede guardarla brevemente en sus registros según sus propias normas. No les pasamos ningún identificador de usuario.</li>
+<li>Las conexiones con servicios de internet están cifradas (HTTPS). Solo la conexión con tu propio equipo en la red local (telescopio, cámara) no está cifrada, y no pasa por internet.</li>
 <li>Las actualizaciones de la aplicación llegan del servidor de Expo (EAS Update). Al buscar actualizaciones se envía la versión de la aplicación, el sistema operativo y un identificador aleatorio de instalación, no vinculado a ti.</li>
 <li>Los botones «Ir allí» y «Añadir al calendario» abren Google Maps o tu calendario con los datos del lugar o del evento; a partir de ahí se aplican las normas de esas aplicaciones.</li>
 </ul>
 <h2>Permisos</h2>
 <ul>
 <li>Cámara: el cielo a través de la cámara y fotos del cielo; las imágenes se quedan en el teléfono.</li>
-<li>Ubicación: solo para fijar el lugar de observación cuando lo pidas.</li>
+<li>Ubicación: para fijar el lugar de observación y mostrar tu posición en el mapa, solo mientras la aplicación está abierta.</li>
 <li>Notificaciones: recordatorios de fenómenos, programados en el teléfono.</li>
 <li>Fotos y archivos: solo los que elijas tú (foto del diario, copia del diario, fotogramas guardados de una cámara astronómica).</li>
 <li>Red local y USB: el control del telescopio y de la cámara ocurre solo entre el teléfono y tu equipo.</li>
@@ -228,17 +238,19 @@ article.shown { display: block; }
 <ul>
 <li>El responsable del tratamiento es Dominik Kędzior (en Google Play, desarrollador «Reach The Stars»), correo: stargazerscompanion@gmail.com.</li>
 <li>El botón «Enviar comentarios» abre el menú de compartir del sistema con un mensaje listo (versión de la aplicación, sistema, nombre del lugar sin coordenadas, último error). Tú decides si lo envías y a quién.</li>
-<li>Si escribes al autor (por correo o enviando comentarios), tu dirección y tu mensaje se usan solo para responder y mejorar la aplicación (art. 6.1.f RGPD / UK GDPR). Los guardamos solo el tiempo necesario y después los borramos; también puedes pedir que se borren antes.</li>
+<li>Si escribes al autor (por correo o enviando comentarios), tu dirección y tu mensaje se usan solo para responder y mejorar la aplicación (art. 6.1.f RGPD / UK GDPR). Los guardamos como máximo 12 meses desde el último mensaje sobre el asunto y después los borramos; puedes pedir que se borren antes.</li>
 </ul>
 <h2>Base jurídica, transferencias de datos y tus derechos (RGPD / UK GDPR)</h2>
 <ul>
 <li>Los datos necesarios para las funciones que usas (lugar de observación, consultas a servicios de tiempo, mapas y actualizaciones) se envían para que esas funciones funcionen (art. 6.1.b RGPD / UK GDPR).</li>
 <li>Algunos de los servicios anteriores (entre ellos Expo, NASA, NOAA, CelesTrak y Wikipedia) tienen servidores en EE. UU., por lo que los datos técnicos de conexión (como la dirección IP) se transfieren fuera del Reino Unido y del Espacio Económico Europeo.</li>
-<li>Tienes derecho a acceder a tus datos, rectificarlos y suprimirlos, a limitar su tratamiento y a oponerte a él, y a presentar una reclamación ante una autoridad de protección de datos (por ejemplo, la de tu país o, en el Reino Unido, la Information Commissioner’s Office, ICO).</li>
+<li>Expo trata los datos de actualización por cuenta del autor según sus condiciones, que incluyen las cláusulas contractuales tipo de la UE, y cumple el Marco de Privacidad de Datos UE-EE. UU. (EU-U.S. Data Privacy Framework) con su extensión para el Reino Unido. Con los demás servicios tu teléfono se conecta directamente cuando usas una función; son responsables independientes con sus propias políticas de privacidad, y el autor no les pasa ningún dato sobre ti.</li>
+<li>Tienes derecho a acceder a tus datos, rectificarlos y suprimirlos, a limitar su tratamiento, a oponerte a él y a la portabilidad de los datos; para ejercerlos, escribe a la dirección de correo indicada arriba. También puedes presentar una reclamación ante una autoridad de protección de datos (por ejemplo, la de tu país o, en el Reino Unido, la Information Commissioner’s Office, ICO).</li>
+<li>La aplicación no elabora perfiles de los usuarios ni toma decisiones automatizadas sobre ellos.</li>
 </ul>
 <h2>Borrar los datos y menores</h2>
 <ul>
-<li>No guardamos tus datos en ningún servidor. Borras todos los datos de la aplicación desinstalándola o borrando sus datos en los ajustes de Android.</li>
+<li>La aplicación no guarda tus datos en ningún servidor; la única excepción son los mensajes que tú mismo envíes al autor. Borras todos los datos de la aplicación desinstalándola o borrando sus datos en los ajustes de Android.</li>
 <li>La aplicación no está dirigida a menores de 13 años y no recoge datos que te identifiquen directamente (como tu nombre o tu correo electrónico).</li>
 </ul>
 <h2>Cambios</h2>
@@ -252,13 +264,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion est une application d’astronomie créée par un particulier. Elle n’a ni comptes, ni publicité, ni outils d’analyse, ne vous suit pas et ne vend aucune donnée. Voici quelles données elle envoie et à qui.</p>
 <h2>Ce qui reste sur le téléphone</h2>
 <ul>
-<li>Les réglages, les lieux choisis, le journal d’observation avec ses photos, le plan de la nuit, les rappels et la liste à emporter sont enregistrés uniquement sur le téléphone.</li>
+<li>Les réglages, les lieux choisis, le journal d’observation avec ses photos, le plan de la nuit, les rappels et la liste à emporter sont enregistrés uniquement sur le téléphone et y restent jusqu’à ce que vous les supprimiez.</li>
 <li>Les photos de l’appareil photo et de la galerie (y compris sur l’écran « Qu’y a-t-il sur ma photo ? ») sont traitées sur le téléphone et ne sont envoyées nulle part.</li>
 <li>Vous créez vous-même les sauvegardes du journal et décidez où les enregistrer ou à qui les envoyer.</li>
 </ul>
 <h2>Position</h2>
 <ul>
-<li>L’application a besoin d’un lieu d’observation pour calculer le ciel, la météo et les horaires des phénomènes. Vous le choisissez dans une liste, sur la carte ou avec la recherche. L’application n’utilise le GPS que lorsque vous touchez « Utiliser ma position ».</li>
+<li>L’application a besoin d’un lieu d’observation pour calculer le ciel, la météo et les horaires des phénomènes. Vous le choisissez dans une liste, sur la carte ou avec la recherche. L’application n’utilise le GPS qu’après votre autorisation dans Android, par exemple en touchant « Utiliser ma position ». Avec cette autorisation, tant que l’application est ouverte, elle tient ce lieu à jour et affiche votre position sur la carte. Vous pouvez retirer l’autorisation à tout moment dans les réglages d’Android.</li>
 <li>L’application ne suit pas votre position en arrière-plan. Les notifications vérifiées en arrière-plan (aurore, nuit dégagée, passages de l’ISS) utilisent le lieu enregistré.</li>
 </ul>
 <h2>Ce que l’application envoie et à qui</h2>
@@ -268,13 +280,14 @@ article.shown { display: block; }
 <li>La zone visible sur la carte des nuages va à EUMETSAT et au Deutscher Wetterdienst (images satellite), et des points de cette zone à Open-Meteo.</li>
 <li>Sans aucune donnée vous concernant, l’application télécharge des données de la NASA, du JPL, de la NOAA, de CelesTrak, du CDS de Strasbourg et de VizieR (images et catalogues du ciel), de Wikipédia (descriptions d’objets) et de listes de supernovae.</li>
 <li>Chacun de ces services voit l’adresse IP du téléphone et peut la conserver brièvement dans ses journaux selon ses propres règles. Nous ne leur transmettons aucun identifiant d’utilisateur.</li>
+<li>Les connexions aux services Internet sont chiffrées (HTTPS). Seule la connexion à votre propre matériel sur le réseau local (télescope, appareil photo) n’est pas chiffrée, et elle ne passe pas par Internet.</li>
 <li>Les mises à jour de l’application viennent du serveur Expo (EAS Update). Lors de la vérification, la version de l’application, le système et un identifiant d’installation aléatoire, non lié à vous, sont envoyés.</li>
 <li>Les boutons « Y aller » et « Ajouter au calendrier » ouvrent Google Maps ou votre calendrier avec le lieu ou l’événement ; ensuite, les règles de ces applications s’appliquent.</li>
 </ul>
 <h2>Autorisations</h2>
 <ul>
 <li>Appareil photo : le ciel à travers la caméra et les photos du ciel ; les images restent sur le téléphone.</li>
-<li>Position : uniquement pour définir le lieu d’observation, à votre demande.</li>
+<li>Position : pour définir le lieu d’observation et afficher votre position sur la carte, uniquement quand l’application est ouverte.</li>
 <li>Notifications : rappels de phénomènes, programmés sur le téléphone.</li>
 <li>Photos et fichiers : uniquement ceux que vous choisissez (photo du journal, sauvegarde du journal, images enregistrées d’une caméra astronomique).</li>
 <li>Réseau local et USB : le pilotage du télescope et de l’appareil photo se fait uniquement entre le téléphone et votre matériel.</li>
@@ -284,17 +297,19 @@ article.shown { display: block; }
 <ul>
 <li>Le responsable du traitement est Dominik Kędzior (sur Google Play, développeur « Reach The Stars »), e-mail : stargazerscompanion@gmail.com.</li>
 <li>Le bouton « Envoyer un avis » ouvre le partage du système avec un message prêt (version de l’application, système, nom du lieu sans coordonnées, dernière erreur). Vous décidez s’il faut l’envoyer et à qui.</li>
-<li>Si vous écrivez à l’auteur (par e-mail ou en envoyant un avis), votre adresse et votre message servent uniquement à vous répondre et à améliorer l’application (art. 6, par. 1, point f) du RGPD / UK GDPR). Nous les conservons seulement le temps nécessaire, puis nous les supprimons ; vous pouvez aussi demander leur suppression plus tôt.</li>
+<li>Si vous écrivez à l’auteur (par e-mail ou en envoyant un avis), votre adresse et votre message servent uniquement à vous répondre et à améliorer l’application (art. 6, par. 1, point f) du RGPD / UK GDPR). Nous les conservons au plus 12 mois après le dernier message sur le sujet, puis nous les supprimons ; vous pouvez demander leur suppression plus tôt.</li>
 </ul>
 <h2>Base juridique, transferts de données et vos droits (RGPD / UK GDPR)</h2>
 <ul>
 <li>Les données nécessaires aux fonctions que vous utilisez (lieu d’observation, requêtes aux services de météo, de cartes et de mises à jour) sont envoyées pour que ces fonctions marchent (art. 6, par. 1, point b) du RGPD / UK GDPR).</li>
 <li>Certains des services cités plus haut (notamment Expo, la NASA, la NOAA, CelesTrak et Wikipédia) ont des serveurs aux États-Unis : les données techniques de connexion (comme l’adresse IP) sont donc transférées hors du Royaume-Uni et de l’Espace économique européen.</li>
-<li>Vous avez le droit d’accéder à vos données, de les rectifier et de les effacer, de limiter leur traitement et de vous y opposer, ainsi que d’introduire une réclamation auprès d’une autorité de protection des données (par exemple la CNIL en France, ou au Royaume-Uni l’Information Commissioner’s Office, ICO).</li>
+<li>Expo traite les données de mise à jour pour le compte de l’auteur selon ses conditions, qui incluent les clauses contractuelles types de l’UE, et adhère au cadre de protection des données UE–États-Unis (EU-U.S. Data Privacy Framework) et à son extension au Royaume-Uni. Avec les autres services, votre téléphone se connecte directement quand vous utilisez une fonction ; ce sont des responsables de traitement distincts, avec leurs propres politiques de confidentialité, et l’auteur ne leur transmet aucune donnée vous concernant.</li>
+<li>Vous avez le droit d’accéder à vos données, de les rectifier et de les effacer, de limiter leur traitement, de vous y opposer et à la portabilité des données ; pour exercer ces droits, écrivez à l’adresse e-mail indiquée plus haut. Vous pouvez aussi introduire une réclamation auprès d’une autorité de protection des données (par exemple la CNIL en France, ou au Royaume-Uni l’Information Commissioner’s Office, ICO).</li>
+<li>L’application ne fait aucun profilage et ne prend aucune décision automatisée vous concernant.</li>
 </ul>
 <h2>Suppression des données et enfants</h2>
 <ul>
-<li>Nous ne conservons vos données sur aucun serveur. Vous supprimez toutes les données de l’application en la désinstallant ou en effaçant ses données dans les réglages d’Android.</li>
+<li>L’application ne conserve vos données sur aucun serveur ; seule exception : les messages que vous envoyez vous-même à l’auteur. Vous supprimez toutes les données de l’application en la désinstallant ou en effaçant ses données dans les réglages d’Android.</li>
 <li>L’application ne s’adresse pas aux enfants de moins de 13 ans et ne collecte aucune donnée qui vous identifie directement (comme votre nom ou votre adresse e-mail).</li>
 </ul>
 <h2>Modifications</h2>
@@ -308,13 +323,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion è un’app di astronomia realizzata da un privato. Non ha account, pubblicità né strumenti di analisi, non ti traccia e non vende alcun dato. Qui sotto spieghiamo quali dati invia e a chi.</p>
 <h2>Cosa resta nel telefono</h2>
 <ul>
-<li>Impostazioni, luoghi scelti, diario di osservazione con foto, piano della notte, promemoria e lista delle cose da portare vengono salvati solo nel telefono.</li>
+<li>Impostazioni, luoghi scelti, diario di osservazione con foto, piano della notte, promemoria e lista delle cose da portare vengono salvati solo nel telefono e restano lì finché non li cancelli.</li>
 <li>Le foto della fotocamera e della galleria (anche nella schermata «Cosa c’è nella mia foto?») vengono elaborate nel telefono e non vengono caricate da nessuna parte.</li>
 <li>Le copie del diario le crei tu e decidi tu dove salvarle o a chi inviarle.</li>
 </ul>
 <h2>Posizione</h2>
 <ul>
-<li>L’app ha bisogno di un luogo di osservazione per calcolare il cielo, il meteo e gli orari dei fenomeni. Lo scegli da un elenco, sulla mappa o con la ricerca. L’app usa il GPS solo quando tocchi «Usa la mia posizione».</li>
+<li>L’app ha bisogno di un luogo di osservazione per calcolare il cielo, il meteo e gli orari dei fenomeni. Lo scegli da un elenco, sulla mappa o con la ricerca. L’app usa il GPS solo dopo che lo hai consentito in Android, per esempio toccando «Usa la mia posizione». Con questo permesso, mentre l’app è aperta, mantiene aggiornato quel luogo e mostra la tua posizione sulla mappa. Puoi revocare il permesso in qualsiasi momento nelle impostazioni di Android.</li>
 <li>L’app non traccia la tua posizione in background. Le notifiche controllate in background (aurora, notte serena, passaggi della ISS) usano il luogo salvato.</li>
 </ul>
 <h2>Cosa invia l’app e a chi</h2>
@@ -324,13 +339,14 @@ article.shown { display: block; }
 <li>L’area visibile sulla mappa delle nuvole va a EUMETSAT e al Deutscher Wetterdienst (immagini satellitari), i punti di quell’area a Open-Meteo.</li>
 <li>Senza alcun dato su di te, l’app scarica dati da NASA, JPL, NOAA, CelesTrak, CDS di Strasburgo e VizieR (immagini e cataloghi del cielo), Wikipedia (descrizioni degli oggetti) ed elenchi di supernove.</li>
 <li>Ognuno di questi servizi vede l’indirizzo IP del telefono e può conservarlo brevemente nei log secondo le proprie regole. Non trasmettiamo loro alcun identificativo dell’utente.</li>
+<li>Le connessioni ai servizi Internet sono cifrate (HTTPS). Solo la connessione alla tua attrezzatura nella rete locale (telescopio, fotocamera) non è cifrata, e non passa da Internet.</li>
 <li>Gli aggiornamenti dell’app arrivano dal server di Expo (EAS Update). Durante il controllo vengono inviati la versione dell’app, il sistema operativo e un identificativo casuale dell’installazione, non collegato a te.</li>
 <li>I pulsanti «Vai lì» e «Aggiungi al calendario» aprono Google Maps o il calendario con il luogo o l’evento; da lì valgono le regole di quelle app.</li>
 </ul>
 <h2>Autorizzazioni</h2>
 <ul>
 <li>Fotocamera: il cielo attraverso la fotocamera e foto del cielo; le immagini restano nel telefono.</li>
-<li>Posizione: solo per impostare il luogo di osservazione, quando lo chiedi tu.</li>
+<li>Posizione: per impostare il luogo di osservazione e mostrare la tua posizione sulla mappa, solo mentre l’app è aperta.</li>
 <li>Notifiche: promemoria sui fenomeni, programmati nel telefono.</li>
 <li>Foto e file: solo quelli che scegli tu (foto del diario, copia del diario, fotogrammi salvati da una camera astronomica).</li>
 <li>Rete locale e USB: il controllo del telescopio e della fotocamera avviene solo tra il telefono e la tua attrezzatura.</li>
@@ -340,17 +356,19 @@ article.shown { display: block; }
 <ul>
 <li>Il titolare del trattamento è Dominik Kędzior (su Google Play, sviluppatore «Reach The Stars»), e-mail: stargazerscompanion@gmail.com.</li>
 <li>Il pulsante «Invia un commento» apre la condivisione di sistema con un messaggio pronto (versione dell’app, sistema, nome del luogo senza coordinate, ultimo errore). Decidi tu se e a chi inviarlo.</li>
-<li>Se scrivi all’autore (via e-mail o inviando un commento), il tuo indirizzo e il messaggio servono solo a risponderti e a migliorare l’app (art. 6, par. 1, lett. f) GDPR / UK GDPR). Li conserviamo solo per il tempo necessario e poi li cancelliamo; puoi anche chiederne la cancellazione prima.</li>
+<li>Se scrivi all’autore (via e-mail o inviando un commento), il tuo indirizzo e il messaggio servono solo a risponderti e a migliorare l’app (art. 6, par. 1, lett. f) GDPR / UK GDPR). Li conserviamo al massimo 12 mesi dall’ultimo messaggio sull’argomento e poi li cancelliamo; puoi chiederne la cancellazione prima.</li>
 </ul>
 <h2>Base giuridica, trasferimento dei dati e i tuoi diritti (GDPR / UK GDPR)</h2>
 <ul>
 <li>I dati necessari alle funzioni che usi (luogo di osservazione, richieste ai servizi di meteo, mappe e aggiornamenti) vengono inviati perché queste funzioni possano operare (art. 6, par. 1, lett. b) GDPR / UK GDPR).</li>
 <li>Alcuni dei servizi indicati sopra (tra cui Expo, NASA, NOAA, CelesTrak e Wikipedia) hanno server negli Stati Uniti, quindi i dati tecnici di connessione (come l’indirizzo IP) vengono trasferiti fuori dal Regno Unito e dallo Spazio economico europeo.</li>
-<li>Hai il diritto di accedere ai tuoi dati, di rettificarli e cancellarli, di limitarne il trattamento e di opporti, e di presentare reclamo a un’autorità di protezione dei dati (per esempio il Garante privacy in Italia o, nel Regno Unito, l’Information Commissioner’s Office, ICO).</li>
+<li>Expo tratta i dati degli aggiornamenti per conto dell’autore secondo le proprie condizioni, che includono le clausole contrattuali tipo dell’UE, e aderisce al Data Privacy Framework UE-USA (EU-U.S. Data Privacy Framework) con la sua estensione per il Regno Unito. Con gli altri servizi il telefono si collega direttamente quando usi una funzione; sono titolari del trattamento autonomi con proprie informative sulla privacy, e l’autore non trasmette loro alcun dato su di te.</li>
+<li>Hai il diritto di accedere ai tuoi dati, di rettificarli e cancellarli, di limitarne il trattamento, di opporti e alla portabilità dei dati; per esercitarli, scrivi all’indirizzo e-mail indicato sopra. Puoi anche presentare reclamo a un’autorità di protezione dei dati (per esempio il Garante privacy in Italia o, nel Regno Unito, l’Information Commissioner’s Office, ICO).</li>
+<li>L’app non effettua profilazione e non prende decisioni automatizzate che ti riguardano.</li>
 </ul>
 <h2>Cancellazione dei dati e minori</h2>
 <ul>
-<li>Non conserviamo i tuoi dati su alcun server. Cancelli tutti i dati dell’app disinstallandola o cancellandone i dati nelle impostazioni di Android.</li>
+<li>L’app non conserva i tuoi dati su alcun server; l’unica eccezione sono i messaggi che invii tu stesso all’autore. Cancelli tutti i dati dell’app disinstallandola o cancellandone i dati nelle impostazioni di Android.</li>
 <li>L’app non è rivolta ai minori di 13 anni e non raccoglie dati che ti identificano direttamente (come nome o indirizzo e-mail).</li>
 </ul>
 <h2>Modifiche</h2>
@@ -364,13 +382,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion é um app de astronomia feito por uma pessoa física. Não tem contas, anúncios nem análises, não rastreia você e não vende nenhum dado. Abaixo explicamos quais dados ele envia e para quem.</p>
 <h2>O que fica no celular</h2>
 <ul>
-<li>As configurações, os lugares escolhidos, o diário de observação com fotos, o plano da noite, os lembretes e a lista do que levar ficam salvos só no celular.</li>
+<li>As configurações, os lugares escolhidos, o diário de observação com fotos, o plano da noite, os lembretes e a lista do que levar ficam salvos só no celular e continuam lá até você apagá-los.</li>
 <li>As fotos da câmera e da galeria (inclusive na tela “O que tem na minha foto?”) são processadas no celular e não são enviadas para lugar nenhum.</li>
 <li>Você mesmo cria as cópias do diário e decide onde salvá-las ou para quem enviá-las.</li>
 </ul>
 <h2>Localização</h2>
 <ul>
-<li>O app precisa de um local de observação para calcular o céu, o tempo e os horários dos fenômenos. Você o escolhe em uma lista, no mapa ou na busca. O app usa o GPS só quando você toca em “Usar minha localização”.</li>
+<li>O app precisa de um local de observação para calcular o céu, o tempo e os horários dos fenômenos. Você o escolhe em uma lista, no mapa ou na busca. O app usa o GPS só depois que você permite no Android, por exemplo tocando em “Usar minha localização”. Com essa permissão, enquanto o app está aberto, ele mantém esse local atualizado e mostra sua posição no mapa. Você pode retirar a permissão a qualquer momento nas configurações do Android.</li>
 <li>O app não rastreia sua localização em segundo plano. As notificações verificadas em segundo plano (aurora, noite limpa, passagens da ISS) usam o local salvo.</li>
 </ul>
 <h2>O que o app envia e para quem</h2>
@@ -380,13 +398,14 @@ article.shown { display: block; }
 <li>A área visível no mapa de nuvens vai para a EUMETSAT e o Deutscher Wetterdienst (imagens de satélite), e pontos dessa área vão para o Open-Meteo.</li>
 <li>Sem nenhum dado sobre você, o app baixa dados da NASA, JPL, NOAA, CelesTrak, CDS de Estrasburgo e VizieR (imagens e catálogos do céu), Wikipédia (descrições dos objetos) e listas de supernovas.</li>
 <li>Cada um desses serviços vê o endereço IP do celular e pode guardá-lo por pouco tempo nos registros do servidor, conforme as próprias regras. Não passamos nenhum identificador de usuário a eles.</li>
+<li>As conexões com serviços na internet são criptografadas (HTTPS). Só a conexão com seu próprio equipamento na rede local (telescópio, câmera) não é criptografada, e ela não passa pela internet.</li>
 <li>As atualizações do app vêm do servidor da Expo (EAS Update). Ao verificar atualizações, são enviados a versão do app, o sistema e um identificador aleatório da instalação, sem ligação com você.</li>
 <li>Os botões “Ir até lá” e “Adicionar à agenda” abrem o Google Maps ou a sua agenda com o lugar ou o evento; a partir daí valem as regras desses apps.</li>
 </ul>
 <h2>Permissões</h2>
 <ul>
 <li>Câmera: o céu pela câmera e fotos do céu; as imagens ficam no celular.</li>
-<li>Localização: só para definir o local de observação quando você pedir.</li>
+<li>Localização: para definir o local de observação e mostrar sua posição no mapa, só enquanto o app está aberto.</li>
 <li>Notificações: lembretes de fenômenos, agendados no celular.</li>
 <li>Fotos e arquivos: só os que você escolher (foto do diário, cópia do diário, quadros salvos de uma câmera astronômica).</li>
 <li>Rede local e USB: o controle do telescópio e da câmera acontece só entre o celular e o seu equipamento.</li>
@@ -396,17 +415,19 @@ article.shown { display: block; }
 <ul>
 <li>O controlador dos dados é Dominik Kędzior (no Google Play, desenvolvedor “Reach The Stars”), e-mail: stargazerscompanion@gmail.com.</li>
 <li>O botão “Enviar comentários” abre o compartilhamento do sistema com uma mensagem pronta (versão do app, sistema, nome do lugar sem coordenadas, último erro). Você decide se e para quem enviar.</li>
-<li>Se você escrever para o autor (por e-mail ou enviando comentários), seu endereço e sua mensagem são usados só para responder e melhorar o app (art. 6.º, n.º 1, alínea f) do RGPD / UK GDPR). Guardamos esses dados só pelo tempo necessário e depois os apagamos; você também pode pedir que sejam apagados antes.</li>
+<li>Se você escrever para o autor (por e-mail ou enviando comentários), seu endereço e sua mensagem são usados só para responder e melhorar o app (art. 6.º, n.º 1, alínea f) do RGPD / UK GDPR). Guardamos esses dados por no máximo 12 meses depois da última mensagem sobre o assunto e depois os apagamos; você pode pedir que sejam apagados antes.</li>
 </ul>
 <h2>Base legal, transferência de dados e seus direitos (RGPD / UK GDPR e LGPD)</h2>
 <ul>
 <li>Os dados necessários para as funções que você usa (local de observação, consultas a serviços de tempo, mapas e atualizações) são enviados para que essas funções funcionem (art. 6.º, n.º 1, alínea b) do RGPD / UK GDPR; no Brasil, art. 7.º, V da LGPD).</li>
 <li>Alguns dos serviços acima (entre eles Expo, NASA, NOAA, CelesTrak e Wikipédia) têm servidores nos EUA, então dados técnicos de conexão (como o endereço IP) são transferidos para fora do Reino Unido, do Espaço Econômico Europeu e do Brasil.</li>
-<li>Você tem direito de acessar, corrigir e apagar seus dados, de limitar o tratamento e de se opor a ele, e de apresentar reclamação a uma autoridade de proteção de dados (por exemplo, a ANPD no Brasil ou, no Reino Unido, o Information Commissioner’s Office, ICO).</li>
+<li>A Expo trata os dados de atualização em nome do autor conforme seus termos, que incluem as cláusulas contratuais padrão da UE, e segue o EU-U.S. Data Privacy Framework com a extensão para o Reino Unido. Com os demais serviços, seu celular se conecta diretamente quando você usa uma função; eles são controladores independentes, com políticas de privacidade próprias, e o autor não repassa a eles nenhum dado sobre você.</li>
+<li>Você tem direito de acessar, corrigir e apagar seus dados, de limitar o tratamento, de se opor a ele e à portabilidade dos dados; para exercê-los, escreva para o e-mail indicado acima. Você também pode apresentar reclamação a uma autoridade de proteção de dados (por exemplo, a ANPD no Brasil ou, no Reino Unido, o Information Commissioner’s Office, ICO).</li>
+<li>O app não cria perfis dos usuários nem toma decisões automatizadas sobre eles.</li>
 </ul>
 <h2>Exclusão de dados e crianças</h2>
 <ul>
-<li>Não guardamos seus dados em nenhum servidor. Você apaga todos os dados do app ao desinstalá-lo ou ao limpar os dados dele nas configurações do Android.</li>
+<li>O app não guarda seus dados em nenhum servidor; a única exceção são as mensagens que você mesmo envia ao autor. Você apaga todos os dados do app ao desinstalá-lo ou ao limpar os dados dele nas configurações do Android.</li>
 <li>O app não é destinado a crianças menores de 13 anos e não coleta dados que identifiquem você diretamente (como nome ou e-mail).</li>
 </ul>
 <h2>Alterações</h2>
@@ -420,13 +441,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion — астрономічний застосунок, створений приватною особою. У ньому немає облікових записів, реклами й аналітики, він не стежить за вами й не продає жодних даних. Нижче описано, які дані він надсилає і кому.</p>
 <h2>Що залишається в телефоні</h2>
 <ul>
-<li>Налаштування, вибрані місця, щоденник спостережень із фото, план ночі, нагадування й список речей зберігаються лише в телефоні.</li>
+<li>Налаштування, вибрані місця, щоденник спостережень із фото, план ночі, нагадування й список речей зберігаються лише в телефоні й залишаються там, доки ви їх не видалите.</li>
 <li>Фото з камери та галереї (також на екрані «Що на моєму фото?») обробляються в телефоні й нікуди не надсилаються.</li>
 <li>Резервні копії щоденника ви створюєте самі й самі вирішуєте, де їх зберегти або кому надіслати.</li>
 </ul>
 <h2>Місцезнаходження</h2>
 <ul>
-<li>Застосунку потрібне місце спостереження, щоб рахувати небо, погоду й час явищ. Ви вибираєте його зі списку, на мапі або в пошуку. GPS застосунок використовує лише тоді, коли ви торкнетеся «Використати моє місцезнаходження».</li>
+<li>Застосунку потрібне місце спостереження, щоб рахувати небо, погоду й час явищ. Ви вибираєте його зі списку, на мапі або в пошуку. GPS застосунок використовує лише після вашого дозволу в Android, наприклад коли ви торкнетеся «Використати моє місцезнаходження». З цим дозволом, поки застосунок відкритий, він оновлює це місце й показує ваше положення на мапі. Дозвіл можна будь-коли відкликати в налаштуваннях Android.</li>
 <li>Застосунок не стежить за місцезнаходженням у фоні. Сповіщення, які перевіряються у фоні (полярне сяйво, ясна ніч, прольоти МКС), використовують збережене місце.</li>
 </ul>
 <h2>Що й кому надсилає застосунок</h2>
@@ -436,13 +457,14 @@ article.shown { display: block; }
 <li>Область, видима на мапі хмар, надходить до EUMETSAT і Deutscher Wetterdienst (супутникові знімки), а точки цієї області — до Open-Meteo.</li>
 <li>Без жодних даних про вас застосунок завантажує дані NASA, JPL, NOAA, CelesTrak, CDS у Страсбурзі й VizieR (знімки й каталоги неба), Вікіпедії (описи об’єктів) і списки наднових.</li>
 <li>Кожна з цих служб бачить IP-адресу телефона й може недовго зберігати її в журналах сервера за власними правилами. Ми не передаємо їм жодного ідентифікатора користувача.</li>
+<li>З’єднання з інтернет-службами зашифровані (HTTPS). Без шифрування лише з’єднання з вашим власним обладнанням у локальній мережі (телескоп, фотоапарат), яке не виходить в інтернет.</li>
 <li>Оновлення застосунку надходять із сервера Expo (EAS Update). Під час перевірки оновлень надсилаються версія застосунку, система й випадковий ідентифікатор встановлення, не пов’язаний із вами.</li>
 <li>Кнопки «Поїхати туди» й «Додати до календаря» відкривають Google Карти або календар із даними місця чи події; далі діють правила цих застосунків.</li>
 </ul>
 <h2>Дозволи</h2>
 <ul>
 <li>Камера: небо через камеру й фото неба; зображення залишаються в телефоні.</li>
-<li>Місцезнаходження: лише щоб визначити місце спостереження, коли ви про це попросите.</li>
+<li>Місцезнаходження: щоб визначити місце спостереження й показати ваше положення на мапі, лише поки застосунок відкритий.</li>
 <li>Сповіщення: нагадування про явища, заплановані в телефоні.</li>
 <li>Фото й файли: лише ті, які ви виберете самі (фото до щоденника, копія щоденника, кадри з астрономічної камери).</li>
 <li>Локальна мережа й USB: керування телескопом і фотоапаратом відбувається лише між телефоном і вашим обладнанням.</li>
@@ -452,17 +474,19 @@ article.shown { display: block; }
 <ul>
 <li>Контролер даних — Dominik Kędzior (у Google Play розробник «Reach The Stars»), електронна пошта: stargazerscompanion@gmail.com.</li>
 <li>Кнопка «Надіслати відгук» відкриває системне вікно поширення з готовим повідомленням (версія застосунку, система, назва місця без координат, остання помилка). Ви самі вирішуєте, чи надсилати його і кому.</li>
-<li>Якщо ви пишете авторові (електронною поштою або надсилаючи відгук), ваша адреса й повідомлення використовуються лише для відповіді та покращення застосунку (ст. 6(1)(f) GDPR / UK GDPR). Ми зберігаємо їх лише стільки, скільки потрібно, а потім видаляємо; ви можете попросити видалити їх раніше.</li>
+<li>Якщо ви пишете авторові (електронною поштою або надсилаючи відгук), ваша адреса й повідомлення використовуються лише для відповіді та покращення застосунку (ст. 6(1)(f) GDPR / UK GDPR). Ми зберігаємо їх не довше 12 місяців від останнього повідомлення у справі, а потім видаляємо; ви можете попросити видалити їх раніше.</li>
 </ul>
 <h2>Правова підстава, передавання даних і ваші права (GDPR / UK GDPR)</h2>
 <ul>
 <li>Дані, потрібні для функцій, якими ви користуєтеся (місце спостереження, запити до служб погоди, мап і оновлень), надсилаються, щоб ці функції працювали (ст. 6(1)(b) GDPR / UK GDPR).</li>
 <li>Деякі з наведених вище служб (зокрема Expo, NASA, NOAA, CelesTrak і Вікіпедія) мають сервери в США, тож технічні дані з’єднання (наприклад, IP-адреса) передаються за межі Великої Британії та Європейського економічного простору.</li>
-<li>Ви маєте право на доступ до своїх даних, їх виправлення й видалення, обмеження обробки та заперечення проти неї, а також право подати скаргу до органу захисту даних (наприклад, у своїй країні або у Великій Британії — до Офісу Інформаційного комісара, Information Commissioner’s Office, ICO).</li>
+<li>Expo обробляє дані оновлень від імені автора за своїми умовами, які містять стандартні договірні положення ЄС, і дотримується EU-U.S. Data Privacy Framework з розширенням для Великої Британії. З іншими службами ваш телефон з’єднується напряму, коли ви користуєтеся функцією; вони є окремими контролерами з власними політиками конфіденційності, і автор не передає їм жодних даних про вас.</li>
+<li>Ви маєте право на доступ до своїх даних, їх виправлення й видалення, обмеження обробки, заперечення проти неї та перенесення даних; щоб скористатися ними, напишіть на адресу електронної пошти, указану вище. Ви також можете подати скаргу до органу захисту даних (наприклад, у своїй країні або у Великій Британії — до Офісу Інформаційного комісара, Information Commissioner’s Office, ICO).</li>
+<li>Застосунок не створює профілів користувачів і не ухвалює щодо них автоматизованих рішень.</li>
 </ul>
 <h2>Видалення даних і діти</h2>
 <ul>
-<li>Ми не зберігаємо ваших даних на жодному сервері. Усі дані застосунку видалите, видаливши його або очистивши його дані в налаштуваннях Android.</li>
+<li>Застосунок не зберігає ваших даних на жодному сервері; виняток — лише повідомлення, які ви самі надсилаєте авторові. Усі дані застосунку видалите, видаливши його або очистивши його дані в налаштуваннях Android.</li>
 <li>Застосунок не призначений для дітей до 13 років і не збирає даних, які прямо ідентифікують вас (як-от ім’я чи адреса електронної пошти).</li>
 </ul>
 <h2>Зміни</h2>
@@ -476,13 +500,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion je astronomická aplikace, kterou vytváří soukromá osoba. Nemá účty, reklamy ani analytiku, nesleduje vás a neprodává žádná data. Níže popisujeme, jaká data posílá a komu.</p>
 <h2>Co zůstává v telefonu</h2>
 <ul>
-<li>Nastavení, vybraná místa, deník pozorování s fotkami, plán noci, připomínky a seznam věcí s sebou se ukládají jen v telefonu.</li>
+<li>Nastavení, vybraná místa, deník pozorování s fotkami, plán noci, připomínky a seznam věcí s sebou se ukládají jen v telefonu a zůstávají tam, dokud je nesmažete.</li>
 <li>Fotky z fotoaparátu a z galerie (i na obrazovce „Co je na mé fotce?“) se zpracovávají v telefonu a nikam se neodesílají.</li>
 <li>Zálohy deníku vytváříte sami a sami rozhodujete, kam je uložit nebo komu je poslat.</li>
 </ul>
 <h2>Poloha</h2>
 <ul>
-<li>Aplikace potřebuje místo pozorování, aby spočítala oblohu, počasí a časy úkazů. Vyberete ho ze seznamu, na mapě nebo vyhledáním. GPS aplikace používá jen tehdy, když klepnete na „Použít mou polohu“.</li>
+<li>Aplikace potřebuje místo pozorování, aby spočítala oblohu, počasí a časy úkazů. Vyberete ho ze seznamu, na mapě nebo vyhledáním. GPS aplikace používá až po vašem povolení v Androidu, například když klepnete na „Použít mou polohu“. S tímto povolením, dokud je aplikace otevřená, udržuje toto místo aktuální a ukazuje vaši polohu na mapě. Povolení můžete kdykoli odvolat v nastavení Androidu.</li>
 <li>Aplikace nesleduje polohu na pozadí. Oznámení kontrolovaná na pozadí (polární záře, jasná noc, přelety ISS) používají uložené místo.</li>
 </ul>
 <h2>Co a komu aplikace posílá</h2>
@@ -492,13 +516,14 @@ article.shown { display: block; }
 <li>Oblast zobrazená na mapě oblačnosti jde do EUMETSAT a Deutscher Wetterdienst (snímky z družic), body této oblasti do Open-Meteo.</li>
 <li>Bez jakýchkoli údajů o vás aplikace stahuje data z NASA, JPL, NOAA, CelesTrak, CDS ve Štrasburku a VizieR (snímky a katalogy oblohy), z Wikipedie (popisy objektů) a ze seznamů supernov.</li>
 <li>Každá z těchto služeb vidí IP adresu telefonu a může ji krátce uchovávat v záznamech serveru podle vlastních pravidel. Nepředáváme jim žádný identifikátor uživatele.</li>
+<li>Spojení se službami na internetu jsou šifrovaná (HTTPS). Nešifrované je jen spojení s vaším vlastním vybavením v místní síti (dalekohled, fotoaparát), které nevede přes internet.</li>
 <li>Aktualizace aplikace přicházejí ze serveru Expo (EAS Update). Při kontrole aktualizací se posílá verze aplikace, systém a náhodný identifikátor instalace, který s vámi není spojen.</li>
 <li>Tlačítka „Jet tam“ a „Přidat do kalendáře“ otevřou Mapy Google nebo kalendář s údaji o místě či události; dál platí pravidla těchto aplikací.</li>
 </ul>
 <h2>Oprávnění</h2>
 <ul>
 <li>Fotoaparát: obloha přes kameru a snímky oblohy; obraz zůstává v telefonu.</li>
-<li>Poloha: jen k určení místa pozorování, když o to požádáte.</li>
+<li>Poloha: k určení místa pozorování a zobrazení vaší polohy na mapě, jen když je aplikace otevřená.</li>
 <li>Oznámení: připomínky úkazů, naplánované v telefonu.</li>
 <li>Fotky a soubory: jen ty, které sami vyberete (fotka do deníku, záloha deníku, snímky uložené z astronomické kamery).</li>
 <li>Místní síť a USB: ovládání dalekohledu a fotoaparátu probíhá jen mezi telefonem a vaším vybavením.</li>
@@ -508,17 +533,19 @@ article.shown { display: block; }
 <ul>
 <li>Správcem údajů je Dominik Kędzior (v Google Play vývojář „Reach The Stars“), e-mail: stargazerscompanion@gmail.com.</li>
 <li>Tlačítko „Poslat připomínky“ otevře systémové sdílení s připravenou zprávou (verze aplikace, systém, název místa bez souřadnic, poslední chyba). Sami rozhodnete, zda a komu ji pošlete.</li>
-<li>Pokud autorovi napíšete (e-mailem nebo odesláním připomínek), vaši adresu a zprávu použijeme jen k odpovědi a ke zlepšení aplikace (čl. 6 odst. 1 písm. f) GDPR / UK GDPR). Uchováváme je jen po nezbytnou dobu a pak je mažeme; můžete také požádat o dřívější smazání.</li>
+<li>Pokud autorovi napíšete (e-mailem nebo odesláním připomínek), vaši adresu a zprávu použijeme jen k odpovědi a ke zlepšení aplikace (čl. 6 odst. 1 písm. f) GDPR / UK GDPR). Uchováváme je nejvýše 12 měsíců od poslední zprávy v dané věci a pak je mažeme; můžete požádat o dřívější smazání.</li>
 </ul>
 <h2>Právní základ, předávání údajů a vaše práva (GDPR / UK GDPR)</h2>
 <ul>
 <li>Údaje potřebné pro funkce, které používáte (místo pozorování, dotazy na služby počasí, map a aktualizací), se odesílají proto, aby tyto funkce fungovaly (čl. 6 odst. 1 písm. b) GDPR / UK GDPR).</li>
 <li>Některé z výše uvedených služeb (mimo jiné Expo, NASA, NOAA, CelesTrak a Wikipedie) mají servery v USA, takže technické údaje o připojení (např. IP adresa) se předávají mimo Spojené království a Evropský hospodářský prostor.</li>
-<li>Máte právo na přístup ke svým údajům, jejich opravu a výmaz, omezení zpracování a vznesení námitky a také právo podat stížnost u dozorového úřadu (například v Česku u Úřadu pro ochranu osobních údajů nebo ve Spojeném království u Information Commissioner’s Office, ICO).</li>
+<li>Expo zpracovává data aktualizací jménem autora podle svých podmínek, které obsahují standardní smluvní doložky EU, a dodržuje EU-U.S. Data Privacy Framework s rozšířením pro Spojené království. S ostatními službami se váš telefon spojuje přímo, když používáte danou funkci; jsou samostatnými správci s vlastními zásadami ochrany soukromí a autor jim o vás nepředává žádné údaje.</li>
+<li>Máte právo na přístup ke svým údajům, jejich opravu a výmaz, omezení zpracování, vznesení námitky a přenositelnost údajů; chcete-li je uplatnit, napište na e-mailovou adresu uvedenou výše. Můžete také podat stížnost u dozorového úřadu (například v Česku u Úřadu pro ochranu osobních údajů nebo ve Spojeném království u Information Commissioner’s Office, ICO).</li>
+<li>Aplikace neprovádí profilování uživatelů a nečiní o nich automatizovaná rozhodnutí.</li>
 </ul>
 <h2>Smazání dat a děti</h2>
 <ul>
-<li>Vaše data neukládáme na žádném serveru. Všechna data aplikace smažete jejím odinstalováním nebo vymazáním jejích dat v nastavení Androidu.</li>
+<li>Aplikace vaše data neukládá na žádném serveru; jedinou výjimkou jsou zprávy, které autorovi sami pošlete. Všechna data aplikace smažete jejím odinstalováním nebo vymazáním jejích dat v nastavení Androidu.</li>
 <li>Aplikace není určena dětem mladším 13 let a nesbírá údaje, které by vás přímo identifikovaly (například jméno nebo e-mailovou adresu).</li>
 </ul>
 <h2>Změny</h2>
@@ -532,13 +559,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion — астрономическое приложение, созданное частным лицом. В нём нет учётных записей, рекламы и аналитики, оно не следит за вами и не продаёт никаких данных. Ниже описано, какие данные оно отправляет и кому.</p>
 <h2>Что остаётся в телефоне</h2>
 <ul>
-<li>Настройки, выбранные места, дневник наблюдений с фото, план ночи, напоминания и список вещей хранятся только в телефоне.</li>
+<li>Настройки, выбранные места, дневник наблюдений с фото, план ночи, напоминания и список вещей хранятся только в телефоне и остаются там, пока вы их не удалите.</li>
 <li>Фото с камеры и из галереи (в том числе на экране «Что на моём фото?») обрабатываются в телефоне и никуда не отправляются.</li>
 <li>Резервные копии дневника вы создаёте сами и сами решаете, где их сохранить и кому отправить.</li>
 </ul>
 <h2>Местоположение</h2>
 <ul>
-<li>Приложению нужно место наблюдения, чтобы рассчитывать небо, погоду и время явлений. Вы выбираете его из списка, на карте или через поиск. GPS приложение использует, только когда вы нажмёте «Использовать моё местоположение».</li>
+<li>Приложению нужно место наблюдения, чтобы рассчитывать небо, погоду и время явлений. Вы выбираете его из списка, на карте или через поиск. GPS приложение использует только после вашего разрешения в Android, например когда вы нажмёте «Использовать моё местоположение». С этим разрешением, пока приложение открыто, оно обновляет это место и показывает ваше положение на карте. Разрешение можно в любой момент отозвать в настройках Android.</li>
 <li>Приложение не отслеживает местоположение в фоне. Уведомления, которые проверяются в фоне (полярное сияние, ясная ночь, пролёты МКС), используют сохранённое место.</li>
 </ul>
 <h2>Что и кому отправляет приложение</h2>
@@ -548,13 +575,14 @@ article.shown { display: block; }
 <li>Область, видимая на карте облаков, уходит в EUMETSAT и Deutscher Wetterdienst (спутниковые снимки), а точки этой области — в Open-Meteo.</li>
 <li>Без каких-либо данных о вас приложение загружает данные NASA, JPL, NOAA, CelesTrak, CDS в Страсбурге и VizieR (снимки и каталоги неба), Википедии (описания объектов) и списки сверхновых.</li>
 <li>Каждая из этих служб видит IP-адрес телефона и может недолго хранить его в журналах сервера по своим правилам. Мы не передаём им никакого идентификатора пользователя.</li>
+<li>Соединения с интернет-службами зашифрованы (HTTPS). Без шифрования только соединение с вашим собственным оборудованием в локальной сети (телескоп, фотоаппарат), которое не выходит в интернет.</li>
 <li>Обновления приложения приходят с сервера Expo (EAS Update). При проверке обновлений отправляются версия приложения, система и случайный идентификатор установки, не связанный с вами.</li>
 <li>Кнопки «Поехать туда» и «Добавить в календарь» открывают Google Карты или календарь с данными места или события; дальше действуют правила этих приложений.</li>
 </ul>
 <h2>Разрешения</h2>
 <ul>
 <li>Камера: небо через камеру и снимки неба; изображения остаются в телефоне.</li>
-<li>Местоположение: только чтобы определить место наблюдения, когда вы об этом попросите.</li>
+<li>Местоположение: чтобы определить место наблюдения и показать ваше положение на карте, только пока приложение открыто.</li>
 <li>Уведомления: напоминания о явлениях, запланированные в телефоне.</li>
 <li>Фото и файлы: только те, что вы выберете сами (фото для дневника, копия дневника, кадры с астрономической камеры).</li>
 <li>Локальная сеть и USB: управление телескопом и фотоаппаратом идёт только между телефоном и вашим оборудованием.</li>
@@ -564,17 +592,19 @@ article.shown { display: block; }
 <ul>
 <li>Контролёр данных — Dominik Kędzior (в Google Play разработчик «Reach The Stars»), электронная почта: stargazerscompanion@gmail.com.</li>
 <li>Кнопка «Отправить отзыв» открывает системное окно «Поделиться» с готовым сообщением (версия приложения, система, название места без координат, последняя ошибка). Вы сами решаете, отправлять ли его и кому.</li>
-<li>Если вы пишете автору (по электронной почте или отправляя отзыв), ваш адрес и сообщение используются только для ответа и улучшения приложения (ст. 6(1)(f) GDPR / UK GDPR). Мы храним их только столько, сколько нужно, а затем удаляем; вы можете попросить удалить их раньше.</li>
+<li>Если вы пишете автору (по электронной почте или отправляя отзыв), ваш адрес и сообщение используются только для ответа и улучшения приложения (ст. 6(1)(f) GDPR / UK GDPR). Мы храним их не дольше 12 месяцев с последнего сообщения по вопросу, а затем удаляем; вы можете попросить удалить их раньше.</li>
 </ul>
 <h2>Правовое основание, передача данных и ваши права (GDPR / UK GDPR)</h2>
 <ul>
 <li>Данные, нужные для функций, которыми вы пользуетесь (место наблюдения, запросы к службам погоды, карт и обновлений), отправляются, чтобы эти функции работали (ст. 6(1)(b) GDPR / UK GDPR).</li>
 <li>Некоторые из перечисленных выше служб (в том числе Expo, NASA, NOAA, CelesTrak и Википедия) имеют серверы в США, поэтому технические данные соединения (например, IP-адрес) передаются за пределы Великобритании и Европейской экономической зоны.</li>
-<li>Вы имеете право на доступ к своим данным, их исправление и удаление, ограничение обработки и возражение против неё, а также право подать жалобу в орган по защите данных (например, в своей стране или в Великобритании — в Управление комиссара по информации, Information Commissioner’s Office, ICO).</li>
+<li>Expo обрабатывает данные обновлений от имени автора по своим условиям, которые включают стандартные договорные положения ЕС, и соблюдает EU-U.S. Data Privacy Framework с расширением для Великобритании. С остальными службами ваш телефон соединяется напрямую, когда вы пользуетесь функцией; они являются отдельными операторами со своими политиками конфиденциальности, и автор не передаёт им никаких данных о вас.</li>
+<li>Вы имеете право на доступ к своим данным, их исправление и удаление, ограничение обработки, возражение против неё и переносимость данных; чтобы воспользоваться ими, напишите на адрес электронной почты, указанный выше. Вы также можете подать жалобу в орган по защите данных (например, в своей стране или в Великобритании — в Управление комиссара по информации, Information Commissioner’s Office, ICO).</li>
+<li>Приложение не составляет профили пользователей и не принимает в отношении них автоматизированных решений.</li>
 </ul>
 <h2>Удаление данных и дети</h2>
 <ul>
-<li>Мы не храним ваши данные ни на каком сервере. Все данные приложения удаляются при его удалении или очистке его данных в настройках Android.</li>
+<li>Приложение не хранит ваши данные ни на каком сервере; исключение — только сообщения, которые вы сами отправляете автору. Все данные приложения удаляются при его удалении или очистке его данных в настройках Android.</li>
 <li>Приложение не предназначено для детей младше 13 лет и не собирает данных, которые прямо вас идентифицируют (например, имя или адрес электронной почты).</li>
 </ul>
 <h2>Изменения</h2>
@@ -588,13 +618,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion は個人が作っている天文アプリです。アカウント、広告、解析ツールはなく、あなたを追跡せず、データを販売することもありません。どのデータを誰に送るかを以下に説明します。</p>
 <h2>スマートフォンに残るもの</h2>
 <ul>
-<li>設定、選んだ場所、写真付きの観測日誌、夜の計画、リマインダー、持ち物リストはスマートフォンにだけ保存されます。</li>
+<li>設定、選んだ場所、写真付きの観測日誌、夜の計画、リマインダー、持ち物リストはスマートフォンにだけ保存され、あなたが削除するまで残ります。</li>
 <li>カメラとギャラリーの写真（「この写真に何が写っている？」の画面も含む）はスマートフォン内で処理され、どこにも送信されません。</li>
 <li>日誌のバックアップはあなた自身が作成し、保存先や送り先もあなたが決めます。</li>
 </ul>
 <h2>位置情報</h2>
 <ul>
-<li>空、天気、現象の時刻を計算するために観測地が必要です。観測地はリスト、地図、検索から選びます。GPS は「現在地を使う」をタップしたときだけ使います。</li>
+<li>空、天気、現象の時刻を計算するために観測地が必要です。観測地はリスト、地図、検索から選びます。GPS は、Android で許可した後にだけ使います（例：「現在地を使う」をタップしたとき）。許可があれば、アプリを開いている間、その場所を最新に保ち、地図にあなたの位置を表示します。許可は Android の設定でいつでも取り消せます。</li>
 <li>アプリはバックグラウンドで位置を追跡しません。バックグラウンドで確認する通知（オーロラ、晴れた夜、ISS の通過）は保存された場所を使います。</li>
 </ul>
 <h2>アプリが何を誰に送るか</h2>
@@ -604,13 +634,14 @@ article.shown { display: block; }
 <li>雲の地図に表示している範囲は EUMETSAT とドイツ気象局（衛星画像）に、その範囲の地点は Open-Meteo に送られます。</li>
 <li>あなたに関するデータを含めずに、NASA、JPL、NOAA、CelesTrak、ストラスブール天文データセンター（CDS）と VizieR（空の画像とカタログ）、ウィキペディア（天体の説明）、超新星のリストからデータを取得します。</li>
 <li>これらのサービスはスマートフォンの IP アドレスを受け取り、各自の方針でサーバーのログに短期間保存することがあります。利用者を識別する情報は渡しません。</li>
+<li>インターネット上のサービスとの通信は暗号化されています（HTTPS）。暗号化されないのは、ローカルネットワーク上のあなた自身の機器（望遠鏡、カメラ）との通信だけで、インターネットを経由しません。</li>
 <li>アプリの更新は Expo のサーバー（EAS Update）から届きます。更新の確認時に、アプリのバージョン、OS、あなたと結びつかないランダムなインストール ID が送られます。</li>
 <li>「ナビで向かう」と「カレンダーに追加」のボタンは、場所や予定の情報を付けて Google マップやカレンダーを開きます。その後はそれぞれのアプリの方針が適用されます。</li>
 </ul>
 <h2>権限</h2>
 <ul>
 <li>カメラ：カメラ越しの空と空の撮影。画像はスマートフォンに残ります。</li>
-<li>位置情報：あなたが求めたときに観測地を決めるためだけに使います。</li>
+<li>位置情報：観測地を決め、地図にあなたの位置を表示するために、アプリを開いている間だけ使います。</li>
 <li>通知：現象のリマインダー。スマートフォン内で予約されます。</li>
 <li>写真とファイル：あなたが選んだものだけ（日誌の写真、日誌のバックアップ、天体カメラから保存したコマ）。</li>
 <li>ローカルネットワークと USB：望遠鏡とカメラの操作はスマートフォンとあなたの機材の間だけで行われます。</li>
@@ -620,17 +651,19 @@ article.shown { display: block; }
 <ul>
 <li>データ管理者は Dominik Kędzior（Google Play の開発者名「Reach The Stars」）です。メール: stargazerscompanion@gmail.com</li>
 <li>「フィードバックを送る」ボタンは、用意したメッセージ（アプリのバージョン、OS、座標なしの場所名、最後のエラー）を付けてシステムの共有画面を開きます。送るかどうか、誰に送るかはあなたが決めます。</li>
-<li>作者にメールやフィードバックを送った場合、送信元アドレスと内容は返信とアプリの改善のためだけに使います（GDPR / UK GDPR 第6条1項(f)）。必要な期間だけ保管し、その後削除します。早めの削除を依頼することもできます。</li>
+<li>作者にメールやフィードバックを送った場合、送信元アドレスと内容は返信とアプリの改善のためだけに使います（GDPR / UK GDPR 第6条1項(f)）。その件の最後のメッセージから最長12か月保管し、その後削除します。早めの削除を依頼することもできます。</li>
 </ul>
 <h2>法的根拠、データの移転とあなたの権利（GDPR / UK GDPR）</h2>
 <ul>
 <li>お使いの機能に必要なデータ（観測地、天気・地図・アップデートのサービスへの問い合わせ）は、その機能を動かすために送信されます（GDPR / UK GDPR 第6条1項(b)）。</li>
 <li>上記のサービスの一部（Expo、NASA、NOAA、CelesTrak、ウィキペディアなど）は米国にサーバーがあるため、接続の技術的なデータ（IP アドレスなど）が英国と欧州経済領域の外に移転されます。</li>
-<li>あなたには、自分のデータへのアクセス、訂正、削除、処理の制限と異議申し立ての権利、そしてデータ保護機関に苦情を申し立てる権利があります（例：お住まいの国の機関、または英国の情報コミッショナー事務局 Information Commissioner’s Office、ICO）。</li>
+<li>Expo は作者の委託を受けて、EU の標準契約条項を含む自社の規約に基づきアップデートのデータを処理し、EU-U.S. Data Privacy Framework とその英国拡張に準拠しています。そのほかのサービスには、機能を使うときにスマートフォンが直接接続します。これらは独自のプライバシーポリシーを持つ別個の管理者であり、作者があなたに関するデータを渡すことはありません。</li>
+<li>あなたには、自分のデータへのアクセス、訂正、削除、処理の制限、異議申し立て、データポータビリティの権利があります。権利を行使するには、上記のメールアドレスに連絡してください。データ保護機関に苦情を申し立てることもできます（例：お住まいの国の機関、または英国の情報コミッショナー事務局 Information Commissioner’s Office、ICO）。</li>
+<li>アプリは利用者のプロファイリングを行わず、自動化された意思決定も行いません。</li>
 </ul>
 <h2>データの削除と子ども</h2>
 <ul>
-<li>あなたのデータをサーバーに保存することはありません。アプリをアンインストールするか、Android の設定でアプリのデータを消去すると、すべてのデータが削除されます。</li>
+<li>アプリがあなたのデータをサーバーに保存することはありません。例外は、あなた自身が作者に送ったメッセージだけです。アプリをアンインストールするか、Android の設定でアプリのデータを消去すると、すべてのデータが削除されます。</li>
 <li>このアプリは13歳未満の子どもを対象としておらず、あなたを直接特定できるデータ（氏名やメールアドレスなど）は集めません。</li>
 </ul>
 <h2>変更</h2>
@@ -644,13 +677,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion 是一款由个人开发的天文应用。它没有账号、广告或分析工具，不追踪你，也不出售任何数据。下面说明它发送哪些数据以及发送给谁。</p>
 <h2>留在手机里的内容</h2>
 <ul>
-<li>设置、选定的地点、带照片的观测日志、夜间计划、提醒和装备清单只保存在手机里。</li>
+<li>设置、选定的地点、带照片的观测日志、夜间计划、提醒和装备清单只保存在手机里，直到你删除为止。</li>
 <li>相机和相册中的照片（包括“我的照片里有什么？”页面）在手机上处理，不会上传到任何地方。</li>
 <li>日志备份由你自己创建，保存位置和发送对象也由你决定。</li>
 </ul>
 <h2>位置</h2>
 <ul>
-<li>应用需要一个观测地点来计算星空、天气和天象时间。你可以从列表、地图或搜索中选择。只有在你点按“使用我的位置”时，应用才会使用 GPS。</li>
+<li>应用需要一个观测地点来计算星空、天气和天象时间。你可以从列表、地图或搜索中选择。只有在你于 Android 中授权后（例如点按“使用我的位置”时），应用才会使用 GPS。获得授权后，应用在打开期间会更新该地点，并在地图上显示你的位置。你可以随时在 Android 设置中撤销授权。</li>
 <li>应用不会在后台追踪你的位置。后台检查的通知（极光、晴夜、国际空间站过境）使用已保存的地点。</li>
 </ul>
 <h2>应用发送什么、发送给谁</h2>
@@ -660,13 +693,14 @@ article.shown { display: block; }
 <li>云图上显示的区域发送给 EUMETSAT 和德国气象局（卫星图像），该区域内的点发送给 Open-Meteo。</li>
 <li>在不含任何个人数据的情况下，应用会从 NASA、JPL、NOAA、CelesTrak、斯特拉斯堡天文数据中心（CDS）和 VizieR（星空图像和星表）、维基百科（天体介绍）以及超新星列表下载数据。</li>
 <li>这些服务都会看到手机的 IP 地址，并可能按照各自的规定在服务器日志中短期保存。我们不会向它们提供任何用户标识。</li>
+<li>与互联网服务的连接均经过加密（HTTPS）。只有与你在局域网中的自有设备（望远镜、相机）的连接不加密，且不经过互联网。</li>
 <li>应用更新来自 Expo 服务器（EAS Update）。检查更新时会发送应用版本、操作系统和一个与你无关的随机安装标识。</li>
 <li>“导航前往”和“添加到日历”按钮会带着地点或活动信息打开 Google 地图或日历；此后适用这些应用自己的政策。</li>
 </ul>
 <h2>权限</h2>
 <ul>
 <li>相机：通过摄像头看星空和拍摄星空；图像留在手机里。</li>
-<li>位置：仅在你要求时用于确定观测地点。</li>
+<li>位置：用于确定观测地点并在地图上显示你的位置，仅限应用打开期间。</li>
 <li>通知：天象提醒，在手机上安排。</li>
 <li>照片和文件：仅限你自己选择的内容（日志照片、日志备份、天文相机保存的画面）。</li>
 <li>局域网和 USB：望远镜和相机的控制只在手机和你的设备之间进行。</li>
@@ -676,17 +710,19 @@ article.shown { display: block; }
 <ul>
 <li>数据控制者为 Dominik Kędzior（在 Google Play 上的开发者名称为“Reach The Stars”），电子邮件：stargazerscompanion@gmail.com。</li>
 <li>“发送反馈”按钮会打开系统分享窗口，附带一条准备好的消息（应用版本、系统、不含坐标的地点名称、最近一次错误）。是否发送以及发送给谁由你决定。</li>
-<li>如果你给作者写信（通过电子邮件或发送反馈），你的地址和消息仅用于回复和改进应用（GDPR / UK GDPR 第6条第1款(f)项）。我们只在必要期间保存，之后删除；你也可以要求提前删除。</li>
+<li>如果你给作者写信（通过电子邮件或发送反馈），你的地址和消息仅用于回复和改进应用（GDPR / UK GDPR 第6条第1款(f)项）。我们最多保存至该事项最后一条消息后 12 个月，之后删除；你也可以要求提前删除。</li>
 </ul>
 <h2>法律依据、数据传输和你的权利（GDPR / UK GDPR）</h2>
 <ul>
 <li>你所使用功能需要的数据（观测地点、对天气、地图和更新服务的请求）会被发送，以便这些功能正常工作（GDPR / UK GDPR 第6条第1款(b)项）。</li>
 <li>上面列出的部分服务（包括 Expo、NASA、NOAA、CelesTrak 和维基百科）的服务器位于美国，因此连接的技术数据（如 IP 地址）会被传输到英国和欧洲经济区以外。</li>
-<li>你有权访问、更正和删除你的数据，限制处理或提出反对，并有权向数据保护机构投诉（例如你所在国家的机构，或英国信息专员办公室 Information Commissioner’s Office，ICO）。</li>
+<li>Expo 代表作者，依据其包含欧盟标准合同条款的服务条款处理更新数据，并遵守欧美数据隐私框架（EU-U.S. Data Privacy Framework）及其英国扩展。使用某项功能时，你的手机会直接连接其他服务；它们是各自独立的控制者，适用各自的隐私政策，作者不会向它们提供任何关于你的数据。</li>
+<li>你有权访问、更正和删除你的数据，限制处理、提出反对以及数据可携带；如需行使这些权利，请发送邮件至上述电子邮箱。你也可以向数据保护机构投诉（例如你所在国家的机构，或英国信息专员办公室 Information Commissioner’s Office，ICO）。</li>
+<li>应用不会对用户进行画像，也不会对用户作出自动化决策。</li>
 </ul>
 <h2>删除数据和儿童</h2>
 <ul>
-<li>我们不在任何服务器上保存你的数据。卸载应用或在 Android 设置中清除应用数据，即可删除全部数据。</li>
+<li>应用不会在任何服务器上保存你的数据；唯一的例外是你自己发给作者的消息。卸载应用或在 Android 设置中清除应用数据，即可删除全部数据。</li>
 <li>本应用不面向13岁以下儿童，也不收集可直接识别你身份的数据（如姓名或电子邮件地址）。</li>
 </ul>
 <h2>变更</h2>
@@ -700,13 +736,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion is een sterrenkunde-app die door een particulier wordt gemaakt. Er zijn geen accounts, advertenties of analyses, de app volgt je niet en verkoopt geen gegevens. Hieronder staat welke gegevens de app verstuurt en aan wie.</p>
 <h2>Wat op je telefoon blijft</h2>
 <ul>
-<li>Instellingen, gekozen plaatsen, het waarnemingslogboek met foto’s, het nachtplan, herinneringen en de paklijst worden alleen op je telefoon bewaard.</li>
+<li>Instellingen, gekozen plaatsen, het waarnemingslogboek met foto’s, het nachtplan, herinneringen en de paklijst worden alleen op je telefoon bewaard en blijven daar tot je ze verwijdert.</li>
 <li>Foto’s van de camera en uit de galerij (ook op het scherm ‘Wat staat er op mijn foto?’) worden op de telefoon verwerkt en nergens naartoe gestuurd.</li>
 <li>Back-ups van het logboek maak je zelf en je bepaalt zelf waar je ze bewaart of naar wie je ze stuurt.</li>
 </ul>
 <h2>Locatie</h2>
 <ul>
-<li>De app heeft een waarneemplek nodig om de hemel, het weer en de tijden van verschijnselen te berekenen. Je kiest die uit een lijst, op de kaart of met de zoekfunctie. Gps gebruikt de app alleen als je op ‘Mijn locatie gebruiken’ tikt.</li>
+<li>De app heeft een waarneemplek nodig om de hemel, het weer en de tijden van verschijnselen te berekenen. Je kiest die uit een lijst, op de kaart of met de zoekfunctie. Gps gebruikt de app pas nadat je dat in Android hebt toegestaan, bijvoorbeeld door op ‘Mijn locatie gebruiken’ te tikken. Met die toestemming houdt de app die plek actueel en toont ze je positie op de kaart zolang ze open is. Je kunt de toestemming altijd intrekken in de Android-instellingen.</li>
 <li>De app volgt je locatie niet op de achtergrond. Meldingen die op de achtergrond worden gecontroleerd (noorderlicht, heldere nacht, ISS-overgangen) gebruiken de bewaarde plaats.</li>
 </ul>
 <h2>Wat de app verstuurt en aan wie</h2>
@@ -716,13 +752,14 @@ article.shown { display: block; }
 <li>Het gebied dat op de wolkenkaart zichtbaar is, gaat naar EUMETSAT en de Deutscher Wetterdienst (satellietbeelden) en punten in dat gebied naar Open-Meteo.</li>
 <li>Zonder gegevens over jou haalt de app gegevens op van NASA, JPL, NOAA, CelesTrak, het CDS in Straatsburg en VizieR (hemelbeelden en catalogi), Wikipedia (beschrijvingen van objecten) en lijsten met supernova’s.</li>
 <li>Elk van deze diensten ziet het IP-adres van je telefoon en kan het volgens eigen regels kort in serverlogboeken bewaren. Wij geven geen gebruikers-ID door.</li>
+<li>Verbindingen met internetdiensten zijn versleuteld (HTTPS). Alleen de verbinding met je eigen apparatuur op het lokale netwerk (telescoop, camera) is niet versleuteld, en die gaat niet via internet.</li>
 <li>App-updates komen van de server van Expo (EAS Update). Bij het controleren op updates worden de appversie, het besturingssysteem en een willekeurige installatie-ID verstuurd die niet aan jou gekoppeld is.</li>
 <li>De knoppen ‘Rij erheen’ en ‘Aan agenda toevoegen’ openen Google Maps of je agenda met de plaats of het evenement; daarna gelden de regels van die apps.</li>
 </ul>
 <h2>Rechten</h2>
 <ul>
 <li>Camera: de hemel via de camera en hemelfoto’s; beelden blijven op de telefoon.</li>
-<li>Locatie: alleen om je waarneemplek te bepalen als je daarom vraagt.</li>
+<li>Locatie: om je waarneemplek te bepalen en je positie op de kaart te tonen, alleen zolang de app open is.</li>
 <li>Meldingen: herinneringen aan verschijnselen, ingepland op de telefoon.</li>
 <li>Foto’s en bestanden: alleen die je zelf kiest (logboekfoto, back-up van het logboek, opnamen van een astrocamera).</li>
 <li>Lokaal netwerk en USB: de besturing van telescoop en camera gebeurt alleen tussen de telefoon en je eigen apparatuur.</li>
@@ -732,17 +769,19 @@ article.shown { display: block; }
 <ul>
 <li>Verwerkingsverantwoordelijke is Dominik Kędzior (in Google Play ontwikkelaar ‘Reach The Stars’), e-mail: stargazerscompanion@gmail.com.</li>
 <li>De knop ‘Feedback sturen’ opent het deelmenu van het systeem met een kant-en-klaar bericht (appversie, systeem, plaatsnaam zonder coördinaten, laatste fout). Je bepaalt zelf of en naar wie je het stuurt.</li>
-<li>Als je de maker schrijft (per e-mail of door feedback te sturen), worden je adres en bericht alleen gebruikt om te antwoorden en de app te verbeteren (art. 6 lid 1 sub f AVG / UK GDPR). We bewaren ze alleen zo lang als nodig en verwijderen ze daarna; je kunt ook vragen ze eerder te verwijderen.</li>
+<li>Als je de maker schrijft (per e-mail of door feedback te sturen), worden je adres en bericht alleen gebruikt om te antwoorden en de app te verbeteren (art. 6 lid 1 sub f AVG / UK GDPR). We bewaren ze hoogstens 12 maanden na het laatste bericht over de kwestie en verwijderen ze daarna; je kunt vragen ze eerder te verwijderen.</li>
 </ul>
 <h2>Rechtsgrond, doorgifte van gegevens en je rechten (AVG / UK GDPR)</h2>
 <ul>
 <li>Gegevens die nodig zijn voor de functies die je gebruikt (waarneemplek, verzoeken aan weer-, kaart- en updatediensten), worden verstuurd zodat die functies werken (art. 6 lid 1 sub b AVG / UK GDPR).</li>
 <li>Sommige van de hierboven genoemde diensten (onder meer Expo, NASA, NOAA, CelesTrak en Wikipedia) hebben servers in de VS, dus technische verbindingsgegevens (zoals je IP-adres) worden buiten het Verenigd Koninkrijk en de Europese Economische Ruimte doorgegeven.</li>
-<li>Je hebt recht op inzage, correctie en verwijdering van je gegevens, op beperking van de verwerking en op bezwaar, en het recht om een klacht in te dienen bij een toezichthouder (bijvoorbeeld de Autoriteit Persoonsgegevens in Nederland of in het Verenigd Koninkrijk het Information Commissioner’s Office, ICO).</li>
+<li>Expo verwerkt de updategegevens namens de maker volgens zijn voorwaarden, die de EU-modelcontractbepalingen bevatten, en houdt zich aan het EU-U.S. Data Privacy Framework met de uitbreiding voor het Verenigd Koninkrijk. Met de andere diensten maakt je telefoon rechtstreeks verbinding als je een functie gebruikt; dat zijn zelfstandige verwerkingsverantwoordelijken met hun eigen privacybeleid, en de maker geeft hun geen gegevens over jou door.</li>
+<li>Je hebt recht op inzage, correctie en verwijdering van je gegevens, op beperking van de verwerking, op bezwaar en op overdraagbaarheid van gegevens; schrijf daarvoor naar het e-mailadres hierboven. Je kunt ook een klacht indienen bij een toezichthouder (bijvoorbeeld de Autoriteit Persoonsgegevens in Nederland of in het Verenigd Koninkrijk het Information Commissioner’s Office, ICO).</li>
+<li>De app maakt geen profielen van gebruikers en neemt geen geautomatiseerde besluiten over hen.</li>
 </ul>
 <h2>Gegevens verwijderen en kinderen</h2>
 <ul>
-<li>We bewaren je gegevens op geen enkele server. Je verwijdert alle appgegevens door de app te verwijderen of de gegevens te wissen in de Android-instellingen.</li>
+<li>De app bewaart je gegevens op geen enkele server; de enige uitzondering zijn berichten die je zelf naar de maker stuurt. Je verwijdert alle appgegevens door de app te verwijderen of de gegevens te wissen in de Android-instellingen.</li>
 <li>De app is niet bedoeld voor kinderen onder de 13 jaar en verzamelt geen gegevens die je direct identificeren (zoals je naam of e-mailadres).</li>
 </ul>
 <h2>Wijzigingen</h2>
@@ -756,13 +795,13 @@ article.shown { display: block; }
 <p>Stargazer’s Companion är en astronomiapp som görs av en privatperson. Den har inga konton, ingen reklam och ingen analys, spårar dig inte och säljer inga data. Här beskriver vi vilka data appen skickar och till vem.</p>
 <h2>Det som stannar i telefonen</h2>
 <ul>
-<li>Inställningar, valda platser, observationsdagboken med foton, nattens plan, påminnelser och packlistan sparas bara i telefonen.</li>
+<li>Inställningar, valda platser, observationsdagboken med foton, nattens plan, påminnelser och packlistan sparas bara i telefonen och ligger kvar där tills du raderar dem.</li>
 <li>Foton från kameran och galleriet (även på skärmen ”Vad finns på mitt foto?”) behandlas i telefonen och laddas inte upp någonstans.</li>
 <li>Säkerhetskopior av dagboken skapar du själv, och du bestämmer själv var de sparas och vem de skickas till.</li>
 </ul>
 <h2>Plats</h2>
 <ul>
-<li>Appen behöver en observationsplats för att räkna ut himlen, vädret och tiderna för händelser. Du väljer den i en lista, på kartan eller med sökningen. Appen använder GPS bara när du trycker på ”Använd min plats”.</li>
+<li>Appen behöver en observationsplats för att räkna ut himlen, vädret och tiderna för händelser. Du väljer den i en lista, på kartan eller med sökningen. Appen använder GPS först när du har tillåtit det i Android, till exempel genom att trycka på ”Använd min plats”. Med den behörigheten håller appen platsen uppdaterad och visar din position på kartan medan den är öppen. Du kan när som helst återkalla behörigheten i Androids inställningar.</li>
 <li>Appen spårar inte din plats i bakgrunden. Aviseringar som kontrolleras i bakgrunden (norrsken, klar natt, ISS-passager) använder den sparade platsen.</li>
 </ul>
 <h2>Vad appen skickar och till vem</h2>
@@ -772,13 +811,14 @@ article.shown { display: block; }
 <li>Området som syns på molnkartan skickas till EUMETSAT och Deutscher Wetterdienst (satellitbilder), och punkter i området till Open-Meteo.</li>
 <li>Utan några uppgifter om dig hämtar appen data från NASA, JPL, NOAA, CelesTrak, CDS i Strasbourg och VizieR (himmelsbilder och kataloger), Wikipedia (beskrivningar av objekt) och listor över supernovor.</li>
 <li>Var och en av dessa tjänster ser telefonens IP-adress och kan spara den kort i serverloggar enligt egna regler. Vi lämnar inte ut någon användaridentitet till dem.</li>
+<li>Anslutningar till internettjänster är krypterade (HTTPS). Bara anslutningen till din egen utrustning i det lokala nätverket (teleskop, kamera) är okrypterad, och den går inte via internet.</li>
 <li>Appuppdateringar kommer från Expos server (EAS Update). När appen söker efter uppdateringar skickas appversion, operativsystem och ett slumpmässigt installations-ID som inte är kopplat till dig.</li>
 <li>Knapparna ”Kör dit” och ”Lägg till i kalendern” öppnar Google Maps eller din kalender med platsen eller händelsen; därefter gäller de apparnas regler.</li>
 </ul>
 <h2>Behörigheter</h2>
 <ul>
 <li>Kamera: himlen genom kameran och foton av himlen; bilderna stannar i telefonen.</li>
-<li>Plats: bara för att bestämma observationsplatsen när du ber om det.</li>
+<li>Plats: för att bestämma observationsplatsen och visa din position på kartan, bara medan appen är öppen.</li>
 <li>Aviseringar: påminnelser om händelser, schemalagda i telefonen.</li>
 <li>Foton och filer: bara de du själv väljer (dagboksfoto, säkerhetskopia av dagboken, bilder sparade från en astrokamera).</li>
 <li>Lokalt nätverk och USB: styrningen av teleskop och kamera sker bara mellan telefonen och din egen utrustning.</li>
@@ -788,17 +828,19 @@ article.shown { display: block; }
 <ul>
 <li>Personuppgiftsansvarig är Dominik Kędzior (i Google Play utvecklaren ”Reach The Stars”), e-post: stargazerscompanion@gmail.com.</li>
 <li>Knappen ”Skicka feedback” öppnar systemets delningsmeny med ett färdigt meddelande (appversion, system, platsnamn utan koordinater, senaste fel). Du bestämmer själv om och till vem det skickas.</li>
-<li>Om du skriver till upphovspersonen (via e-post eller genom att skicka feedback) används din adress och ditt meddelande bara för att svara och förbättra appen (art. 6.1 f i dataskyddsförordningen, GDPR / UK GDPR). Vi sparar dem bara så länge som behövs och raderar dem sedan; du kan också be om att de raderas tidigare.</li>
+<li>Om du skriver till upphovspersonen (via e-post eller genom att skicka feedback) används din adress och ditt meddelande bara för att svara och förbättra appen (art. 6.1 f i dataskyddsförordningen, GDPR / UK GDPR). Vi sparar dem högst 12 månader efter det senaste meddelandet i ärendet och raderar dem sedan; du kan be om att de raderas tidigare.</li>
 </ul>
 <h2>Rättslig grund, överföring av uppgifter och dina rättigheter (GDPR / UK GDPR)</h2>
 <ul>
 <li>Uppgifter som behövs för funktionerna du använder (observationsplats, förfrågningar till väder-, kart- och uppdateringstjänster) skickas för att funktionerna ska fungera (art. 6.1 b i GDPR / UK GDPR).</li>
 <li>Några av tjänsterna ovan (bland annat Expo, NASA, NOAA, CelesTrak och Wikipedia) har servrar i USA, så tekniska anslutningsuppgifter (till exempel IP-adressen) överförs utanför Storbritannien och Europeiska ekonomiska samarbetsområdet.</li>
-<li>Du har rätt att få tillgång till, rätta och radera dina uppgifter, att begränsa behandlingen och att invända mot den, samt rätt att klaga hos en tillsynsmyndighet (till exempel Integritetsskyddsmyndigheten i Sverige eller i Storbritannien Information Commissioner’s Office, ICO).</li>
+<li>Expo behandlar uppdateringsdata för upphovspersonens räkning enligt sina villkor, som innehåller EU:s standardavtalsklausuler, och följer EU-U.S. Data Privacy Framework med tillägget för Storbritannien. Med de övriga tjänsterna ansluter telefonen direkt när du använder en funktion; de är självständiga personuppgiftsansvariga med egna integritetspolicyer, och upphovspersonen lämnar inte ut några uppgifter om dig till dem.</li>
+<li>Du har rätt att få tillgång till, rätta och radera dina uppgifter, att begränsa behandlingen, att invända mot den och till dataportabilitet; skriv till e-postadressen ovan för att använda dem. Du kan också klaga hos en tillsynsmyndighet (till exempel Integritetsskyddsmyndigheten i Sverige eller i Storbritannien Information Commissioner’s Office, ICO).</li>
+<li>Appen gör ingen profilering av användare och fattar inga automatiserade beslut om dem.</li>
 </ul>
 <h2>Radera data och barn</h2>
 <ul>
-<li>Vi sparar inte dina data på någon server. Du raderar all appdata genom att avinstallera appen eller rensa dess data i Androids inställningar.</li>
+<li>Appen sparar inte dina data på någon server; det enda undantaget är meddelanden som du själv skickar till upphovspersonen. Du raderar all appdata genom att avinstallera appen eller rensa dess data i Androids inställningar.</li>
 <li>Appen riktar sig inte till barn under 13 år och samlar inte in uppgifter som direkt identifierar dig (till exempel namn eller e-postadress).</li>
 </ul>
 <h2>Ändringar</h2>
