@@ -35,17 +35,17 @@ article.shown { display: block; }
 <h2>Lokalizacja</h2>
 <ul>
 <li>Aplikacja potrzebuje miejsca obserwacji, żeby liczyć położenie ciał na niebie, pogodę i godziny zjawisk. Miejsce wybierasz z listy, na mapie albo w wyszukiwarce. Z GPS aplikacja korzysta dopiero po przyznaniu jej uprawnienia do lokalizacji w Androidzie, np. gdy dotkniesz „Użyj mojej lokalizacji”. Z tym uprawnieniem, gdy aplikacja jest otwarta, aktualizuje to miejsce i pokazuje Twoją pozycję na mapie. Uprawnienie możesz w każdej chwili cofnąć w ustawieniach Androida. GPS jest opcjonalny: bez niego wybierasz miejsce sam, a wszystko działa tak samo.</li>
-<li>Aplikacja nie śledzi położenia w tle. Powiadomienia sprawdzane w tle (zorza, pogodna noc, przeloty ISS) używają zapisanego miejsca. Przy powiadomieniach zależnych od pogody (pogodna noc, najlepsza noc tygodnia, zorza, prognoza na wyjazd) współrzędne zapisanego miejsca trafiają do Open-Meteo; każde z tych powiadomień wyłączysz w Ustawieniach.</li>
+<li>Aplikacja nie śledzi położenia w tle. Powiadomienia sprawdzane w tle (zorza, pogodna noc, przeloty ISS) używają zapisanego miejsca. Przy powiadomieniach zależnych od pogody (pogodna noc, najlepsza noc tygodnia, zorza, prognoza na wyjazd) przybliżone współrzędne zapisanego miejsca trafiają do Open-Meteo; każde z tych powiadomień wyłączysz w Ustawieniach.</li>
 </ul>
 <h2>Co i komu wysyła aplikacja</h2>
 <ul>
-<li>Współrzędne miejsca obserwacji trafiają do Open-Meteo (prognoza pogody, seeing, aerozole), a punkt dotknięty na mapie do OpenStreetMap Nominatim (nazwa miejscowości), tak samo jak tekst wpisany w wyszukiwarce adresów na mapie.</li>
+<li>Przybliżone współrzędne miejsca obserwacji (zaokrąglone do siatki ok. 2 km) trafiają do Open-Meteo (prognoza pogody, seeing, aerozole), a punkt dotknięty na mapie do OpenStreetMap Nominatim (nazwa miejscowości), tak samo jak tekst wpisany w wyszukiwarce adresów na mapie.</li>
 <li>Tekst wpisany w wyszukiwarkę miejsc trafia do Open-Meteo (baza GeoNames).</li>
 <li>Obszar widoczny na mapie chmur trafia do EUMETSAT i Deutscher Wetterdienst (zdjęcia z satelitów), a punkty tego obszaru do Open-Meteo.</li>
-<li>Bez danych o Tobie aplikacja pobiera dane z NASA, JPL, NOAA, CelesTrak, CDS w Strasburgu i VizieR (zdjęcia i katalogi nieba), Wikipedii (opisy obiektów) oraz list supernowych.</li>
-<li>Każda z tych usług widzi adres IP telefonu i może go krótko przechowywać w dziennikach serwera według własnych zasad. Poza losowym identyfikatorem instalacji wysyłanym do Expo (niżej) nie przekazujemy im żadnego identyfikatora.</li>
+<li>Aplikacja pobiera publiczne dane z NASA, JPL, NOAA, CelesTrak, CDS w Strasburgu i VizieR (zdjęcia i katalogi nieba), Wikipedii (opisy obiektów) oraz list supernowych; te zapytania nie zawierają ani Twojego położenia, ani wpisanego przez Ciebie tekstu.</li>
+<li>Każda z tych usług widzi adres IP telefonu i może go krótko przechowywać w dziennikach serwera według własnych zasad. Nie przekazujemy im żadnego identyfikatora użytkownika.</li>
 <li>Połączenia z usługami w internecie są szyfrowane (HTTPS). Bez szyfrowania jest tylko połączenie z Twoim sprzętem w sieci lokalnej (teleskop, aparat), które nie wychodzi do internetu.</li>
-<li>Aktualizacje aplikacji przychodzą z serwera Expo (EAS Update). Przy sprawdzaniu aktualizacji wysyłana jest wersja aplikacji, rodzaj systemu i losowy identyfikator instalacji, niepowiązany z Tobą.</li>
+<li>Wersja z Google Play dostaje aktualizacje tylko przez Google Play i nie łączy się z żadnym serwerem aktualizacji. Tylko wersje testowe instalowane spoza Google Play pobierają aktualizacje z serwera Expo (EAS Update); Expo widzi wtedy adres IP, losowy identyfikator instalacji i dane techniczne o zainstalowanej wersji i przechowuje je według swojej polityki prywatności (expo.dev/privacy).</li>
 <li>Przyciski „Jedź tam” i „Dodaj do kalendarza” otwierają Mapy Google albo kalendarz z danymi miejsca lub wydarzenia; dalej obowiązują zasady tych aplikacji.</li>
 </ul>
 <h2>Uprawnienia</h2>
@@ -66,8 +66,8 @@ article.shown { display: block; }
 <h2>Podstawa prawna, przekazywanie danych i Twoje prawa (RODO / UK GDPR)</h2>
 <ul>
 <li>Dane potrzebne do funkcji, z których korzystasz (miejsce obserwacji, zapytania do usług pogody, map i aktualizacji), są wysyłane po to, żeby te funkcje działały (art. 6 ust. 1 lit. b RODO / UK GDPR).</li>
-<li>Część usług wymienionych wyżej (m.in. Expo, NASA, NOAA, CelesTrak i Wikipedia) ma serwery w USA, więc techniczne dane połączenia (np. adres IP) trafiają poza Wielką Brytanię i Europejski Obszar Gospodarczy.</li>
-<li>Expo (650 Industries, Inc.) przetwarza dane aktualizacji w imieniu autora na podstawie swoich warunków, które zawierają standardowe klauzule umowne UE, i stosuje ramy EU-U.S. Data Privacy Framework z rozszerzeniem dla Wielkiej Brytanii. Klauzule są częścią warunków Expo pod adresem expo.dev/terms; ich kopię możesz też dostać od autora e-mailem. Z pozostałymi usługami Twój telefon łączy się bezpośrednio, gdy korzystasz z danej funkcji; są one osobnymi administratorami i działają według własnych zasad prywatności, a autor nie przekazuje im żadnych danych o Tobie.</li>
+<li>Część usług wymienionych wyżej (m.in. NASA, NOAA, CelesTrak i Wikipedia) ma serwery w USA, więc techniczne dane połączenia (np. adres IP) trafiają poza Wielką Brytanię i Europejski Obszar Gospodarczy.</li>
+<li>Z tymi usługami Twój telefon łączy się bezpośrednio, gdy korzystasz z danej funkcji. Zależnie od funkcji zapytanie zawiera przybliżone miejsce obserwacji, punkt dotknięty na mapie, wpisany tekst albo obszar mapy chmur; usługi są osobnymi administratorami i działają według własnych zasad prywatności, a zapytania nie przechodzą przez żaden serwer autora. W wersjach testowych spoza Google Play Expo (650 Industries, Inc.) przetwarza dane aktualizacji w imieniu autora na podstawie swoich warunków ze standardowymi klauzulami umownymi UE (expo.dev/terms).</li>
 <li>Masz prawo dostępu do swoich danych, ich sprostowania i usunięcia, ograniczenia przetwarzania, sprzeciwu i przenoszenia danych (gdy ma zastosowanie art. 20); żeby z nich skorzystać, napisz na adres e-mail podany wyżej. Możesz też wnieść skargę do organu nadzorczego (w Twoim kraju, np. Prezes UODO w Polsce, lub w Wielkiej Brytanii: Information Commissioner’s Office, ICO).</li>
 <li>Aplikacja nie profiluje użytkowników i nie podejmuje wobec nich zautomatyzowanych decyzji.</li>
 </ul>
@@ -94,17 +94,17 @@ article.shown { display: block; }
 <h2>Location</h2>
 <ul>
 <li>The app needs an observing location to calculate the sky, the weather and the times of events. You choose it from a list, on the map or with the search. The app uses GPS only after you allow it in Android, for example by tapping “Use my location”. With this permission, while the app is open, it keeps that place up to date and shows your position on the map. You can withdraw the permission at any time in Android settings. GPS is optional: without it you choose the place yourself and everything works the same.</li>
-<li>The app does not track your location in the background. Notifications checked in the background (aurora, clear nights, ISS passes) use the saved place. For weather-based alerts (clear night, best night of the week, aurora, trip forecast) the coordinates of the saved place go to Open-Meteo; you can turn each alert off in Settings.</li>
+<li>The app does not track your location in the background. Notifications checked in the background (aurora, clear nights, ISS passes) use the saved place. For weather-based alerts (clear night, best night of the week, aurora, trip forecast) the approximate coordinates of the saved place go to Open-Meteo; you can turn each alert off in Settings.</li>
 </ul>
 <h2>What the app sends and to whom</h2>
 <ul>
-<li>The coordinates of your observing location go to Open-Meteo (weather forecast, seeing, aerosols), and a point you tap on the map goes to OpenStreetMap Nominatim (name of the place), as does text you type into the address search on the map.</li>
+<li>The approximate coordinates of your observing location (rounded to a grid of about 2 km) go to Open-Meteo (weather forecast, seeing, aerosols), and a point you tap on the map goes to OpenStreetMap Nominatim (name of the place), as does text you type into the address search on the map.</li>
 <li>Text typed into the place search goes to Open-Meteo (GeoNames database).</li>
 <li>The area shown on the cloud map goes to EUMETSAT and Deutscher Wetterdienst (satellite images), and points in that area go to Open-Meteo.</li>
-<li>Without any data about you, the app downloads data from NASA, JPL, NOAA, CelesTrak, CDS Strasbourg and VizieR (sky images and catalogues), Wikipedia (object descriptions) and supernova lists.</li>
-<li>Each of these services sees your phone’s IP address and may keep it briefly in server logs under its own policy. Apart from the random installation identifier sent to Expo (see below), we do not pass them any identifier.</li>
+<li>The app downloads public data from NASA, JPL, NOAA, CelesTrak, CDS Strasbourg and VizieR (sky images and catalogues), Wikipedia (object descriptions) and supernova lists; these requests contain neither your location nor text you type.</li>
+<li>Each of these services sees your phone’s IP address and may keep it briefly in server logs under its own policy. We do not pass them any user identifier.</li>
 <li>Connections to internet services are encrypted (HTTPS). Only the connection to your own equipment on the local network (telescope, camera) is unencrypted, and it does not go through the internet.</li>
-<li>App updates come from the Expo server (EAS Update). When checking for updates, the app version, the operating system and a random installation identifier, not linked to you, are sent.</li>
+<li>The version from Google Play receives updates only through Google Play and does not contact any update server. Only test versions installed outside Google Play download updates from the Expo server (EAS Update); Expo then receives the IP address, a random installation identifier and technical data about the installed version and keeps them under its privacy policy (expo.dev/privacy).</li>
 <li>The “Drive there” and “Add to calendar” buttons open Google Maps or your calendar with the place or event details; from then on, those apps’ policies apply.</li>
 </ul>
 <h2>Permissions</h2>
@@ -125,8 +125,8 @@ article.shown { display: block; }
 <h2>Legal basis, data transfers and your rights (GDPR / UK GDPR)</h2>
 <ul>
 <li>Data needed for the features you use (your observing location, requests to weather, map and update services) is sent so that these features work (Art. 6(1)(b) GDPR / UK GDPR).</li>
-<li>Some of the services listed above (including Expo, NASA, NOAA, CelesTrak and Wikipedia) have servers in the USA, so technical connection data (such as your IP address) is transferred outside the UK and the European Economic Area.</li>
-<li>Expo (650 Industries, Inc.) processes update data on the author’s behalf under its terms, which include the EU standard contractual clauses, and complies with the EU-U.S. Data Privacy Framework and its UK Extension. The clauses are part of Expo’s terms at expo.dev/terms; you can also ask the author for a copy by email. Your phone connects to the other services directly when you use a feature; they are separate controllers with their own privacy policies, and the author passes them no data about you.</li>
+<li>Some of the services listed above (including NASA, NOAA, CelesTrak and Wikipedia) have servers in the USA, so technical connection data (such as your IP address) is transferred outside the UK and the European Economic Area.</li>
+<li>Your phone connects to these services directly when you use a feature. Depending on the feature, a request contains the approximate observing location, a point you tap on the map, text you type or the area of the cloud map; the services are separate controllers with their own privacy policies, and the requests do not go through any server of the author. In test versions outside Google Play, Expo (650 Industries, Inc.) processes update data on the author’s behalf under its terms with the EU standard contractual clauses (expo.dev/terms).</li>
 <li>You have the right to access, correct and delete your data, to restrict or object to its processing and to data portability (where Article 20 applies); to use these rights, write to the email address above. You can also lodge a complaint with a data protection authority (for example in your country, or in the UK the Information Commissioner’s Office, ICO).</li>
 <li>The app does not profile users and makes no automated decisions about them.</li>
 </ul>
@@ -153,17 +153,17 @@ article.shown { display: block; }
 <h2>Standort</h2>
 <ul>
 <li>Die App braucht einen Beobachtungsort, um den Himmel, das Wetter und die Zeiten von Ereignissen zu berechnen. Du wählst ihn aus einer Liste, auf der Karte oder über die Suche. GPS nutzt die App erst, wenn du ihr in Android die Standortberechtigung erteilst, zum Beispiel über „Meinen Standort verwenden“. Mit dieser Berechtigung hält die App diesen Ort aktuell und zeigt deine Position auf der Karte, solange sie geöffnet ist. Du kannst die Berechtigung jederzeit in den Android-Einstellungen widerrufen. GPS ist freiwillig: Ohne GPS wählst du den Ort selbst, und alles funktioniert genauso.</li>
-<li>Die App verfolgt deinen Standort nicht im Hintergrund. Hintergrund-Benachrichtigungen (Polarlicht, klare Nacht, ISS-Überflüge) nutzen den gespeicherten Ort. Für wetterabhängige Benachrichtigungen (klare Nacht, beste Nacht der Woche, Polarlicht, Vorhersage für einen Ausflug) gehen die Koordinaten des gespeicherten Orts an Open-Meteo; jede dieser Benachrichtigungen kannst du in den Einstellungen ausschalten.</li>
+<li>Die App verfolgt deinen Standort nicht im Hintergrund. Hintergrund-Benachrichtigungen (Polarlicht, klare Nacht, ISS-Überflüge) nutzen den gespeicherten Ort. Für wetterabhängige Benachrichtigungen (klare Nacht, beste Nacht der Woche, Polarlicht, Vorhersage für einen Ausflug) gehen die ungefähren Koordinaten des gespeicherten Orts an Open-Meteo; jede dieser Benachrichtigungen kannst du in den Einstellungen ausschalten.</li>
 </ul>
 <h2>Was die App an wen sendet</h2>
 <ul>
-<li>Die Koordinaten des Beobachtungsorts gehen an Open-Meteo (Wettervorhersage, Seeing, Aerosole), ein auf der Karte angetippter Punkt an OpenStreetMap Nominatim (Ortsname), ebenso der Text, den du in die Adresssuche der Karte eingibst.</li>
+<li>Die ungefähren Koordinaten des Beobachtungsorts (auf ein Raster von etwa 2 km gerundet) gehen an Open-Meteo (Wettervorhersage, Seeing, Aerosole), ein auf der Karte angetippter Punkt an OpenStreetMap Nominatim (Ortsname), ebenso der Text, den du in die Adresssuche der Karte eingibst.</li>
 <li>Text in der Ortssuche geht an Open-Meteo (GeoNames-Datenbank).</li>
 <li>Der auf der Wolkenkarte sichtbare Bereich geht an EUMETSAT und den Deutschen Wetterdienst (Satellitenbilder), Punkte dieses Bereichs an Open-Meteo.</li>
-<li>Ohne Daten über dich lädt die App Daten von NASA, JPL, NOAA, CelesTrak, CDS Straßburg und VizieR (Himmelsbilder und Kataloge), Wikipedia (Objektbeschreibungen) und Supernova-Listen.</li>
-<li>Jeder dieser Dienste sieht die IP-Adresse des Handys und kann sie nach eigenen Regeln kurz in Server-Logs speichern. Außer der zufälligen Installationskennung für Expo (siehe unten) geben wir keine Kennung weiter.</li>
+<li>Die App lädt öffentliche Daten von NASA, JPL, NOAA, CelesTrak, CDS Straßburg und VizieR (Himmelsbilder und Kataloge), Wikipedia (Objektbeschreibungen) und Supernova-Listen; diese Anfragen enthalten weder deinen Standort noch von dir eingegebenen Text.</li>
+<li>Jeder dieser Dienste sieht die IP-Adresse des Handys und kann sie nach eigenen Regeln kurz in Server-Logs speichern. Wir geben keine Nutzerkennung weiter.</li>
 <li>Verbindungen zu Internetdiensten sind verschlüsselt (HTTPS). Unverschlüsselt ist nur die Verbindung zu deiner eigenen Ausrüstung im lokalen Netz (Teleskop, Kamera), und sie läuft nicht über das Internet.</li>
-<li>App-Updates kommen vom Expo-Server (EAS Update). Beim Prüfen auf Updates werden die App-Version, das Betriebssystem und eine zufällige, nicht mit dir verknüpfte Installationskennung gesendet.</li>
+<li>Die Version aus Google Play erhält Updates nur über Google Play und verbindet sich mit keinem Update-Server. Nur Testversionen, die außerhalb von Google Play installiert werden, laden Updates vom Expo-Server (EAS Update); Expo erhält dann die IP-Adresse, eine zufällige Installationskennung und technische Daten zur installierten Version und speichert sie nach seiner Datenschutzerklärung (expo.dev/privacy).</li>
 <li>Die Schaltflächen „Hinfahren“ und „Zum Kalender hinzufügen“ öffnen Google Maps oder deinen Kalender mit Ort oder Ereignis; danach gelten die Regeln dieser Apps.</li>
 </ul>
 <h2>Berechtigungen</h2>
@@ -184,8 +184,8 @@ article.shown { display: block; }
 <h2>Rechtsgrundlage, Datenübermittlung und deine Rechte (DSGVO / UK GDPR)</h2>
 <ul>
 <li>Daten, die für die von dir genutzten Funktionen nötig sind (Beobachtungsort, Anfragen an Wetter-, Karten- und Update-Dienste), werden gesendet, damit diese Funktionen funktionieren (Art. 6 Abs. 1 lit. b DSGVO / UK GDPR).</li>
-<li>Einige der oben genannten Dienste (u. a. Expo, NASA, NOAA, CelesTrak und Wikipedia) haben Server in den USA, daher werden technische Verbindungsdaten (z. B. die IP-Adresse) außerhalb des Vereinigten Königreichs und des Europäischen Wirtschaftsraums übermittelt.</li>
-<li>Expo (650 Industries, Inc.) verarbeitet die Update-Daten im Auftrag des Autors nach seinen Bedingungen, die die EU-Standardvertragsklauseln enthalten, und hält sich an das EU-U.S. Data Privacy Framework mit der Erweiterung für das Vereinigte Königreich. Die Klauseln sind Teil der Bedingungen von Expo unter expo.dev/terms; eine Kopie kannst du auch per E-Mail beim Autor anfordern. Mit den übrigen Diensten verbindet sich dein Handy direkt, wenn du eine Funktion nutzt; sie sind eigene Verantwortliche mit eigenen Datenschutzregeln, und der Autor gibt ihnen keine Daten über dich weiter.</li>
+<li>Einige der oben genannten Dienste (u. a. NASA, NOAA, CelesTrak und Wikipedia) haben Server in den USA, daher werden technische Verbindungsdaten (z. B. die IP-Adresse) außerhalb des Vereinigten Königreichs und des Europäischen Wirtschaftsraums übermittelt.</li>
+<li>Mit diesen Diensten verbindet sich dein Handy direkt, wenn du eine Funktion nutzt. Je nach Funktion enthält eine Anfrage den ungefähren Beobachtungsort, einen auf der Karte angetippten Punkt, eingegebenen Text oder den Bereich der Wolkenkarte; die Dienste sind eigene Verantwortliche mit eigenen Datenschutzregeln, und die Anfragen laufen über keinen Server des Autors. In Testversionen außerhalb von Google Play verarbeitet Expo (650 Industries, Inc.) die Update-Daten im Auftrag des Autors nach seinen Bedingungen mit den EU-Standardvertragsklauseln (expo.dev/terms).</li>
 <li>Du hast das Recht auf Auskunft, Berichtigung und Löschung deiner Daten, auf Einschränkung der Verarbeitung, auf Widerspruch und auf Datenübertragbarkeit (soweit Art. 20 anwendbar ist); schreib dafür an die oben genannte E-Mail-Adresse. Du kannst dich auch bei einer Datenschutzaufsichtsbehörde beschweren (z. B. in deinem Land oder im Vereinigten Königreich beim Information Commissioner’s Office, ICO).</li>
 <li>Die App erstellt keine Profile und trifft keine automatisierten Entscheidungen über dich.</li>
 </ul>
@@ -212,17 +212,17 @@ article.shown { display: block; }
 <h2>Ubicación</h2>
 <ul>
 <li>La aplicación necesita un lugar de observación para calcular el cielo, el tiempo y las horas de los fenómenos. Lo eliges de una lista, en el mapa o con el buscador. La aplicación usa el GPS solo después de que lo permitas en Android, por ejemplo al tocar «Usar mi ubicación». Con ese permiso, mientras la aplicación está abierta, mantiene ese lugar al día y muestra tu posición en el mapa. Puedes retirar el permiso cuando quieras en los ajustes de Android. El GPS es opcional: sin él eliges el lugar tú mismo y todo funciona igual.</li>
-<li>La aplicación no rastrea tu ubicación en segundo plano. Las notificaciones comprobadas en segundo plano (aurora, noche despejada, pasos de la ISS) usan el lugar guardado. En las alertas que dependen del tiempo (noche despejada, mejor noche de la semana, aurora, previsión para una salida), las coordenadas del lugar guardado van a Open-Meteo; puedes desactivar cada alerta en Ajustes.</li>
+<li>La aplicación no rastrea tu ubicación en segundo plano. Las notificaciones comprobadas en segundo plano (aurora, noche despejada, pasos de la ISS) usan el lugar guardado. En las alertas que dependen del tiempo (noche despejada, mejor noche de la semana, aurora, previsión para una salida), las coordenadas aproximadas del lugar guardado van a Open-Meteo; puedes desactivar cada alerta en Ajustes.</li>
 </ul>
 <h2>Qué envía la aplicación y a quién</h2>
 <ul>
-<li>Las coordenadas del lugar de observación van a Open-Meteo (previsión del tiempo, seeing, aerosoles) y el punto que tocas en el mapa va a OpenStreetMap Nominatim (nombre del lugar), igual que el texto que escribes en la búsqueda de direcciones del mapa.</li>
+<li>Las coordenadas aproximadas del lugar de observación (redondeadas a una cuadrícula de unos 2 km) van a Open-Meteo (previsión del tiempo, seeing, aerosoles) y el punto que tocas en el mapa va a OpenStreetMap Nominatim (nombre del lugar), igual que el texto que escribes en la búsqueda de direcciones del mapa.</li>
 <li>El texto escrito en el buscador de lugares va a Open-Meteo (base de datos GeoNames).</li>
 <li>La zona visible en el mapa de nubes va a EUMETSAT y al Deutscher Wetterdienst (imágenes de satélite), y los puntos de esa zona a Open-Meteo.</li>
-<li>Sin ningún dato sobre ti, la aplicación descarga datos de la NASA, JPL, NOAA, CelesTrak, el CDS de Estrasburgo y VizieR (imágenes y catálogos del cielo), Wikipedia (descripciones de objetos) y listas de supernovas.</li>
-<li>Cada uno de estos servicios ve la dirección IP del teléfono y puede guardarla brevemente en sus registros según sus propias normas. Salvo el identificador aleatorio de instalación que se envía a Expo (ver abajo), no les pasamos ningún identificador.</li>
+<li>La aplicación descarga datos públicos de la NASA, JPL, NOAA, CelesTrak, el CDS de Estrasburgo y VizieR (imágenes y catálogos del cielo), Wikipedia (descripciones de objetos) y listas de supernovas; estas consultas no contienen ni tu ubicación ni el texto que escribes.</li>
+<li>Cada uno de estos servicios ve la dirección IP del teléfono y puede guardarla brevemente en sus registros según sus propias normas. No les pasamos ningún identificador de usuario.</li>
 <li>Las conexiones con servicios de internet están cifradas (HTTPS). Solo la conexión con tu propio equipo en la red local (telescopio, cámara) no está cifrada, y no pasa por internet.</li>
-<li>Las actualizaciones de la aplicación llegan del servidor de Expo (EAS Update). Al buscar actualizaciones se envía la versión de la aplicación, el sistema operativo y un identificador aleatorio de instalación, no vinculado a ti.</li>
+<li>La versión de Google Play recibe actualizaciones solo a través de Google Play y no se conecta a ningún servidor de actualizaciones. Solo las versiones de prueba instaladas fuera de Google Play descargan actualizaciones del servidor de Expo (EAS Update); Expo recibe entonces la dirección IP, un identificador aleatorio de instalación y datos técnicos de la versión instalada, y los conserva según su política de privacidad (expo.dev/privacy).</li>
 <li>Los botones «Ir allí» y «Añadir al calendario» abren Google Maps o tu calendario con los datos del lugar o del evento; a partir de ahí se aplican las normas de esas aplicaciones.</li>
 </ul>
 <h2>Permisos</h2>
@@ -243,8 +243,8 @@ article.shown { display: block; }
 <h2>Base jurídica, transferencias de datos y tus derechos (RGPD / UK GDPR)</h2>
 <ul>
 <li>Los datos necesarios para las funciones que usas (lugar de observación, consultas a servicios de tiempo, mapas y actualizaciones) se envían para que esas funciones funcionen (art. 6.1.b RGPD / UK GDPR).</li>
-<li>Algunos de los servicios anteriores (entre ellos Expo, NASA, NOAA, CelesTrak y Wikipedia) tienen servidores en EE. UU., por lo que los datos técnicos de conexión (como la dirección IP) se transfieren fuera del Reino Unido y del Espacio Económico Europeo.</li>
-<li>Expo (650 Industries, Inc.) trata los datos de actualización por cuenta del autor según sus condiciones, que incluyen las cláusulas contractuales tipo de la UE, y cumple el Marco de Privacidad de Datos UE-EE. UU. (EU-U.S. Data Privacy Framework) con su extensión para el Reino Unido. Las cláusulas forman parte de las condiciones de Expo en expo.dev/terms; también puedes pedir una copia al autor por correo. Con los demás servicios tu teléfono se conecta directamente cuando usas una función; son responsables independientes con sus propias políticas de privacidad, y el autor no les pasa ningún dato sobre ti.</li>
+<li>Algunos de los servicios anteriores (entre ellos NASA, NOAA, CelesTrak y Wikipedia) tienen servidores en EE. UU., por lo que los datos técnicos de conexión (como la dirección IP) se transfieren fuera del Reino Unido y del Espacio Económico Europeo.</li>
+<li>Tu teléfono se conecta directamente con estos servicios cuando usas una función. Según la función, la consulta contiene el lugar de observación aproximado, un punto que tocas en el mapa, el texto que escribes o la zona del mapa de nubes; los servicios son responsables independientes con sus propias políticas de privacidad, y las consultas no pasan por ningún servidor del autor. En las versiones de prueba fuera de Google Play, Expo (650 Industries, Inc.) trata los datos de actualización por cuenta del autor según sus condiciones con las cláusulas contractuales tipo de la UE (expo.dev/terms).</li>
 <li>Tienes derecho a acceder a tus datos, rectificarlos y suprimirlos, a limitar su tratamiento, a oponerte a él y a la portabilidad de los datos (cuando se aplique el art. 20); para ejercerlos, escribe a la dirección de correo indicada arriba. También puedes presentar una reclamación ante una autoridad de protección de datos (por ejemplo, la de tu país o, en el Reino Unido, la Information Commissioner’s Office, ICO).</li>
 <li>La aplicación no elabora perfiles de los usuarios ni toma decisiones automatizadas sobre ellos.</li>
 </ul>
@@ -271,17 +271,17 @@ article.shown { display: block; }
 <h2>Position</h2>
 <ul>
 <li>L’application a besoin d’un lieu d’observation pour calculer le ciel, la météo et les horaires des phénomènes. Vous le choisissez dans une liste, sur la carte ou avec la recherche. L’application n’utilise le GPS qu’après votre autorisation dans Android, par exemple en touchant « Utiliser ma position ». Avec cette autorisation, tant que l’application est ouverte, elle tient ce lieu à jour et affiche votre position sur la carte. Vous pouvez retirer l’autorisation à tout moment dans les réglages d’Android. Le GPS est facultatif : sans lui, vous choisissez le lieu vous-même et tout fonctionne de la même façon.</li>
-<li>L’application ne suit pas votre position en arrière-plan. Les notifications vérifiées en arrière-plan (aurore, nuit dégagée, passages de l’ISS) utilisent le lieu enregistré. Pour les alertes liées à la météo (nuit dégagée, meilleure nuit de la semaine, aurore, prévision pour une sortie), les coordonnées du lieu enregistré sont envoyées à Open-Meteo ; vous pouvez désactiver chaque alerte dans les Réglages.</li>
+<li>L’application ne suit pas votre position en arrière-plan. Les notifications vérifiées en arrière-plan (aurore, nuit dégagée, passages de l’ISS) utilisent le lieu enregistré. Pour les alertes liées à la météo (nuit dégagée, meilleure nuit de la semaine, aurore, prévision pour une sortie), les coordonnées approximatives du lieu enregistré sont envoyées à Open-Meteo ; vous pouvez désactiver chaque alerte dans les Réglages.</li>
 </ul>
 <h2>Ce que l’application envoie et à qui</h2>
 <ul>
-<li>Les coordonnées du lieu d’observation vont à Open-Meteo (prévisions météo, seeing, aérosols) et un point touché sur la carte va à OpenStreetMap Nominatim (nom du lieu), tout comme le texte saisi dans la recherche d’adresse de la carte.</li>
+<li>Les coordonnées approximatives du lieu d’observation (arrondies à une grille d’environ 2 km) vont à Open-Meteo (prévisions météo, seeing, aérosols) et un point touché sur la carte va à OpenStreetMap Nominatim (nom du lieu), tout comme le texte saisi dans la recherche d’adresse de la carte.</li>
 <li>Le texte saisi dans la recherche de lieux va à Open-Meteo (base GeoNames).</li>
 <li>La zone visible sur la carte des nuages va à EUMETSAT et au Deutscher Wetterdienst (images satellite), et des points de cette zone à Open-Meteo.</li>
-<li>Sans aucune donnée vous concernant, l’application télécharge des données de la NASA, du JPL, de la NOAA, de CelesTrak, du CDS de Strasbourg et de VizieR (images et catalogues du ciel), de Wikipédia (descriptions d’objets) et de listes de supernovae.</li>
-<li>Chacun de ces services voit l’adresse IP du téléphone et peut la conserver brièvement dans ses journaux selon ses propres règles. À part l’identifiant d’installation aléatoire envoyé à Expo (voir plus bas), nous ne leur transmettons aucun identifiant.</li>
+<li>L’application télécharge des données publiques de la NASA, du JPL, de la NOAA, de CelesTrak, du CDS de Strasbourg et de VizieR (images et catalogues du ciel), de Wikipédia (descriptions d’objets) et de listes de supernovae ; ces requêtes ne contiennent ni votre position ni le texte que vous saisissez.</li>
+<li>Chacun de ces services voit l’adresse IP du téléphone et peut la conserver brièvement dans ses journaux selon ses propres règles. Nous ne leur transmettons aucun identifiant d’utilisateur.</li>
 <li>Les connexions aux services Internet sont chiffrées (HTTPS). Seule la connexion à votre propre matériel sur le réseau local (télescope, appareil photo) n’est pas chiffrée, et elle ne passe pas par Internet.</li>
-<li>Les mises à jour de l’application viennent du serveur Expo (EAS Update). Lors de la vérification, la version de l’application, le système et un identifiant d’installation aléatoire, non lié à vous, sont envoyés.</li>
+<li>La version de Google Play reçoit les mises à jour uniquement par Google Play et ne se connecte à aucun serveur de mises à jour. Seules les versions de test installées hors de Google Play téléchargent des mises à jour depuis le serveur Expo (EAS Update) ; Expo reçoit alors l’adresse IP, un identifiant d’installation aléatoire et des données techniques sur la version installée, et les conserve selon sa politique de confidentialité (expo.dev/privacy).</li>
 <li>Les boutons « Y aller » et « Ajouter au calendrier » ouvrent Google Maps ou votre calendrier avec le lieu ou l’événement ; ensuite, les règles de ces applications s’appliquent.</li>
 </ul>
 <h2>Autorisations</h2>
@@ -302,8 +302,8 @@ article.shown { display: block; }
 <h2>Base juridique, transferts de données et vos droits (RGPD / UK GDPR)</h2>
 <ul>
 <li>Les données nécessaires aux fonctions que vous utilisez (lieu d’observation, requêtes aux services de météo, de cartes et de mises à jour) sont envoyées pour que ces fonctions marchent (art. 6, par. 1, point b) du RGPD / UK GDPR).</li>
-<li>Certains des services cités plus haut (notamment Expo, la NASA, la NOAA, CelesTrak et Wikipédia) ont des serveurs aux États-Unis : les données techniques de connexion (comme l’adresse IP) sont donc transférées hors du Royaume-Uni et de l’Espace économique européen.</li>
-<li>Expo (650 Industries, Inc.) traite les données de mise à jour pour le compte de l’auteur selon ses conditions, qui incluent les clauses contractuelles types de l’UE, et adhère au cadre de protection des données UE–États-Unis (EU-U.S. Data Privacy Framework) et à son extension au Royaume-Uni. Les clauses font partie des conditions d’Expo sur expo.dev/terms ; vous pouvez aussi en demander une copie à l’auteur par e-mail. Avec les autres services, votre téléphone se connecte directement quand vous utilisez une fonction ; ce sont des responsables de traitement distincts, avec leurs propres politiques de confidentialité, et l’auteur ne leur transmet aucune donnée vous concernant.</li>
+<li>Certains des services cités plus haut (notamment la NASA, la NOAA, CelesTrak et Wikipédia) ont des serveurs aux États-Unis : les données techniques de connexion (comme l’adresse IP) sont donc transférées hors du Royaume-Uni et de l’Espace économique européen.</li>
+<li>Votre téléphone se connecte directement à ces services quand vous utilisez une fonction. Selon la fonction, la requête contient le lieu d’observation approximatif, un point touché sur la carte, le texte saisi ou la zone de la carte des nuages ; ces services sont des responsables de traitement distincts, avec leurs propres politiques de confidentialité, et les requêtes ne passent par aucun serveur de l’auteur. Dans les versions de test hors de Google Play, Expo (650 Industries, Inc.) traite les données de mise à jour pour le compte de l’auteur selon ses conditions, avec les clauses contractuelles types de l’UE (expo.dev/terms).</li>
 <li>Vous avez le droit d’accéder à vos données, de les rectifier et de les effacer, de limiter leur traitement, de vous y opposer et à la portabilité des données (lorsque l’article 20 s’applique) ; pour exercer ces droits, écrivez à l’adresse e-mail indiquée plus haut. Vous pouvez aussi introduire une réclamation auprès d’une autorité de protection des données (par exemple la CNIL en France, ou au Royaume-Uni l’Information Commissioner’s Office, ICO).</li>
 <li>L’application ne fait aucun profilage et ne prend aucune décision automatisée vous concernant.</li>
 </ul>
@@ -330,17 +330,17 @@ article.shown { display: block; }
 <h2>Posizione</h2>
 <ul>
 <li>L’app ha bisogno di un luogo di osservazione per calcolare il cielo, il meteo e gli orari dei fenomeni. Lo scegli da un elenco, sulla mappa o con la ricerca. L’app usa il GPS solo dopo che lo hai consentito in Android, per esempio toccando «Usa la mia posizione». Con questo permesso, mentre l’app è aperta, mantiene aggiornato quel luogo e mostra la tua posizione sulla mappa. Puoi revocare il permesso in qualsiasi momento nelle impostazioni di Android. Il GPS è facoltativo: senza di esso scegli tu il luogo e tutto funziona allo stesso modo.</li>
-<li>L’app non traccia la tua posizione in background. Le notifiche controllate in background (aurora, notte serena, passaggi della ISS) usano il luogo salvato. Per gli avvisi legati al meteo (notte serena, notte migliore della settimana, aurora, previsioni per un’uscita) le coordinate del luogo salvato vanno a Open-Meteo; puoi disattivare ogni avviso nelle Impostazioni.</li>
+<li>L’app non traccia la tua posizione in background. Le notifiche controllate in background (aurora, notte serena, passaggi della ISS) usano il luogo salvato. Per gli avvisi legati al meteo (notte serena, notte migliore della settimana, aurora, previsioni per un’uscita) le coordinate approssimative del luogo salvato vanno a Open-Meteo; puoi disattivare ogni avviso nelle Impostazioni.</li>
 </ul>
 <h2>Cosa invia l’app e a chi</h2>
 <ul>
-<li>Le coordinate del luogo di osservazione vanno a Open-Meteo (previsioni meteo, seeing, aerosol) e un punto toccato sulla mappa va a OpenStreetMap Nominatim (nome della località), come il testo scritto nella ricerca indirizzi della mappa.</li>
+<li>Le coordinate approssimative del luogo di osservazione (arrotondate a una griglia di circa 2 km) vanno a Open-Meteo (previsioni meteo, seeing, aerosol) e un punto toccato sulla mappa va a OpenStreetMap Nominatim (nome della località), come il testo scritto nella ricerca indirizzi della mappa.</li>
 <li>Il testo scritto nella ricerca dei luoghi va a Open-Meteo (database GeoNames).</li>
 <li>L’area visibile sulla mappa delle nuvole va a EUMETSAT e al Deutscher Wetterdienst (immagini satellitari), i punti di quell’area a Open-Meteo.</li>
-<li>Senza alcun dato su di te, l’app scarica dati da NASA, JPL, NOAA, CelesTrak, CDS di Strasburgo e VizieR (immagini e cataloghi del cielo), Wikipedia (descrizioni degli oggetti) ed elenchi di supernove.</li>
-<li>Ognuno di questi servizi vede l’indirizzo IP del telefono e può conservarlo brevemente nei log secondo le proprie regole. A parte l’identificativo casuale di installazione inviato a Expo (vedi sotto), non trasmettiamo loro alcun identificativo.</li>
+<li>L’app scarica dati pubblici da NASA, JPL, NOAA, CelesTrak, CDS di Strasburgo e VizieR (immagini e cataloghi del cielo), Wikipedia (descrizioni degli oggetti) ed elenchi di supernove; queste richieste non contengono né la tua posizione né il testo che scrivi.</li>
+<li>Ognuno di questi servizi vede l’indirizzo IP del telefono e può conservarlo brevemente nei log secondo le proprie regole. Non trasmettiamo loro alcun identificativo dell’utente.</li>
 <li>Le connessioni ai servizi Internet sono cifrate (HTTPS). Solo la connessione alla tua attrezzatura nella rete locale (telescopio, fotocamera) non è cifrata, e non passa da Internet.</li>
-<li>Gli aggiornamenti dell’app arrivano dal server di Expo (EAS Update). Durante il controllo vengono inviati la versione dell’app, il sistema operativo e un identificativo casuale dell’installazione, non collegato a te.</li>
+<li>La versione di Google Play riceve gli aggiornamenti solo tramite Google Play e non si collega ad alcun server di aggiornamento. Solo le versioni di prova installate fuori da Google Play scaricano aggiornamenti dal server di Expo (EAS Update); Expo riceve allora l’indirizzo IP, un identificativo casuale dell’installazione e dati tecnici sulla versione installata e li conserva secondo la propria informativa sulla privacy (expo.dev/privacy).</li>
 <li>I pulsanti «Vai lì» e «Aggiungi al calendario» aprono Google Maps o il calendario con il luogo o l’evento; da lì valgono le regole di quelle app.</li>
 </ul>
 <h2>Autorizzazioni</h2>
@@ -361,8 +361,8 @@ article.shown { display: block; }
 <h2>Base giuridica, trasferimento dei dati e i tuoi diritti (GDPR / UK GDPR)</h2>
 <ul>
 <li>I dati necessari alle funzioni che usi (luogo di osservazione, richieste ai servizi di meteo, mappe e aggiornamenti) vengono inviati perché queste funzioni possano operare (art. 6, par. 1, lett. b) GDPR / UK GDPR).</li>
-<li>Alcuni dei servizi indicati sopra (tra cui Expo, NASA, NOAA, CelesTrak e Wikipedia) hanno server negli Stati Uniti, quindi i dati tecnici di connessione (come l’indirizzo IP) vengono trasferiti fuori dal Regno Unito e dallo Spazio economico europeo.</li>
-<li>Expo (650 Industries, Inc.) tratta i dati degli aggiornamenti per conto dell’autore secondo le proprie condizioni, che includono le clausole contrattuali tipo dell’UE, e aderisce al Data Privacy Framework UE-USA (EU-U.S. Data Privacy Framework) con la sua estensione per il Regno Unito. Le clausole fanno parte delle condizioni di Expo su expo.dev/terms; puoi anche chiederne una copia all’autore via e-mail. Con gli altri servizi il telefono si collega direttamente quando usi una funzione; sono titolari del trattamento autonomi con proprie informative sulla privacy, e l’autore non trasmette loro alcun dato su di te.</li>
+<li>Alcuni dei servizi indicati sopra (tra cui NASA, NOAA, CelesTrak e Wikipedia) hanno server negli Stati Uniti, quindi i dati tecnici di connessione (come l’indirizzo IP) vengono trasferiti fuori dal Regno Unito e dallo Spazio economico europeo.</li>
+<li>Il telefono si collega direttamente a questi servizi quando usi una funzione. A seconda della funzione, la richiesta contiene il luogo di osservazione approssimativo, un punto toccato sulla mappa, il testo che scrivi o l’area della mappa delle nuvole; i servizi sono titolari del trattamento autonomi con proprie informative sulla privacy e le richieste non passano da alcun server dell’autore. Nelle versioni di prova fuori da Google Play, Expo (650 Industries, Inc.) tratta i dati degli aggiornamenti per conto dell’autore secondo le proprie condizioni con le clausole contrattuali tipo dell’UE (expo.dev/terms).</li>
 <li>Hai il diritto di accedere ai tuoi dati, di rettificarli e cancellarli, di limitarne il trattamento, di opporti e alla portabilità dei dati (quando si applica l’art. 20); per esercitarli, scrivi all’indirizzo e-mail indicato sopra. Puoi anche presentare reclamo a un’autorità di protezione dei dati (per esempio il Garante privacy in Italia o, nel Regno Unito, l’Information Commissioner’s Office, ICO).</li>
 <li>L’app non effettua profilazione e non prende decisioni automatizzate che ti riguardano.</li>
 </ul>
@@ -389,17 +389,17 @@ article.shown { display: block; }
 <h2>Localização</h2>
 <ul>
 <li>O app precisa de um local de observação para calcular o céu, o tempo e os horários dos fenômenos. Você o escolhe em uma lista, no mapa ou na busca. O app usa o GPS só depois que você permite no Android, por exemplo tocando em “Usar minha localização”. Com essa permissão, enquanto o app está aberto, ele mantém esse local atualizado e mostra sua posição no mapa. Você pode retirar a permissão a qualquer momento nas configurações do Android. O GPS é opcional: sem ele, você escolhe o local e tudo funciona do mesmo jeito.</li>
-<li>O app não rastreia sua localização em segundo plano. As notificações verificadas em segundo plano (aurora, noite limpa, passagens da ISS) usam o local salvo. Nos alertas que dependem do tempo (noite limpa, melhor noite da semana, aurora, previsão para uma saída), as coordenadas do local salvo vão para a Open-Meteo; você pode desligar cada alerta nas Configurações.</li>
+<li>O app não rastreia sua localização em segundo plano. As notificações verificadas em segundo plano (aurora, noite limpa, passagens da ISS) usam o local salvo. Nos alertas que dependem do tempo (noite limpa, melhor noite da semana, aurora, previsão para uma saída), as coordenadas aproximadas do local salvo vão para a Open-Meteo; você pode desligar cada alerta nas Configurações.</li>
 </ul>
 <h2>O que o app envia e para quem</h2>
 <ul>
-<li>As coordenadas do local de observação vão para o Open-Meteo (previsão do tempo, seeing, aerossóis), e um ponto tocado no mapa vai para o OpenStreetMap Nominatim (nome do lugar), assim como o texto digitado na busca de endereço do mapa.</li>
+<li>As coordenadas aproximadas do local de observação (arredondadas para uma grade de cerca de 2 km) vão para o Open-Meteo (previsão do tempo, seeing, aerossóis), e um ponto tocado no mapa vai para o OpenStreetMap Nominatim (nome do lugar), assim como o texto digitado na busca de endereço do mapa.</li>
 <li>O texto digitado na busca de lugares vai para o Open-Meteo (base GeoNames).</li>
 <li>A área visível no mapa de nuvens vai para a EUMETSAT e o Deutscher Wetterdienst (imagens de satélite), e pontos dessa área vão para o Open-Meteo.</li>
-<li>Sem nenhum dado sobre você, o app baixa dados da NASA, JPL, NOAA, CelesTrak, CDS de Estrasburgo e VizieR (imagens e catálogos do céu), Wikipédia (descrições dos objetos) e listas de supernovas.</li>
-<li>Cada um desses serviços vê o endereço IP do celular e pode guardá-lo por pouco tempo nos registros do servidor, conforme as próprias regras. Além do identificador aleatório de instalação enviado à Expo (veja abaixo), não passamos nenhum identificador a eles.</li>
+<li>O app baixa dados públicos da NASA, JPL, NOAA, CelesTrak, CDS de Estrasburgo e VizieR (imagens e catálogos do céu), Wikipédia (descrições dos objetos) e listas de supernovas; essas consultas não contêm nem sua localização nem o texto que você digita.</li>
+<li>Cada um desses serviços vê o endereço IP do celular e pode guardá-lo por pouco tempo nos registros do servidor, conforme as próprias regras. Não passamos nenhum identificador de usuário a eles.</li>
 <li>As conexões com serviços na internet são criptografadas (HTTPS). Só a conexão com seu próprio equipamento na rede local (telescópio, câmera) não é criptografada, e ela não passa pela internet.</li>
-<li>As atualizações do app vêm do servidor da Expo (EAS Update). Ao verificar atualizações, são enviados a versão do app, o sistema e um identificador aleatório da instalação, sem ligação com você.</li>
+<li>A versão do Google Play recebe atualizações só pelo Google Play e não se conecta a nenhum servidor de atualizações. Só as versões de teste instaladas fora do Google Play baixam atualizações do servidor da Expo (EAS Update); a Expo recebe então o endereço IP, um identificador aleatório da instalação e dados técnicos da versão instalada e os guarda conforme sua política de privacidade (expo.dev/privacy).</li>
 <li>Os botões “Ir até lá” e “Adicionar à agenda” abrem o Google Maps ou a sua agenda com o lugar ou o evento; a partir daí valem as regras desses apps.</li>
 </ul>
 <h2>Permissões</h2>
@@ -420,9 +420,9 @@ article.shown { display: block; }
 <h2>Base legal, transferência de dados e seus direitos (RGPD / UK GDPR e LGPD)</h2>
 <ul>
 <li>Os dados necessários para as funções que você usa (local de observação, consultas a serviços de tempo, mapas e atualizações) são enviados para que essas funções funcionem (art. 6.º, n.º 1, alínea b) do RGPD / UK GDPR; no Brasil, art. 7.º, V da LGPD).</li>
-<li>Alguns dos serviços acima (entre eles Expo, NASA, NOAA, CelesTrak e Wikipédia) têm servidores nos EUA, então dados técnicos de conexão (como o endereço IP) são transferidos para fora do Reino Unido, do Espaço Econômico Europeu e do Brasil. No Brasil, essa transferência é necessária para executar as funções que você usa (art. 33, IX, da LGPD).</li>
-<li>A Expo (650 Industries, Inc.) trata os dados de atualização em nome do autor conforme seus termos, que incluem as cláusulas contratuais padrão da UE, e segue o EU-U.S. Data Privacy Framework com a extensão para o Reino Unido. As cláusulas fazem parte dos termos da Expo em expo.dev/terms; você também pode pedir uma cópia ao autor por e-mail. Com os demais serviços, seu celular se conecta diretamente quando você usa uma função; eles são controladores independentes, com políticas de privacidade próprias, e o autor não repassa a eles nenhum dado sobre você.</li>
-<li>Você tem direito de acessar, corrigir e apagar seus dados, de limitar o tratamento, de se opor a ele e à portabilidade dos dados (quando aplicável); para exercê-los, escreva para o e-mail indicado acima. Você também pode apresentar reclamação a uma autoridade de proteção de dados (por exemplo, a ANPD no Brasil ou, no Reino Unido, o Information Commissioner’s Office, ICO).</li>
+<li>Alguns dos serviços acima (entre eles NASA, NOAA, CelesTrak e Wikipédia) têm servidores nos EUA, então dados técnicos de conexão (como o endereço IP) são transferidos para fora do Reino Unido, do Espaço Econômico Europeu e do Brasil. No Brasil, essa transferência ocorre só quando é necessária para executar as funções do app que você usa (art. 33, IX, c/c art. 7º, V, da LGPD) e só com os dados necessários para cada função.</li>
+<li>Seu celular se conecta diretamente a esses serviços quando você usa uma função. Dependendo da função, a consulta contém o local de observação aproximado, um ponto tocado no mapa, o texto digitado ou a área do mapa de nuvens; os serviços são controladores independentes, com políticas de privacidade próprias, e as consultas não passam por nenhum servidor do autor. Nas versões de teste fora do Google Play, a Expo (650 Industries, Inc.) trata os dados de atualização em nome do autor conforme seus termos, com as cláusulas contratuais padrão da UE (expo.dev/terms).</li>
+<li>Você tem direito de acessar, corrigir e apagar seus dados, de limitar o tratamento, de se opor a ele e à portabilidade dos dados (quando aplicável); para exercê-los, escreva para o e-mail indicado acima. No Brasil, você também tem direito à confirmação da existência de tratamento, à anonimização, ao bloqueio ou à eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD e à informação sobre as entidades com as quais seus dados foram compartilhados, e pode peticionar à ANPD (art. 18 da LGPD). Você também pode apresentar reclamação a uma autoridade de proteção de dados (por exemplo, a ANPD no Brasil ou, no Reino Unido, o Information Commissioner’s Office, ICO).</li>
 <li>O app não cria perfis dos usuários nem toma decisões automatizadas sobre eles.</li>
 </ul>
 <h2>Exclusão de dados e crianças</h2>
@@ -448,17 +448,17 @@ article.shown { display: block; }
 <h2>Місцезнаходження</h2>
 <ul>
 <li>Застосунку потрібне місце спостереження, щоб рахувати небо, погоду й час явищ. Ви вибираєте його зі списку, на мапі або в пошуку. GPS застосунок використовує лише після вашого дозволу в Android, наприклад коли ви торкнетеся «Використати моє місцезнаходження». З цим дозволом, поки застосунок відкритий, він оновлює це місце й показує ваше положення на мапі. Дозвіл можна будь-коли відкликати в налаштуваннях Android. GPS необов’язковий: без нього ви вибираєте місце самі, і все працює так само.</li>
-<li>Застосунок не стежить за місцезнаходженням у фоні. Сповіщення, які перевіряються у фоні (полярне сяйво, ясна ніч, прольоти МКС), використовують збережене місце. Для сповіщень, що залежать від погоди (ясна ніч, найкраща ніч тижня, полярне сяйво, прогноз для поїздки), координати збереженого місця надсилаються до Open-Meteo; кожне з цих сповіщень можна вимкнути в налаштуваннях.</li>
+<li>Застосунок не стежить за місцезнаходженням у фоні. Сповіщення, які перевіряються у фоні (полярне сяйво, ясна ніч, прольоти МКС), використовують збережене місце. Для сповіщень, що залежать від погоди (ясна ніч, найкраща ніч тижня, полярне сяйво, прогноз для поїздки), приблизні координати збереженого місця надсилаються до Open-Meteo; кожне з цих сповіщень можна вимкнути в налаштуваннях.</li>
 </ul>
 <h2>Що й кому надсилає застосунок</h2>
 <ul>
-<li>Координати місця спостереження надходять до Open-Meteo (прогноз погоди, сіїнг, аерозолі), а точка, якої ви торкнулися на мапі, — до OpenStreetMap Nominatim (назва місцевості), як і текст, введений у пошук адреси на мапі.</li>
+<li>Приблизні координати місця спостереження (округлені до сітки близько 2 км) надходять до Open-Meteo (прогноз погоди, сіїнг, аерозолі), а точка, якої ви торкнулися на мапі, — до OpenStreetMap Nominatim (назва місцевості), як і текст, введений у пошук адреси на мапі.</li>
 <li>Текст, введений у пошук місць, надходить до Open-Meteo (база GeoNames).</li>
 <li>Область, видима на мапі хмар, надходить до EUMETSAT і Deutscher Wetterdienst (супутникові знімки), а точки цієї області — до Open-Meteo.</li>
-<li>Без жодних даних про вас застосунок завантажує дані NASA, JPL, NOAA, CelesTrak, CDS у Страсбурзі й VizieR (знімки й каталоги неба), Вікіпедії (описи об’єктів) і списки наднових.</li>
-<li>Кожна з цих служб бачить IP-адресу телефона й може недовго зберігати її в журналах сервера за власними правилами. Окрім випадкового ідентифікатора встановлення, який отримує Expo (див. нижче), ми не передаємо їм жодних ідентифікаторів.</li>
+<li>Застосунок завантажує відкриті дані NASA, JPL, NOAA, CelesTrak, CDS у Страсбурзі й VizieR (знімки й каталоги неба), Вікіпедії (описи об’єктів) і списки наднових; ці запити не містять ні вашого місцезнаходження, ні введеного вами тексту.</li>
+<li>Кожна з цих служб бачить IP-адресу телефона й може недовго зберігати її в журналах сервера за власними правилами. Ми не передаємо їм жодного ідентифікатора користувача.</li>
 <li>З’єднання з інтернет-службами зашифровані (HTTPS). Без шифрування лише з’єднання з вашим власним обладнанням у локальній мережі (телескоп, фотоапарат), яке не виходить в інтернет.</li>
-<li>Оновлення застосунку надходять із сервера Expo (EAS Update). Під час перевірки оновлень надсилаються версія застосунку, система й випадковий ідентифікатор встановлення, не пов’язаний із вами.</li>
+<li>Версія з Google Play отримує оновлення лише через Google Play і не з’єднується з жодним сервером оновлень. Лише тестові версії, встановлені поза Google Play, завантажують оновлення із сервера Expo (EAS Update); тоді Expo отримує IP-адресу, випадковий ідентифікатор встановлення й технічні дані про встановлену версію та зберігає їх за своєю політикою конфіденційності (expo.dev/privacy).</li>
 <li>Кнопки «Поїхати туди» й «Додати до календаря» відкривають Google Карти або календар із даними місця чи події; далі діють правила цих застосунків.</li>
 </ul>
 <h2>Дозволи</h2>
@@ -479,8 +479,8 @@ article.shown { display: block; }
 <h2>Правова підстава, передавання даних і ваші права (GDPR / UK GDPR)</h2>
 <ul>
 <li>Дані, потрібні для функцій, якими ви користуєтеся (місце спостереження, запити до служб погоди, мап і оновлень), надсилаються, щоб ці функції працювали (ст. 6(1)(b) GDPR / UK GDPR).</li>
-<li>Деякі з наведених вище служб (зокрема Expo, NASA, NOAA, CelesTrak і Вікіпедія) мають сервери в США, тож технічні дані з’єднання (наприклад, IP-адреса) передаються за межі Великої Британії та Європейського економічного простору.</li>
-<li>Expo (650 Industries, Inc.) обробляє дані оновлень від імені автора за своїми умовами, які містять стандартні договірні положення ЄС, і дотримується EU-U.S. Data Privacy Framework з розширенням для Великої Британії. Ці положення є частиною умов Expo на expo.dev/terms; їх копію також можна попросити в автора електронною поштою. З іншими службами ваш телефон з’єднується напряму, коли ви користуєтеся функцією; вони є окремими контролерами з власними політиками конфіденційності, і автор не передає їм жодних даних про вас.</li>
+<li>Деякі з наведених вище служб (зокрема NASA, NOAA, CelesTrak і Вікіпедія) мають сервери в США, тож технічні дані з’єднання (наприклад, IP-адреса) передаються за межі Великої Британії та Європейського економічного простору.</li>
+<li>З цими службами ваш телефон з’єднується напряму, коли ви користуєтеся функцією. Залежно від функції запит містить приблизне місце спостереження, точку, якої ви торкнулися на мапі, введений текст або область мапи хмар; служби є окремими контролерами з власними політиками конфіденційності, а запити не проходять через жоден сервер автора. У тестових версіях поза Google Play Expo (650 Industries, Inc.) обробляє дані оновлень від імені автора за своїми умовами зі стандартними договірними положеннями ЄС (expo.dev/terms).</li>
 <li>Ви маєте право на доступ до своїх даних, їх виправлення й видалення, обмеження обробки, заперечення проти неї та перенесення даних (якщо застосовується ст. 20); щоб скористатися ними, напишіть на адресу електронної пошти, указану вище. Ви також можете подати скаргу до органу захисту даних (наприклад, у своїй країні або у Великій Британії — до Офісу Інформаційного комісара, Information Commissioner’s Office, ICO).</li>
 <li>Застосунок не створює профілів користувачів і не ухвалює щодо них автоматизованих рішень.</li>
 </ul>
@@ -507,17 +507,17 @@ article.shown { display: block; }
 <h2>Poloha</h2>
 <ul>
 <li>Aplikace potřebuje místo pozorování, aby spočítala oblohu, počasí a časy úkazů. Vyberete ho ze seznamu, na mapě nebo vyhledáním. GPS aplikace používá až po vašem povolení v Androidu, například když klepnete na „Použít mou polohu“. S tímto povolením, dokud je aplikace otevřená, udržuje toto místo aktuální a ukazuje vaši polohu na mapě. Povolení můžete kdykoli odvolat v nastavení Androidu. GPS je dobrovolné: bez něj místo vyberete sami a vše funguje stejně.</li>
-<li>Aplikace nesleduje polohu na pozadí. Oznámení kontrolovaná na pozadí (polární záře, jasná noc, přelety ISS) používají uložené místo. U oznámení závislých na počasí (jasná noc, nejlepší noc týdne, polární záře, předpověď pro výjezd) jdou souřadnice uloženého místa do Open-Meteo; každé z nich můžete vypnout v Nastavení.</li>
+<li>Aplikace nesleduje polohu na pozadí. Oznámení kontrolovaná na pozadí (polární záře, jasná noc, přelety ISS) používají uložené místo. U oznámení závislých na počasí (jasná noc, nejlepší noc týdne, polární záře, předpověď pro výjezd) jdou přibližné souřadnice uloženého místa do Open-Meteo; každé z nich můžete vypnout v Nastavení.</li>
 </ul>
 <h2>Co a komu aplikace posílá</h2>
 <ul>
-<li>Souřadnice místa pozorování jdou do Open-Meteo (předpověď počasí, seeing, aerosoly) a bod, na který klepnete na mapě, do OpenStreetMap Nominatim (název místa), stejně jako text zadaný do vyhledávání adresy na mapě.</li>
+<li>Přibližné souřadnice místa pozorování (zaokrouhlené na mřížku asi 2 km) jdou do Open-Meteo (předpověď počasí, seeing, aerosoly) a bod, na který klepnete na mapě, do OpenStreetMap Nominatim (název místa), stejně jako text zadaný do vyhledávání adresy na mapě.</li>
 <li>Text napsaný do vyhledávání míst jde do Open-Meteo (databáze GeoNames).</li>
 <li>Oblast zobrazená na mapě oblačnosti jde do EUMETSAT a Deutscher Wetterdienst (snímky z družic), body této oblasti do Open-Meteo.</li>
-<li>Bez jakýchkoli údajů o vás aplikace stahuje data z NASA, JPL, NOAA, CelesTrak, CDS ve Štrasburku a VizieR (snímky a katalogy oblohy), z Wikipedie (popisy objektů) a ze seznamů supernov.</li>
-<li>Každá z těchto služeb vidí IP adresu telefonu a může ji krátce uchovávat v záznamech serveru podle vlastních pravidel. Kromě náhodného identifikátoru instalace, který dostává Expo (viz níže), jim nepředáváme žádný identifikátor.</li>
+<li>Aplikace stahuje veřejná data z NASA, JPL, NOAA, CelesTrak, CDS ve Štrasburku a VizieR (snímky a katalogy oblohy), z Wikipedie (popisy objektů) a ze seznamů supernov; tyto dotazy neobsahují vaši polohu ani text, který zadáte.</li>
+<li>Každá z těchto služeb vidí IP adresu telefonu a může ji krátce uchovávat v záznamech serveru podle vlastních pravidel. Nepředáváme jim žádný identifikátor uživatele.</li>
 <li>Spojení se službami na internetu jsou šifrovaná (HTTPS). Nešifrované je jen spojení s vaším vlastním vybavením v místní síti (dalekohled, fotoaparát), které nevede přes internet.</li>
-<li>Aktualizace aplikace přicházejí ze serveru Expo (EAS Update). Při kontrole aktualizací se posílá verze aplikace, systém a náhodný identifikátor instalace, který s vámi není spojen.</li>
+<li>Verze z Google Play dostává aktualizace jen přes Google Play a nespojuje se s žádným serverem aktualizací. Jen testovací verze instalované mimo Google Play stahují aktualizace ze serveru Expo (EAS Update); Expo pak dostává IP adresu, náhodný identifikátor instalace a technické údaje o nainstalované verzi a uchovává je podle svých zásad ochrany soukromí (expo.dev/privacy).</li>
 <li>Tlačítka „Jet tam“ a „Přidat do kalendáře“ otevřou Mapy Google nebo kalendář s údaji o místě či události; dál platí pravidla těchto aplikací.</li>
 </ul>
 <h2>Oprávnění</h2>
@@ -538,8 +538,8 @@ article.shown { display: block; }
 <h2>Právní základ, předávání údajů a vaše práva (GDPR / UK GDPR)</h2>
 <ul>
 <li>Údaje potřebné pro funkce, které používáte (místo pozorování, dotazy na služby počasí, map a aktualizací), se odesílají proto, aby tyto funkce fungovaly (čl. 6 odst. 1 písm. b) GDPR / UK GDPR).</li>
-<li>Některé z výše uvedených služeb (mimo jiné Expo, NASA, NOAA, CelesTrak a Wikipedie) mají servery v USA, takže technické údaje o připojení (např. IP adresa) se předávají mimo Spojené království a Evropský hospodářský prostor.</li>
-<li>Expo (650 Industries, Inc.) zpracovává data aktualizací jménem autora podle svých podmínek, které obsahují standardní smluvní doložky EU, a dodržuje EU-U.S. Data Privacy Framework s rozšířením pro Spojené království. Doložky jsou součástí podmínek Expo na expo.dev/terms; jejich kopii si můžete vyžádat i e-mailem od autora. S ostatními službami se váš telefon spojuje přímo, když používáte danou funkci; jsou samostatnými správci s vlastními zásadami ochrany soukromí a autor jim o vás nepředává žádné údaje.</li>
+<li>Některé z výše uvedených služeb (mimo jiné NASA, NOAA, CelesTrak a Wikipedie) mají servery v USA, takže technické údaje o připojení (např. IP adresa) se předávají mimo Spojené království a Evropský hospodářský prostor.</li>
+<li>S těmito službami se váš telefon spojuje přímo, když používáte danou funkci. Podle funkce dotaz obsahuje přibližné místo pozorování, bod, na který klepnete na mapě, zadaný text nebo oblast mapy oblačnosti; služby jsou samostatnými správci s vlastními zásadami ochrany soukromí a dotazy nevedou přes žádný server autora. V testovacích verzích mimo Google Play zpracovává Expo (650 Industries, Inc.) data aktualizací jménem autora podle svých podmínek se standardními smluvními doložkami EU (expo.dev/terms).</li>
 <li>Máte právo na přístup ke svým údajům, jejich opravu a výmaz, omezení zpracování, vznesení námitky a přenositelnost údajů (pokud se uplatní čl. 20); chcete-li je uplatnit, napište na e-mailovou adresu uvedenou výše. Můžete také podat stížnost u dozorového úřadu (například v Česku u Úřadu pro ochranu osobních údajů nebo ve Spojeném království u Information Commissioner’s Office, ICO).</li>
 <li>Aplikace neprovádí profilování uživatelů a nečiní o nich automatizovaná rozhodnutí.</li>
 </ul>
@@ -566,17 +566,17 @@ article.shown { display: block; }
 <h2>Местоположение</h2>
 <ul>
 <li>Приложению нужно место наблюдения, чтобы рассчитывать небо, погоду и время явлений. Вы выбираете его из списка, на карте или через поиск. GPS приложение использует только после вашего разрешения в Android, например когда вы нажмёте «Использовать моё местоположение». С этим разрешением, пока приложение открыто, оно обновляет это место и показывает ваше положение на карте. Разрешение можно в любой момент отозвать в настройках Android. GPS необязателен: без него вы выбираете место сами, и всё работает так же.</li>
-<li>Приложение не отслеживает местоположение в фоне. Уведомления, которые проверяются в фоне (полярное сияние, ясная ночь, пролёты МКС), используют сохранённое место. Для уведомлений, зависящих от погоды (ясная ночь, лучшая ночь недели, полярное сияние, прогноз для поездки), координаты сохранённого места отправляются в Open-Meteo; каждое из этих уведомлений можно отключить в настройках.</li>
+<li>Приложение не отслеживает местоположение в фоне. Уведомления, которые проверяются в фоне (полярное сияние, ясная ночь, пролёты МКС), используют сохранённое место. Для уведомлений, зависящих от погоды (ясная ночь, лучшая ночь недели, полярное сияние, прогноз для поездки), приблизительные координаты сохранённого места отправляются в Open-Meteo; каждое из этих уведомлений можно отключить в настройках.</li>
 </ul>
 <h2>Что и кому отправляет приложение</h2>
 <ul>
-<li>Координаты места наблюдения уходят в Open-Meteo (прогноз погоды, сиинг, аэрозоли), а точка, которую вы нажали на карте, — в OpenStreetMap Nominatim (название места), как и текст, введённый в поиск адреса на карте.</li>
+<li>Приблизительные координаты места наблюдения (округлённые до сетки около 2 км) уходят в Open-Meteo (прогноз погоды, сиинг, аэрозоли), а точка, которую вы нажали на карте, — в OpenStreetMap Nominatim (название места), как и текст, введённый в поиск адреса на карте.</li>
 <li>Текст, введённый в поиск мест, уходит в Open-Meteo (база GeoNames).</li>
 <li>Область, видимая на карте облаков, уходит в EUMETSAT и Deutscher Wetterdienst (спутниковые снимки), а точки этой области — в Open-Meteo.</li>
-<li>Без каких-либо данных о вас приложение загружает данные NASA, JPL, NOAA, CelesTrak, CDS в Страсбурге и VizieR (снимки и каталоги неба), Википедии (описания объектов) и списки сверхновых.</li>
-<li>Каждая из этих служб видит IP-адрес телефона и может недолго хранить его в журналах сервера по своим правилам. Кроме случайного идентификатора установки, который получает Expo (см. ниже), мы не передаём им никаких идентификаторов.</li>
+<li>Приложение загружает открытые данные NASA, JPL, NOAA, CelesTrak, CDS в Страсбурге и VizieR (снимки и каталоги неба), Википедии (описания объектов) и списки сверхновых; эти запросы не содержат ни вашего местоположения, ни введённого вами текста.</li>
+<li>Каждая из этих служб видит IP-адрес телефона и может недолго хранить его в журналах сервера по своим правилам. Мы не передаём им никакого идентификатора пользователя.</li>
 <li>Соединения с интернет-службами зашифрованы (HTTPS). Без шифрования только соединение с вашим собственным оборудованием в локальной сети (телескоп, фотоаппарат), которое не выходит в интернет.</li>
-<li>Обновления приложения приходят с сервера Expo (EAS Update). При проверке обновлений отправляются версия приложения, система и случайный идентификатор установки, не связанный с вами.</li>
+<li>Версия из Google Play получает обновления только через Google Play и не соединяется ни с каким сервером обновлений. Только тестовые версии, установленные не из Google Play, загружают обновления с сервера Expo (EAS Update); тогда Expo получает IP-адрес, случайный идентификатор установки и технические данные об установленной версии и хранит их по своей политике конфиденциальности (expo.dev/privacy).</li>
 <li>Кнопки «Поехать туда» и «Добавить в календарь» открывают Google Карты или календарь с данными места или события; дальше действуют правила этих приложений.</li>
 </ul>
 <h2>Разрешения</h2>
@@ -597,8 +597,8 @@ article.shown { display: block; }
 <h2>Правовое основание, передача данных и ваши права (GDPR / UK GDPR)</h2>
 <ul>
 <li>Данные, нужные для функций, которыми вы пользуетесь (место наблюдения, запросы к службам погоды, карт и обновлений), отправляются, чтобы эти функции работали (ст. 6(1)(b) GDPR / UK GDPR).</li>
-<li>Некоторые из перечисленных выше служб (в том числе Expo, NASA, NOAA, CelesTrak и Википедия) имеют серверы в США, поэтому технические данные соединения (например, IP-адрес) передаются за пределы Великобритании и Европейской экономической зоны.</li>
-<li>Expo (650 Industries, Inc.) обрабатывает данные обновлений от имени автора по своим условиям, которые включают стандартные договорные положения ЕС, и соблюдает EU-U.S. Data Privacy Framework с расширением для Великобритании. Эти положения входят в условия Expo на expo.dev/terms; их копию можно также запросить у автора по электронной почте. С остальными службами ваш телефон соединяется напрямую, когда вы пользуетесь функцией; они являются отдельными операторами со своими политиками конфиденциальности, и автор не передаёт им никаких данных о вас.</li>
+<li>Некоторые из перечисленных выше служб (в том числе NASA, NOAA, CelesTrak и Википедия) имеют серверы в США, поэтому технические данные соединения (например, IP-адрес) передаются за пределы Великобритании и Европейской экономической зоны.</li>
+<li>С этими службами ваш телефон соединяется напрямую, когда вы пользуетесь функцией. В зависимости от функции запрос содержит приблизительное место наблюдения, точку, которую вы нажали на карте, введённый текст или область карты облаков; службы являются отдельными операторами со своими политиками конфиденциальности, а запросы не проходят ни через какой сервер автора. В тестовых версиях не из Google Play Expo (650 Industries, Inc.) обрабатывает данные обновлений от имени автора по своим условиям со стандартными договорными положениями ЕС (expo.dev/terms).</li>
 <li>Вы имеете право на доступ к своим данным, их исправление и удаление, ограничение обработки, возражение против неё и переносимость данных (если применяется ст. 20); чтобы воспользоваться ими, напишите на адрес электронной почты, указанный выше. Вы также можете подать жалобу в орган по защите данных (например, в своей стране или в Великобритании — в Управление комиссара по информации, Information Commissioner’s Office, ICO).</li>
 <li>Приложение не составляет профили пользователей и не принимает в отношении них автоматизированных решений.</li>
 </ul>
@@ -625,17 +625,17 @@ article.shown { display: block; }
 <h2>位置情報</h2>
 <ul>
 <li>空、天気、現象の時刻を計算するために観測地が必要です。観測地はリスト、地図、検索から選びます。GPS は、Android で許可した後にだけ使います（例：「現在地を使う」をタップしたとき）。許可があれば、アプリを開いている間、その場所を最新に保ち、地図にあなたの位置を表示します。許可は Android の設定でいつでも取り消せます。GPS は任意です。使わなくても場所を自分で選べば、すべて同じように使えます。</li>
-<li>アプリはバックグラウンドで位置を追跡しません。バックグラウンドで確認する通知（オーロラ、晴れた夜、ISS の通過）は保存された場所を使います。天気に関わる通知（晴れた夜、今週のベストナイト、オーロラ、遠征先の予報）では、保存された場所の座標が Open-Meteo に送られます。各通知は設定でオフにできます。</li>
+<li>アプリはバックグラウンドで位置を追跡しません。バックグラウンドで確認する通知（オーロラ、晴れた夜、ISS の通過）は保存された場所を使います。天気に関わる通知（晴れた夜、今週のベストナイト、オーロラ、遠征先の予報）では、保存された場所のおおよその座標が Open-Meteo に送られます。各通知は設定でオフにできます。</li>
 </ul>
 <h2>アプリが何を誰に送るか</h2>
 <ul>
-<li>観測地の座標は Open-Meteo（天気予報、シーイング、エアロゾル）に、地図でタップした地点は OpenStreetMap Nominatim（地名）に送られます。地図の住所検索に入力した文字も同様です。</li>
+<li>観測地のおおよその座標（約 2 km の格子に丸めたもの）は Open-Meteo（天気予報、シーイング、エアロゾル）に、地図でタップした地点は OpenStreetMap Nominatim（地名）に送られます。地図の住所検索に入力した文字も同様です。</li>
 <li>場所の検索に入力した文字は Open-Meteo（GeoNames データベース）に送られます。</li>
 <li>雲の地図に表示している範囲は EUMETSAT とドイツ気象局（衛星画像）に、その範囲の地点は Open-Meteo に送られます。</li>
-<li>あなたに関するデータを含めずに、NASA、JPL、NOAA、CelesTrak、ストラスブール天文データセンター（CDS）と VizieR（空の画像とカタログ）、ウィキペディア（天体の説明）、超新星のリストからデータを取得します。</li>
-<li>これらのサービスはスマートフォンの IP アドレスを受け取り、各自の方針でサーバーのログに短期間保存することがあります。Expo に送るランダムなインストール ID（下記）を除き、識別子は渡しません。</li>
+<li>NASA、JPL、NOAA、CelesTrak、ストラスブール天文データセンター（CDS）と VizieR（空の画像とカタログ）、ウィキペディア（天体の説明）、超新星のリストから公開データを取得します。これらの要求には、あなたの位置も入力した文字も含まれません。</li>
+<li>これらのサービスはスマートフォンの IP アドレスを受け取り、各自の方針でサーバーのログに短期間保存することがあります。利用者を識別する情報は渡しません。</li>
 <li>インターネット上のサービスとの通信は暗号化されています（HTTPS）。暗号化されないのは、ローカルネットワーク上のあなた自身の機器（望遠鏡、カメラ）との通信だけで、インターネットを経由しません。</li>
-<li>アプリの更新は Expo のサーバー（EAS Update）から届きます。更新の確認時に、アプリのバージョン、OS、あなたと結びつかないランダムなインストール ID が送られます。</li>
+<li>Google Play 版は Google Play からのみ更新され、更新サーバーには接続しません。Google Play 以外からインストールしたテスト版だけが Expo のサーバー（EAS Update）から更新を取得し、その際 Expo は IP アドレス、ランダムなインストール ID、インストール済みバージョンの技術的なデータを受け取り、自社のプライバシーポリシー（expo.dev/privacy）に従って保管します。</li>
 <li>「ナビで向かう」と「カレンダーに追加」のボタンは、場所や予定の情報を付けて Google マップやカレンダーを開きます。その後はそれぞれのアプリの方針が適用されます。</li>
 </ul>
 <h2>権限</h2>
@@ -656,8 +656,8 @@ article.shown { display: block; }
 <h2>法的根拠、データの移転とあなたの権利（GDPR / UK GDPR）</h2>
 <ul>
 <li>お使いの機能に必要なデータ（観測地、天気・地図・アップデートのサービスへの問い合わせ）は、その機能を動かすために送信されます（GDPR / UK GDPR 第6条1項(b)）。</li>
-<li>上記のサービスの一部（Expo、NASA、NOAA、CelesTrak、ウィキペディアなど）は米国にサーバーがあるため、接続の技術的なデータ（IP アドレスなど）が英国と欧州経済領域の外に移転されます。</li>
-<li>Expo（650 Industries, Inc.）は作者の委託を受けて、EU の標準契約条項を含む自社の規約に基づきアップデートのデータを処理し、EU-U.S. Data Privacy Framework とその英国拡張に準拠しています。これらの条項は expo.dev/terms にある Expo の規約に含まれており、作者にメールで写しを求めることもできます。そのほかのサービスには、機能を使うときにスマートフォンが直接接続します。これらは独自のプライバシーポリシーを持つ別個の管理者であり、作者があなたに関するデータを渡すことはありません。</li>
+<li>上記のサービスの一部（NASA、NOAA、CelesTrak、ウィキペディアなど）は米国にサーバーがあるため、接続の技術的なデータ（IP アドレスなど）が英国と欧州経済領域の外に移転されます。</li>
+<li>機能を使うと、スマートフォンはこれらのサービスに直接接続します。機能によって、要求にはおおよその観測地、地図でタップした地点、入力した文字、雲の地図の範囲のいずれかが含まれます。これらのサービスは独自のプライバシーポリシーを持つ別個の管理者であり、要求が作者のサーバーを経由することはありません。Google Play 以外のテスト版では、Expo（650 Industries, Inc.）が EU の標準契約条項を含む自社の規約（expo.dev/terms）に基づき、作者の委託を受けてアップデートのデータを処理します。</li>
 <li>あなたには、自分のデータへのアクセス、訂正、削除、処理の制限、異議申し立て、データポータビリティ（第20条が適用される場合）の権利があります。権利を行使するには、上記のメールアドレスに連絡してください。データ保護機関に苦情を申し立てることもできます（例：お住まいの国の機関、または英国の情報コミッショナー事務局 Information Commissioner’s Office、ICO）。</li>
 <li>アプリは利用者のプロファイリングを行わず、自動化された意思決定も行いません。</li>
 </ul>
@@ -684,17 +684,17 @@ article.shown { display: block; }
 <h2>位置</h2>
 <ul>
 <li>应用需要一个观测地点来计算星空、天气和天象时间。你可以从列表、地图或搜索中选择。只有在你于 Android 中授予位置权限后（例如点按“使用我的位置”时），应用才会使用 GPS。获得该权限后，应用在打开期间会更新该地点，并在地图上显示你的位置。你可以随时在 Android 设置中撤销该权限。GPS 是可选的：不使用它时，你可以自己选择地点，所有功能照常使用。</li>
-<li>应用不会在后台追踪你的位置。后台检查的通知（极光、晴夜、国际空间站过境）使用已保存的地点。与天气相关的通知（晴夜、本周最佳夜晚、极光、出行地预报）会把已保存地点的坐标发送给 Open-Meteo；你可以在设置中分别关闭这些通知。</li>
+<li>应用不会在后台追踪你的位置。后台检查的通知（极光、晴夜、国际空间站过境）使用已保存的地点。与天气相关的通知（晴夜、本周最佳夜晚、极光、出行地预报）会把已保存地点的大致坐标发送给 Open-Meteo；你可以在设置中分别关闭这些通知。</li>
 </ul>
 <h2>应用发送什么、发送给谁</h2>
 <ul>
-<li>观测地点的坐标发送给 Open-Meteo（天气预报、视宁度、气溶胶），在地图上点按的位置发送给 OpenStreetMap Nominatim（地名），在地图地址搜索中输入的文字也一样。</li>
+<li>观测地点的大致坐标（取整到约 2 公里的网格）发送给 Open-Meteo（天气预报、视宁度、气溶胶），在地图上点按的位置发送给 OpenStreetMap Nominatim（地名），在地图地址搜索中输入的文字也一样。</li>
 <li>在地点搜索中输入的文字发送给 Open-Meteo（GeoNames 数据库）。</li>
 <li>云图上显示的区域发送给 EUMETSAT 和德国气象局（卫星图像），该区域内的点发送给 Open-Meteo。</li>
-<li>在不含任何个人数据的情况下，应用会从 NASA、JPL、NOAA、CelesTrak、斯特拉斯堡天文数据中心（CDS）和 VizieR（星空图像和星表）、维基百科（天体介绍）以及超新星列表下载数据。</li>
-<li>这些服务都会看到手机的 IP 地址，并可能按照各自的规定在服务器日志中短期保存。除发送给 Expo 的随机安装标识（见下文）外，我们不会向它们提供任何标识。</li>
+<li>应用会从 NASA、JPL、NOAA、CelesTrak、斯特拉斯堡天文数据中心（CDS）和 VizieR（星空图像和星表）、维基百科（天体介绍）以及超新星列表下载公开数据；这些请求既不包含你的位置，也不包含你输入的文字。</li>
+<li>这些服务都会看到手机的 IP 地址，并可能按照各自的规定在服务器日志中短期保存。我们不会向它们提供任何用户标识。</li>
 <li>与互联网服务的连接均经过加密（HTTPS）。只有与你在局域网中的自有设备（望远镜、相机）的连接不加密，且不经过互联网。</li>
-<li>应用更新来自 Expo 服务器（EAS Update）。检查更新时会发送应用版本、操作系统和一个与你无关的随机安装标识。</li>
+<li>Google Play 版本只通过 Google Play 更新，不连接任何更新服务器。只有在 Google Play 之外安装的测试版本会从 Expo 服务器（EAS Update）下载更新；此时 Expo 会收到 IP 地址、随机安装标识和已安装版本的技术数据，并按照其隐私政策（expo.dev/privacy）保存。</li>
 <li>“导航前往”和“添加到日历”按钮会带着地点或活动信息打开 Google 地图或日历；此后适用这些应用自己的政策。</li>
 </ul>
 <h2>权限</h2>
@@ -715,8 +715,8 @@ article.shown { display: block; }
 <h2>法律依据、数据传输和你的权利（GDPR / UK GDPR）</h2>
 <ul>
 <li>你所使用功能需要的数据（观测地点、对天气、地图和更新服务的请求）会被发送，以便这些功能正常工作（GDPR / UK GDPR 第6条第1款(b)项）。</li>
-<li>上面列出的部分服务（包括 Expo、NASA、NOAA、CelesTrak 和维基百科）的服务器位于美国，因此连接的技术数据（如 IP 地址）会被传输到英国和欧洲经济区以外。</li>
-<li>Expo（650 Industries, Inc.）代表作者，依据其包含欧盟标准合同条款的服务条款处理更新数据，并遵守欧美数据隐私框架（EU-U.S. Data Privacy Framework）及其英国扩展。这些条款是 Expo 服务条款（expo.dev/terms）的一部分，你也可以通过电子邮件向作者索取副本。使用某项功能时，你的手机会直接连接其他服务；它们是各自独立的控制者，适用各自的隐私政策，作者不会向它们提供任何关于你的数据。</li>
+<li>上面列出的部分服务（包括 NASA、NOAA、CelesTrak 和维基百科）的服务器位于美国，因此连接的技术数据（如 IP 地址）会被传输到英国和欧洲经济区以外。</li>
+<li>使用某项功能时，你的手机会直接连接这些服务。根据功能不同，请求中包含大致的观测地点、你在地图上点按的位置、你输入的文字或云图的区域；这些服务是各自独立的控制者，适用各自的隐私政策，请求不会经过作者的任何服务器。在 Google Play 以外的测试版本中，Expo（650 Industries, Inc.）代表作者，依据其包含欧盟标准合同条款的服务条款（expo.dev/terms）处理更新数据。</li>
 <li>你有权访问、更正和删除你的数据，限制处理、提出反对以及数据可携带（适用第20条时）；如需行使这些权利，请发送邮件至上述电子邮箱。你也可以向数据保护机构投诉（例如你所在国家的机构，或英国信息专员办公室 Information Commissioner’s Office，ICO）。</li>
 <li>应用不会对用户进行画像，也不会对用户作出自动化决策。</li>
 </ul>
@@ -743,17 +743,17 @@ article.shown { display: block; }
 <h2>Locatie</h2>
 <ul>
 <li>De app heeft een waarneemplek nodig om de hemel, het weer en de tijden van verschijnselen te berekenen. Je kiest die uit een lijst, op de kaart of met de zoekfunctie. Gps gebruikt de app pas nadat je haar in Android de locatiemachtiging hebt gegeven, bijvoorbeeld door op ‘Mijn locatie gebruiken’ te tikken. Met die machtiging houdt de app die plek actueel en toont ze je positie op de kaart zolang ze open is. Je kunt de machtiging altijd intrekken in de Android-instellingen. Gps is optioneel: zonder gps kies je de plek zelf en werkt alles hetzelfde.</li>
-<li>De app volgt je locatie niet op de achtergrond. Meldingen die op de achtergrond worden gecontroleerd (noorderlicht, heldere nacht, ISS-overgangen) gebruiken de bewaarde plaats. Voor meldingen die van het weer afhangen (heldere nacht, beste nacht van de week, noorderlicht, verwachting voor een uitstapje) gaan de coördinaten van de bewaarde plaats naar Open-Meteo; je kunt elke melding uitzetten in Instellingen.</li>
+<li>De app volgt je locatie niet op de achtergrond. Meldingen die op de achtergrond worden gecontroleerd (noorderlicht, heldere nacht, ISS-overgangen) gebruiken de bewaarde plaats. Voor meldingen die van het weer afhangen (heldere nacht, beste nacht van de week, noorderlicht, verwachting voor een uitstapje) gaan de geschatte coördinaten van de bewaarde plaats naar Open-Meteo; je kunt elke melding uitzetten in Instellingen.</li>
 </ul>
 <h2>Wat de app verstuurt en aan wie</h2>
 <ul>
-<li>De coördinaten van je waarneemplek gaan naar Open-Meteo (weersverwachting, seeing, aerosolen) en een punt dat je op de kaart aantikt naar OpenStreetMap Nominatim (plaatsnaam), net als tekst die je in het adreszoekveld van de kaart typt.</li>
+<li>De geschatte coördinaten van je waarneemplek (afgerond op een raster van ongeveer 2 km) gaan naar Open-Meteo (weersverwachting, seeing, aerosolen) en een punt dat je op de kaart aantikt naar OpenStreetMap Nominatim (plaatsnaam), net als tekst die je in het adreszoekveld van de kaart typt.</li>
 <li>Tekst die je in de plaatszoeker typt, gaat naar Open-Meteo (GeoNames-database).</li>
 <li>Het gebied dat op de wolkenkaart zichtbaar is, gaat naar EUMETSAT en de Deutscher Wetterdienst (satellietbeelden) en punten in dat gebied naar Open-Meteo.</li>
-<li>Zonder gegevens over jou haalt de app gegevens op van NASA, JPL, NOAA, CelesTrak, het CDS in Straatsburg en VizieR (hemelbeelden en catalogi), Wikipedia (beschrijvingen van objecten) en lijsten met supernova’s.</li>
-<li>Elk van deze diensten ziet het IP-adres van je telefoon en kan het volgens eigen regels kort in serverlogboeken bewaren. Behalve de willekeurige installatie-ID voor Expo (zie hieronder) geven we geen ID door.</li>
+<li>De app haalt openbare gegevens op van NASA, JPL, NOAA, CelesTrak, het CDS in Straatsburg en VizieR (hemelbeelden en catalogi), Wikipedia (beschrijvingen van objecten) en lijsten met supernova’s; deze verzoeken bevatten niet je locatie en niet de tekst die je typt.</li>
+<li>Elk van deze diensten ziet het IP-adres van je telefoon en kan het volgens eigen regels kort in serverlogboeken bewaren. Wij geven geen gebruikers-ID door.</li>
 <li>Verbindingen met internetdiensten zijn versleuteld (HTTPS). Alleen de verbinding met je eigen apparatuur op het lokale netwerk (telescoop, camera) is niet versleuteld, en die gaat niet via internet.</li>
-<li>App-updates komen van de server van Expo (EAS Update). Bij het controleren op updates worden de appversie, het besturingssysteem en een willekeurige installatie-ID verstuurd die niet aan jou gekoppeld is.</li>
+<li>De versie uit Google Play krijgt updates alleen via Google Play en maakt geen verbinding met een updateserver. Alleen testversies die buiten Google Play zijn geïnstalleerd, halen updates op van de server van Expo (EAS Update); Expo ontvangt dan het IP-adres, een willekeurige installatie-ID en technische gegevens over de geïnstalleerde versie en bewaart die volgens zijn privacybeleid (expo.dev/privacy).</li>
 <li>De knoppen ‘Rij erheen’ en ‘Aan agenda toevoegen’ openen Google Maps of je agenda met de plaats of het evenement; daarna gelden de regels van die apps.</li>
 </ul>
 <h2>Machtigingen</h2>
@@ -774,8 +774,8 @@ article.shown { display: block; }
 <h2>Rechtsgrond, doorgifte van gegevens en je rechten (AVG / UK GDPR)</h2>
 <ul>
 <li>Gegevens die nodig zijn voor de functies die je gebruikt (waarneemplek, verzoeken aan weer-, kaart- en updatediensten), worden verstuurd zodat die functies werken (art. 6 lid 1 sub b AVG / UK GDPR).</li>
-<li>Sommige van de hierboven genoemde diensten (onder meer Expo, NASA, NOAA, CelesTrak en Wikipedia) hebben servers in de VS, dus technische verbindingsgegevens (zoals je IP-adres) worden buiten het Verenigd Koninkrijk en de Europese Economische Ruimte doorgegeven.</li>
-<li>Expo (650 Industries, Inc.) verwerkt de updategegevens namens de maker volgens zijn voorwaarden, die de EU-modelcontractbepalingen bevatten, en houdt zich aan het EU-U.S. Data Privacy Framework met de uitbreiding voor het Verenigd Koninkrijk. De bepalingen maken deel uit van de voorwaarden van Expo op expo.dev/terms; je kunt de maker ook per e-mail om een kopie vragen. Met de andere diensten maakt je telefoon rechtstreeks verbinding als je een functie gebruikt; dat zijn zelfstandige verwerkingsverantwoordelijken met hun eigen privacybeleid, en de maker geeft hun geen gegevens over jou door.</li>
+<li>Sommige van de hierboven genoemde diensten (onder meer NASA, NOAA, CelesTrak en Wikipedia) hebben servers in de VS, dus technische verbindingsgegevens (zoals je IP-adres) worden buiten het Verenigd Koninkrijk en de Europese Economische Ruimte doorgegeven.</li>
+<li>Je telefoon maakt rechtstreeks verbinding met deze diensten als je een functie gebruikt. Afhankelijk van de functie bevat een verzoek de geschatte waarneemplek, een punt dat je op de kaart aantikt, tekst die je typt of het gebied van de wolkenkaart; de diensten zijn zelfstandige verwerkingsverantwoordelijken met hun eigen privacybeleid, en de verzoeken gaan niet via een server van de maker. In testversies buiten Google Play verwerkt Expo (650 Industries, Inc.) de updategegevens namens de maker volgens zijn voorwaarden met de EU-modelcontractbepalingen (expo.dev/terms).</li>
 <li>Je hebt recht op inzage, correctie en verwijdering van je gegevens, op beperking van de verwerking, op bezwaar en op overdraagbaarheid van gegevens (als artikel 20 van toepassing is); schrijf daarvoor naar het e-mailadres hierboven. Je kunt ook een klacht indienen bij een toezichthouder (bijvoorbeeld de Autoriteit Persoonsgegevens in Nederland of in het Verenigd Koninkrijk het Information Commissioner’s Office, ICO).</li>
 <li>De app maakt geen profielen van gebruikers en neemt geen geautomatiseerde besluiten over hen.</li>
 </ul>
@@ -802,17 +802,17 @@ article.shown { display: block; }
 <h2>Plats</h2>
 <ul>
 <li>Appen behöver en observationsplats för att räkna ut himlen, vädret och tiderna för händelser. Du väljer den i en lista, på kartan eller med sökningen. Appen använder GPS först när du har tillåtit det i Android, till exempel genom att trycka på ”Använd min plats”. Med den behörigheten håller appen platsen uppdaterad och visar din position på kartan medan den är öppen. Du kan när som helst återkalla behörigheten i Androids inställningar. GPS är frivilligt: utan det väljer du platsen själv och allt fungerar likadant.</li>
-<li>Appen spårar inte din plats i bakgrunden. Aviseringar som kontrolleras i bakgrunden (norrsken, klar natt, ISS-passager) använder den sparade platsen. För aviseringar som beror på vädret (klar natt, veckans bästa natt, norrsken, prognos för en utflykt) skickas den sparade platsens koordinater till Open-Meteo; du kan stänga av varje avisering i Inställningar.</li>
+<li>Appen spårar inte din plats i bakgrunden. Aviseringar som kontrolleras i bakgrunden (norrsken, klar natt, ISS-passager) använder den sparade platsen. För aviseringar som beror på vädret (klar natt, veckans bästa natt, norrsken, prognos för en utflykt) skickas den sparade platsens ungefärliga koordinater till Open-Meteo; du kan stänga av varje avisering i Inställningar.</li>
 </ul>
 <h2>Vad appen skickar och till vem</h2>
 <ul>
-<li>Observationsplatsens koordinater skickas till Open-Meteo (väderprognos, seeing, aerosoler), och en punkt du trycker på på kartan skickas till OpenStreetMap Nominatim (ortnamn), liksom text du skriver i adressökningen på kartan.</li>
+<li>Observationsplatsens ungefärliga koordinater (avrundade till ett rutnät på cirka 2 km) skickas till Open-Meteo (väderprognos, seeing, aerosoler), och en punkt du trycker på på kartan skickas till OpenStreetMap Nominatim (ortnamn), liksom text du skriver i adressökningen på kartan.</li>
 <li>Text som skrivs i platssökningen skickas till Open-Meteo (databasen GeoNames).</li>
 <li>Området som syns på molnkartan skickas till EUMETSAT och Deutscher Wetterdienst (satellitbilder), och punkter i området till Open-Meteo.</li>
-<li>Utan några uppgifter om dig hämtar appen data från NASA, JPL, NOAA, CelesTrak, CDS i Strasbourg och VizieR (himmelsbilder och kataloger), Wikipedia (beskrivningar av objekt) och listor över supernovor.</li>
-<li>Var och en av dessa tjänster ser telefonens IP-adress och kan spara den kort i serverloggar enligt egna regler. Utöver det slumpmässiga installations-id som skickas till Expo (se nedan) lämnar vi inte ut någon identifierare till dem.</li>
+<li>Appen hämtar öppna data från NASA, JPL, NOAA, CelesTrak, CDS i Strasbourg och VizieR (himmelsbilder och kataloger), Wikipedia (beskrivningar av objekt) och listor över supernovor; dessa förfrågningar innehåller varken din plats eller text som du skriver.</li>
+<li>Var och en av dessa tjänster ser telefonens IP-adress och kan spara den kort i serverloggar enligt egna regler. Vi lämnar inte ut någon användaridentitet till dem.</li>
 <li>Anslutningar till internettjänster är krypterade (HTTPS). Bara anslutningen till din egen utrustning i det lokala nätverket (teleskop, kamera) är okrypterad, och den går inte via internet.</li>
-<li>Appuppdateringar kommer från Expos server (EAS Update). När appen söker efter uppdateringar skickas appversion, operativsystem och ett slumpmässigt installations-ID som inte är kopplat till dig.</li>
+<li>Versionen från Google Play får uppdateringar bara via Google Play och ansluter inte till någon uppdateringsserver. Bara testversioner som installerats utanför Google Play hämtar uppdateringar från Expos server (EAS Update); Expo får då IP-adressen, ett slumpmässigt installations-id och tekniska uppgifter om den installerade versionen och sparar dem enligt sin integritetspolicy (expo.dev/privacy).</li>
 <li>Knapparna ”Kör dit” och ”Lägg till i kalendern” öppnar Google Maps eller din kalender med platsen eller händelsen; därefter gäller de apparnas regler.</li>
 </ul>
 <h2>Behörigheter</h2>
@@ -833,8 +833,8 @@ article.shown { display: block; }
 <h2>Rättslig grund, överföring av uppgifter och dina rättigheter (GDPR / UK GDPR)</h2>
 <ul>
 <li>Uppgifter som behövs för funktionerna du använder (observationsplats, förfrågningar till väder-, kart- och uppdateringstjänster) skickas för att funktionerna ska fungera (art. 6.1 b i GDPR / UK GDPR).</li>
-<li>Några av tjänsterna ovan (bland annat Expo, NASA, NOAA, CelesTrak och Wikipedia) har servrar i USA, så tekniska anslutningsuppgifter (till exempel IP-adressen) överförs utanför Storbritannien och Europeiska ekonomiska samarbetsområdet.</li>
-<li>Expo (650 Industries, Inc.) behandlar uppdateringsdata för upphovspersonens räkning enligt sina villkor, som innehåller EU:s standardavtalsklausuler, och följer EU-U.S. Data Privacy Framework med tillägget för Storbritannien. Klausulerna ingår i Expos villkor på expo.dev/terms; du kan också be upphovspersonen om en kopia via e-post. Med de övriga tjänsterna ansluter telefonen direkt när du använder en funktion; de är självständiga personuppgiftsansvariga med egna integritetspolicyer, och upphovspersonen lämnar inte ut några uppgifter om dig till dem.</li>
+<li>Några av tjänsterna ovan (bland annat NASA, NOAA, CelesTrak och Wikipedia) har servrar i USA, så tekniska anslutningsuppgifter (till exempel IP-adressen) överförs utanför Storbritannien och Europeiska ekonomiska samarbetsområdet.</li>
+<li>Telefonen ansluter direkt till de här tjänsterna när du använder en funktion. Beroende på funktion innehåller en förfrågan den ungefärliga observationsplatsen, en punkt du trycker på på kartan, text du skriver eller området på molnkartan; tjänsterna är självständiga personuppgiftsansvariga med egna integritetspolicyer, och förfrågningarna går inte via någon server som upphovspersonen har. I testversioner utanför Google Play behandlar Expo (650 Industries, Inc.) uppdateringsdata för upphovspersonens räkning enligt sina villkor med EU:s standardavtalsklausuler (expo.dev/terms).</li>
 <li>Du har rätt att få tillgång till, rätta och radera dina uppgifter, att begränsa behandlingen, att invända mot den och till dataportabilitet (när artikel 20 gäller); skriv till e-postadressen ovan för att använda dem. Du kan också klaga hos en tillsynsmyndighet (till exempel Integritetsskyddsmyndigheten i Sverige eller i Storbritannien Information Commissioner’s Office, ICO).</li>
 <li>Appen gör ingen profilering av användare och fattar inga automatiserade beslut om dem.</li>
 </ul>
